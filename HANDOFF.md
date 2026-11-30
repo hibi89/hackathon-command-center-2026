@@ -1,6 +1,10 @@
 > **[HAECHONG_PRIMARY_MISSION_LOCK_V1]** PRIMARY_MISSION=GITHUB_APP_CENTRAL_AUTOMATION_90_TO_100; `ㄱ`/`ㄱㄱ` resumes GitHub App → signed HMAC webhook → Vercel bridge → central Actions → ledger; side-product development requires an explicit NEW owner instruction. `HANDOFF` recency cannot override this lock.
 > **[HAECHONG_NEXT_GATE]** One real signed GitHub App Delivery -> existing Production main@5542fb5 -> bot Actions #43859747199 -> collector NO_CHANGE -> ledger readback is E2E PASS (2026-11-16; Delivery response Work-attested, GitHub/Vercel execution independently cross-checked). Whole-design weighted verification UNASSESSED; historical provisional engineering score 90/100 is NOT official completion. RELEASE HOLD; retain GitHub App mission, no side-product switch, main merge or Production change without owner GO.
 
+## [BFI_RESEARCH_CANDIDATE_20261201] — 해커톤 종료 후 연구 후보 (docs-only)
+- [BFI 컨셉](docs/research/BFI_RESEARCH_CONCEPT_20261201.md): AI 수정 시 비의도적 기능 손상 탐지·보존, 사용자 변경 의도와 행동 증거 결합 가설. 컨셉 커밋 `e6a8e55296c282a80e0f2a616deff0bb40ef4c0f`.
+- RESEARCH_CANDIDATE / POST_HACKATHON_HOLD / OWNER_START_REQUIRED. 다음 후보 작업 R0 선행 논문·특허·오픈소스 및 기존 프로젝트 중복 조사(착수 승인 후). 신규성 UNVERIFIED; 구현/검증률 UNASSESSED, 실험/독립감사 NOT_RUN, RELEASE HOLD. 기존 해총 단독 ㄱ·대회/제품 임무·main/Production 불변.
+
 ## [IAE_DEV_P0_CANONICAL_20261119] 사용자 지시: IAE_dev 최종 통합설계 GitHub 확정 (docs-only)
 - P0 정본: [IAE_dev 통합 최종설계 v1.0](docs/strategy/IAE_DEV_FINAL_BLUEPRINT_V1_20261119.md); 실행 분모·계약: [IAE-dev 28 REQ/22 SWU/9 P2](docs/strategy/IAE_DEV_IMPLEMENTATION_AND_ACCEPTANCE_V1_20261119.md). 기존 [목표 로직도](docs/strategy/IAE_DEV_FIRST_WORK_ECOSYSTEM_TARGET_20261119.md) 역사 보존·링크 갱신.
 - 구조: IAE_dev Windows 단일 UI(React+TS, Tauri 우선 *후보*) → MLA Controller / FFAX / Design Intelligence / REQ Auditor + Actions; AXZERO·EAI·AXNODE는 OFF 가능 선택형; 해총은 읽기·관측. AXZERO의 무AI 실행 제안도 MLA F18/Owner 승인을 우회하지 못함.
