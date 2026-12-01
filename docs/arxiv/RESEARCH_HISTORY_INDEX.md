@@ -47,3 +47,12 @@ Run: `ARXIV-2026-11-24-1130-KST`; 5 new IDs.
 | [2611.32636](https://arxiv.org/abs/2611.32636) | 2026-11-27 | regression | Official announcement 2026-11-25, abstract/v1 checked; code/README/LICENSE/NOTICE/dependencies unverified |
 
 Run: `ARXIV-2026-11-27-1130-KST`; 5 new IDs.
+
+
+| [2611.37465](https://arxiv.org/abs/2611.37465) | 2026-12-01 | issue evidence | Official announcement 2026-11-30; v1 2026-11-27; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
+| [2611.37418](https://arxiv.org/abs/2611.37418) | 2026-12-01 | web QA | Official announcement 2026-11-30; v1 2026-11-27; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
+| [2611.37957](https://arxiv.org/abs/2611.37957) | 2026-12-01 | agent safety | Official announcement 2026-11-30; v1 2026-11-27; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
+| [2611.36905](https://arxiv.org/abs/2611.36905) | 2026-12-01 | DB performance | Official announcement 2026-11-30; v1 2026-11-27; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
+| [2611.35997](https://arxiv.org/abs/2611.35997) | 2026-12-01 | memory | Official announcement 2026-11-30; v1 2026-11-26; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
+
+Run: `ARXIV-2026-12-01-1130-KST`; 5 new IDs.
