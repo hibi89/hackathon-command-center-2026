@@ -39,3 +39,11 @@
 - ARXIV-IDEA-SQL-MEM-01: [2611.32636](https://arxiv.org/abs/2611.32636): DBVORA invariant test extension, read-only report; KRW 100k–300k / 2–5 days / medium-high.
 - ARXIV-RD-HARNESS-01: [2611.34624](https://arxiv.org/abs/2611.34624), [2611.34327](https://arxiv.org/abs/2611.34327): memory replay and budget comparison, internal research only; KRW 80k–250k / 2–4 days / medium, MLA/EAI HOLD.
 - No new customer problem IDs or SKU. Full catalog not reread; prices unvalidated. Customer-authorized local data, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. No implementation, registration or release.
+
+
+## 2026-12-01 research review — ARXIV-2026-12-01-1130-KST
+- ARXIV-IDEA-REQ-QA-01 / SVC-07: 2611.37465, 2611.37957; small software teams, independent issue-to-fix evidence matrix and missing-approval test report; KRW 100k–250k / 2–4 days / medium-high; distinguishes merged from verified; existing extension.
+- ARXIV-IDEA-WEB-AGENT-QA-01 / SVC-14: 2611.37418; web agencies, standalone Playwright relation suite and report; KRW 100k–250k / 2–4 days / medium-high; deterministic paired runs; existing extension.
+- ARXIV-IDEA-SQL-MEM-01 / DBVORA: 2611.36905; DB operators, read-only workload regression report and reproducible fixtures; KRW 100k–250k / 2–4 days / medium; change-directed workloads; existing extension.
+- ARXIV-RD-HARNESS-01: 2611.35997 internal memory application checks; no new SKU.
+- No new customer problem IDs; full 19 SKU catalog not independently reread. Prices/lead times unvalidated. Customer-authorized local copies only, no secrets, independent acceptance, original preservation, license/NOTICE/dependency/model/data rights review before commercial use. NOT_BUILT / RELEASE HOLD; no registration.
