@@ -1,0 +1,75 @@
+# GitHub 일간 트렌드·크몽 상품 후보 — 2026년 12월
+
+> 저장 범위: `github-trending-daily` 브랜치. 공식 GitHub Trending의 순위·오늘 증가량과 외부 서비스 집계를 혼동하지 않는다. 시장가격·실제 판매·제작 기간은 추정/미검증. 고객 자료·비공개 코드 미포함.
+
+## 2026-12-01~03 이전 보고 복원 (대화 보고 기준, 12/04 독립 재측정 아님)
+
+- **2026-12-01**: 공식 일간 TOP20 접근 실패. 외부 Trending Repos가 16개 저장소를 표시. 주요 조사: Claude-BugHunter, superpowers, firecrawl, autoclip, CLI-Anything, diagram-design. TrendRepo에서 LeanREA(경량 역공학), Unslop Anything(UI 개선) 관찰; 이 둘의 정확한 원본 GitHub URL/LICENSE 미확인으로 연구 후보·도입 HOLD. OpenGame은 공개 저장소 링크 확인. 기존 상품 중복 등록 금지. 원격 GitHub 저장은 당시 PENDING.
+- **2026-12-02**: 공식 일간 접근 실패. 이전 회차 보고의 외부 집계: 16개 프로젝트, 표시 스타 증가 합계 10,386. diagram-design의 54종 다이어그램 표기 관찰, 클라라 등 예비 검색 후보는 README/LICENSE 미확인. 원격 GitHub 저장 당시 PENDING.
+- **2026-12-03**: 공식 일간 접근 실패. 이전 회차 보고의 외부 집계: 16개 프로젝트, 표시 스타 증가 합계 9,686. Chrome DevTools MCP·CUA Agent Kit를 브라우저/반복 자동화 연구 후보로 검토. 실제 제품 통합 및 독립 성능 측정 NOT_RUN. 원격 GitHub 저장 당시 PENDING.
+
+> 위 3일은 이 채팅에 보존된 이전 보고의 **요약 복원**이며 날짜별 독립 재검증이나 정확한 공식 TOP20 복구가 아니다. 오늘 작성한 기록을 과거 자동화 실행의 성공 증거로 사용하지 않는다.
+
+## 2026-12-04 — DAILY-2026-12-04 (07:09 KST 시작)
+
+### 1. 자료 접근·기준 시각
+- 공식 일간: https://github.com/trending?since=daily → 웹 열람 Internal Error; 공식 순위 및 17~20위 확인 불가.
+- 외부 출처 A: https://trending.ddewhurst.com/ → 2026-12-03 20:00 UTC 차트(**12/04 05:00 KST**); 16개 표시, 합계 **+9,617 stars today**, 해당 사이트의 증가량 정렬이며 GitHub 공식 일간 순위가 아님.
+- 외부 출처 B: https://www.trendrepo.dev/ → 2026-12-03 21:20 UTC(**12/04 06:20 KST**) 갱신, Above Pace 정렬; 출처 A와 동일한 지표/표본이 아니므로 합산·통합 순위 금지.
+- 다른 외부 참고: https://topgit.dev/trending/daily 는 표시 갱신 시각 12/03 05:20 UTC로 상대적으로 오래된 스냅샷이므로 12/04 집계로 채택하지 않음.
+
+### 2. 외부 출처 A 표시 전 16개 (순위·증가량을 GitHub 공식으로 주장하지 않음)
+
+| 외부 순위 | 저장소 | 스타 증가 표시 |
+|---:|---|---:|
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1,418 |
+| 2 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | +969 |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | +906 |
+| 4 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +834 |
+| 5 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +761 |
+| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +702 |
+| 7 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +687 |
+| 8 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +588 |
+| 9 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | +512 |
+| 10 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +493 |
+| 11 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +448 |
+| 12 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +399 |
+| 13 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | +366 |
+| 14 | [cursor/plugins](https://github.com/cursor/plugins) | +287 |
+| 15 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +128 |
+| 16 | [nginx/nginx](https://github.com/nginx/nginx) | +119 |
+| 17~20 | **미표시 — 미확인** | 미확인 |
+
+지난 12/03 보고 외부 TOP5 중 Claude-BugHunter·firecrawl·superpowers·diagram-design·AutoClip은 오늘도 상위권. 인기 지속은 실제 기능 개선이나 구매 수요를 증명하지 않음.
+
+### 3. 추가 독립 검색·원본 확인
+- GitHub 저장소 검색: 코딩 에이전트, UI 회귀, CLI 자동화, 오프라인 문서, 로컬 LLM, 보안 스킬, Excel 정리, 자막 등 **8개 분야**. 검색당 최대 4건만 확인했으므로 해당 분야 전체 개수·신규 여부를 대표하지 않음. 검색 키워드/저장소 이름만으로 기능이나 상업권을 확정하지 않음.
+- [Continuum-AI-Corp/OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite): 원본 GitHub 저장소·README·API MIT 표시 확인. README 기준 AI 코딩 도구 API 지출·예산 제한, 로컬/자체 호스팅 라우터. 기존 **AI-03 API 비용 모니터링**의 참고 후보; 신규 독립 SKU 아님. TrendRepo 외부 사이트 Today's +366(별개 갱신 기준). 고객 API 키 보호·외부 호출·서비스 조건·Windows 실행 검증 필요.
+- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers): 원본 GitHub 저장소·README·API MIT 표시 확인. GitHub Actions의 iOS/Android 에뮬레이터 병렬 AI 앱 테스트 연구용. 기존 웹 품질검사나 제품 P2 검증 연구, **로컬 Windows EXE용 즉시 납품 상품 아님**. 실제 실행·비용·권한은 미검증.
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma): GitHub API에 2026-12-02 생성·GPL-3.0 표시, README/실행 미검증. 설명상 Rust 기반 헤드리스 3D 엔진·CLI/MCP. 저사양 Windows·상업 EXE 재배포 검증 전 **도입 HOLD**. TrendRepo의 표시 +2,492는 12/04 별도 시간·정렬 지표, 다른 표와 혼용하지 않음.
+- 기존 검증 재확인: [diagram-design](https://github.com/cathrynlavery/diagram-design)의 README는 **54종**, GitHub API MIT 표시 확인; [CLI-Anything](https://github.com/HKUDS/CLI-Anything)의 LICENSE 앞부분 Apache-2.0 및 GitHub API SPDX 확인; [autoclip](https://github.com/zhouxiaoka/autoclip)의 LICENSE 원문 MIT 확인. **종속 라이선스·실제 EXE 실행·실상품 상업 재배포 체인은 미감사.**
+- 기존 정확 원본 미확인 LeanREA/Unslop Anything: 오늘 새 사실 없음. 정확한 원본 주소 검증 전 판매 코드 도입 금지.
+
+### 4. 크몽용 독립 판매 상품 우선 비교 TOP3 (가격·기간 **과거 원장 추정**, 신규 시장 조사 아님)
+
+| 순위 | 독립 납품 목적 | 참고 기술 | 기준가 추정 | 기준가의 10% 산술 가격 | 제작 가설·핵심 조건 |
+|---:|---|---|---|---|---|
+| 1 | 기술 구성도·업무 흐름 시각화 | diagram-design | 5만~20만원 | 5천~2만원 | 1~2일 추정. 소량 제작 한정, 폰트·SVG·저작권·정확성 검증 |
+| 2 | 허가된 웹사이트 품질 보고서 | Chrome DevTools MCP, modern-web-guidance | 7만~30만원 | 7천~3만원 | 1~4일 추정. 대상 사이트 허가·실브라우저·증거·개인정보 |
+| 3 | 로컬 CSV/Excel 데이터 정리 | 기존 DATA-01·파이썬 로컬 처리 | 6만~40만원 | 6천~4만원 | 1~3일 추정. 파일 무손실·정확한 산식·실 Windows EXE |
+
+가격의 10%는 사용자 사업 전략에 따른 **산술 시뮬레이션**일 뿐 크몽 최저 등록 금액·수수료·수익성·고객 지원 시간을 조사/확정한 값이 아님. 최소 판매 단위에 맞춰 작업량/수정 횟수 제한이 필수. 기존 30개 마스터 중 상품 ID가 존재하면 중복 신규 등록하지 않는다.
+
+### 5. 기존 프로젝트 연계·상태
+- FFAX/REA_WEB: Chrome DevTools MCP는 **P2 브라우저 품질 보완 연구**; 대체 확정 아님.
+- SOVIA: Claude-BugHunter 보안 점검 절차 참고; 고객 승인·오탐 통제 필수.
+- IAE_dev/HAE: superpowers/CLI-Anything의 절차·반복 업무 연계 연구.
+- DBVORA/EAI: diagram-design 결과 시각화 연구. AutoClip은 별도 쇼츠·자막 납품 후보.
+- 중앙 기존 **독립 30개 상품 후보** + 기본 **69개 조사 저장소**는 그대로 유지. 과거 16개 1차 선정은 예비 선별이며 현재 실제 판매·검증된 16개를 뜻하지 않음. 오늘 신규 독립 판매 SKU는 **0개 확정**, 기술 보완/연구 3개.
+- 제품 코드 수정, 설치, CI/E2E 실행, 판매 게시, 배포, 권한/유료 서비스 변경: **NOT_RUN**.
+- 원본/독립 보안 검증 및 실제 Windows 납품 시험은 미래 별도 작업이며 이번 조사로 구현완료/검증완료를 올리지 않음.
+
+### 6. 근거
+- 외부 시각·수치: https://trending.ddewhurst.com/ (12/03 20:00 UTC), https://www.trendrepo.dev/ (12/03 21:20 UTC)
+- 원본 API/README/LICENSE: 위 GitHub 링크의 `README.md`/`LICENSE` 및 repo metadata; 개별 명시는 12/04 조회 결과.
+- 최신 원격 정본: `github-trending-daily`의 해당 파일; 중앙 `kmong-productization` 30개 마스터는 **읽기 전용**.
