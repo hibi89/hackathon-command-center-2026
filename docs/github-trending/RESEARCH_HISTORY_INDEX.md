@@ -234,3 +234,14 @@
 - https://github.com/HKUDS/CLI-Anything | 2026-11-28 | README 확인; Apache-2.0 LICENSE 확인; HEAD 34f519533bc175d2fe287ab8316b0dd99bb9cc43; 릴리스 NOT_RUN
 - https://github.com/zhouxiaoka/autoclip | 2026-11-28 | README 확인; MIT LICENSE 확인; HEAD d840e67d2ce43b18c7a31e238bf18e105fe4e69a; 릴리스 NOT_RUN
 기존 기록 보존.
+
+
+## 2026-12-04 조사 이력 — DAILY-2026-12-04
+
+- 외부 일간 집계: https://trending.ddewhurst.com/ 2026-12-03 20:00 UTC(12/04 05:00 KST) 기준 16개, 표시 증가 합계 +9,617. GitHub 공식 TOP20 직접 접근 Internal Error, 공식 순위 미확인. https://www.trendrepo.dev/ 12/03 21:20 UTC는 Above Pace 별도 집계로 수치 혼합하지 않음.
+- **기존 69개 기본 목록 및 이후 날짜별 추가 원본 기록 보존**, 이번에 정확한 URL·메타데이터/README 확인한 추가 연구 저장소(기존 색인 중복 확인 후 신규 기록):
+  - [Continuum-AI-Corp/OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) — 2026-12-04 원본 Repo API·README, SPDX MIT 표시. AI API 비용/로컬 라우팅, 기존 AI-03 보완. LICENSE 원문·종속물·실실행 미감사.
+  - [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — 2026-12-04 원본 Repo API·README, SPDX MIT 표시. 모바일 앱 에뮬레이터/CI QA 연구. LICENSE 원문·실실행 미감사.
+  - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — 2026-12-04 Repo API; 생성 2026-12-02, SPDX GPL-3.0 표시. 3D CLI/MCP 설명·TrendRepo 급상승 연구. README/LICENSE 원문·실행 미검증, EXE 판매 도입 HOLD.
+- 기존 개별 재확인: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) README 54종, API MIT; [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) LICENSE Apache-2.0 표제·API SPDX; [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) LICENSE MIT 원문. 종속물·상업 통합 미감사.
+- GitHub 8개 영역 제한 검색 수행. 상품 중복 신규 생성 0건. 과거 12/1~3 보고는 12월 일간 문서에 요약 복원했으며 독립 재검증 아님.
