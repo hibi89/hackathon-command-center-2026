@@ -155,3 +155,16 @@
 - CLI 자동화: https://github.com/HKUDS/CLI-Anything (2026-11-19). 소기업/개발팀; CLI 래퍼·매뉴얼·테스트; 18~55만원, 2~5일, 상. Apache-2.0 원문 재확인; NOTICE·앱 약관·종속물·권한·복구 검증. dry-run 차별화.
 - 쇼츠 자막: https://github.com/zhouxiaoka/autoclip (2026-11-20). 강의자/소상공인; MP4 3~5개·SRT·썸네일; 8~25만원, 1~2일, 중. MIT 원문 재확인; 고지·저작권·종속물·로컬 렌더·자막 정확도·API 비용 검증. 한국어 수동 검수 차별화.
 가격/기간 추정, 실제 판매 및 종속 라이선스 미검증. 기존 저장소 없이 독립 납품. 신규 SKU 0개; 기존 후보 재평가만.
+
+
+## 2026-12-04 재평가 — DAILY-2026-12-04 (중복 SKU 생성 없음)
+
+- 외부 GitHub Trending 대체 집계: 2026-12-04 05:00 KST 차트(https://trending.ddewhurst.com/)에서 16개 / 일간 표시 증가 합계 +9,617. 공식 TOP20 아님.
+- **기술 문서·업무 흐름도**: [diagram-design](https://github.com/cathrynlavery/diagram-design). 기존 후보 강화. 54개 유형 README, GitHub API MIT 표시 재확인. 고객 구성도/HTML·SVG·PNG; 기존 추정 5만~20만원/1~2일, 사용자가 의도한 1/10 가격은 산술 5천~2만원. 폰트·미디어·종속물·상업권·출력 정확도/Windows 실행 미검증.
+- **허가된 웹사이트 품질 진단**: [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance-src). 기존 WEB-01/SVC-14 범위 보강이며 신규 상품 아님. 기존 추정 7만~30만원/1~4일, 1/10 가격 7천~3만원(산술). 고객 사이트 허가·스크린샷/민감정보 보호·실브라우저·오탐 검증 필요.
+- **로컬 CSV/Excel 정리**: 기존 DATA-01. 별도 신규 프로젝트 불필요. 기존 추정 6만~40만원/1~3일, 1/10 가격 6천~4만원(산술). 무손실·오류 처리·Windows EXE 검증 필요.
+- **AI API 지출·요금 예산 관리**: [OrcaRouter Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) 원본/README/API MIT 표시 확인. 이미 있는 **AI-03** 연구 강화, 새로운 별도 SKU로 중복 등록하지 않음. 고객 환경·API 키·사용료·서비스 약관·UI·실 Windows 실행은 미검증.
+- **모바일 앱 자동 QA**: [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) 원본/README/API MIT 표시 확인. P2 참고 연구, 로컬 EXE로 재판매하기에는 에뮬레이터/CI·모델 과금·실행 검증 필요, 등록 보류.
+- **3D CLI 연구**: [forma](https://github.com/wrong-nebula/forma) API GPL-3.0 표시. 상업 EXE의 라이선스 의무·실행 검증 전 소스 통합/재배포 HOLD, 신규 판매 제안 없음.
+- 지난 12/1~3 보고에서 논의된 LeanREA·Unslop Anything은 원본 식별 미확인 유지. 기존 크몽 30개 마스터 및 조사 이력 보존, 12/04 새 독립 판매 SKU **확정 0건**.
+- 가격·개발기간은 전부 과거 원장 추정/산술 계산. 크몽 최저가·수수료·수요·수정/AS 비용 미조사. 라이선스 종속물·Windows 실기기·고객 환경·판매 게시 **NOT_RUN**.
