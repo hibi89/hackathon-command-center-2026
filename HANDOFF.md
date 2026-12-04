@@ -24,3 +24,6 @@
 
 ## 2026-12-04 KST — 모델 역할 V3 확정 (docs-only)
 - 사용자 직접 승인: High 구현·통합·최종 인수 / Luna 실환경·단순 환경 수정 / Sol Max 독립 기술·보안 및 독립 UI/UX 두 검수. 기존 모델 분담 폐기, 안전 및 기존 해총 주임무 불변. 정책만 반영, 개발/검증 진척 +0. 기준 중앙 SHA ff2f1072cac859e1fbc74c11eb772be2d46ba7b4. 실제 모델 실행/가용성 NOT_RUN/MODEL_UNVERIFIED.
+
+## 2026-12-04 KST — 프론트엔드 방식 03 등록
+- [방식 03 정본](docs/strategy/FRONTEND_METHOD_03_DIRECT_WEB_20261204.md): 사용자 요청에 따라 AX Web Inspector 직접 HTML/CSS/JS 방식 추가. 실제 소스 0af152a2817e942a0041605e1be407228f346814, 기존 제품 기록 HEAD 618bddb65a1cbae2316d500e80a5978b130f24a4. BE 연결/Windows/독립검수 미완료, 기존 방식·공식률·출시 상태 변경 없음.

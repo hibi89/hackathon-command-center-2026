@@ -97,3 +97,5 @@ KIC는 `hibi89/hibi89-kic-proofinvest` 저장소 `lead/kic` 브랜치의 [`docs/
 - 활성 16종 및 후보 PREP·FFAX·Factory AX 등의 담당자는 제품별 `AGENTS.md` 최상단 `KMONG_WORK_TARGET_GATE_20261112`를 필수 확인한다. 실제 착수 시 중앙 표에 `**[작업중]**` 기입·커밋, 목표 숫자·근거를 기록한다.
 - **검증된 목표 완성률에 도달하기 전에는 일시중단·종료·다른 제품 전환을 이유로도 표시를 해제할 수 없다.** 도달·검증한 뒤에만 본인 표시를 제거하고 커밋을 확인한다. 다른 담당자의 표시나 상품 완성률을 추정해 수정하지 않는다.
 - 표시는 미달성 목표의 추적 표식이며 자동 실행 증명이 아니다. 허브 갱신 실패 시 `KMONG_HUB_SYNC_PENDING` 기록.
+
+> **[OWNER_FRONTEND_METHOD_03_20261204]** 사용자 승인 제3 프론트엔드 구현 방식: [Direct Web Reference Implementation](docs/strategy/FRONTEND_METHOD_03_DIRECT_WEB_20261204.md). 기존 1·2번 방법 및 제품별 설계 보존. 실제 HTML/CSS/JS와 Chromium 비교 기반, 로컬 BE 연결/권한·안전/검증/출시 관문 유지. 단순 이미지·시안은 기능 코드 완료 아님.
