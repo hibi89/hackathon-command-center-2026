@@ -83,3 +83,64 @@
 - **원본 존재 확인:** 위 3개 GitHub 저장소의 API 메타데이터만 12/05 재조회. SPDX 표시는 Waza MIT, GroundGraph Apache-2.0, DevWorkflow MIT이며 이는 LICENSE 전문·종속물 법적 감사 완료를 의미하지 않는다. 실제 도입은 **HOLD/비교시험 후보**다.
 - **상품화 상태:** 기존 상품군 유지, 연계 기록으로 신규 SKU·구현 완료·검증 완료·유료 서비스·고객 자료 처리·배포·권한 변경 없음.
 
+
+
+### 12/04 대화 보고 추가 관측 — 09:00 KST 별도 스냅샷 (과거 원문 이관)
+
+기존 05:00 KST 자료의 16건·+9,617과 달리, 사용자 제공 09:00 KST 보고서의 외부 Trending Repos는 16건·**+9,603**으로 기재됐다. **서로 다른 조회시각의 외부 관측**을 모두 보존하고 공식 GitHub 일간 순위로 취급하지 않는다. 원격 재측정 NOT_RUN.
+
+| 순번 | 원본 저장소 | 당시 증가 표시 |
+|---:|---|---:|
+| 1 | https://github.com/elementalsouls/Claude-BugHunter | +1,422 |
+| 2 | https://github.com/firecrawl/firecrawl | +966 |
+| 3 | https://github.com/obra/superpowers | +904 |
+| 4 | https://github.com/XiaoYouChR/Ghost-Downloader-3 | +833 |
+| 5 | https://github.com/cathrynlavery/diagram-design | +759 |
+| 6 | https://github.com/zhouxiaoka/autoclip | +694 |
+| 7 | https://github.com/mvanhorn/last30days-skill | +689 |
+| 8 | https://github.com/HKUDS/CLI-Anything | +585 |
+| 9 | https://github.com/jingyaogong/minimind | +513 |
+| 10 | https://github.com/google-labs-code/stitch-skills | +490 |
+| 11 | https://github.com/toeverything/AFFiNE | +446 |
+| 12 | https://github.com/mjmirza/app-store-compliance | +402 |
+| 13 | https://github.com/Tracer-Cloud/opensre | +365 |
+| 14 | https://github.com/cursor/plugins | +290 |
+| 15 | https://github.com/openvinotoolkit/openvino | +126 |
+| 16 | https://github.com/nginx/nginx | +119 |
+
+동일한 12/04 대화 보고에서 TrendRepo의 별도 기준 09:20 KST 집계는 forma +2,939; Lyra +486; lily +381; OrcaRouter-Lite +371; g1-multiline-research +333; douban-backup +283; Darner +377; agy-fast +330; FreeHand +573으로 표기됐다. 두 외부 출처의 수치는 합산하지 않는다.
+
+해당 시각의 상품화 TOP3 제안은 웹사이트 종합 진단 7.5만~22.5만원, 코드·SQL 구조 시각화 12.5만원, AI API 사용료 관리 10만원이다. 모두 가격 추정·수요 및 상업권 미확인, 중복 신규 SKU 없음. 프로젝트 연계표는 TECH_PROJECT_LINKAGE.md 2026-12-04 섹션 참조.
+
+
+### 대화 원문에서 복원한 12/05 외부 일간 목록 (09:00 KST 당시 보고, 재조회 아님)
+
+당시 보고서에서는 공식 Trending 접속 실패, TrendRepo 접속 실패, Trending Repos 외부 집계 10건, **표시 스타 증가 합계 +2,183**으로 기재했다. 이번 이관에서 외부 조회 및 원본 10개별 README/LICENSE·릴리스 검증 NOT_RUN.
+
+| 외부 순위 | GitHub 원본 저장소 | 당시 Today 표시 | 당시 총 스타 표시 |
+|---:|---|---:|---:|
+| 1 | https://github.com/mattpocock/skills | +694 | 339,511 |
+| 2 | https://github.com/andrewyng/openworker | +297 | 20,401 |
+| 3 | https://github.com/cursor/plugins | +279 | 21,645 |
+| 4 | https://github.com/thesysdev/openui | +231 | 17,167 |
+| 5 | https://github.com/TauricResearch/TradingAgents | +215 | 125,083 |
+| 6 | https://github.com/ChromeDevTools/chrome-devtools-mcp | +158 | 60,596 |
+| 7 | https://github.com/ravindu644/Droidspaces-OSS | +135 | 3,067 |
+| 8 | https://github.com/Infisical/infisical | +66 | 31,341 |
+| 9 | https://github.com/Universidade-Livre/ciencia-da-computacao | +59 | 21,302 |
+| 10 | https://github.com/bitcoin/bitcoin | +49 | 91,018 |
+
+당시 분류: skills(개발 스킬), openworker(세부 기능 미확인), cursor/plugins(개발 플러그인), openui(생성형 UI), TradingAgents(금융 연구), chrome-devtools-mcp(브라우저 진단), Droidspaces-OSS(Android/Linux 환경), Infisical(비밀정보 관리), ciencia-da-computacao(컴퓨터공학 교육), Bitcoin(블록체인 연구). 정확 스타 수치는 **당시 보고에 실린 값**이며 현재 재검증 결과가 아니다.
+
+#### 순위 밖 핵심 발견 및 기존 프로젝트 연계
+- [Microsoft Waza](https://github.com/microsoft/waza): 에이전트 실행·스킬의 반복 평가 근거 관리 연구; 해총·HAE/LA·MLA/EAI 대상으로 합성 시나리오 10개 비교시험 제안. 당시 보고에 v0.42.2(12/02)로 기재, 이번 릴리스 재확인 NOT_RUN.
+- [GroundGraph](https://github.com/kyanosq/groundgraph): 코드·요구사항·테스트 관계 그래프 연구; DBVORA·REQ Evidence Auditor·KIC에 적용 가능성, 합성 REQ 20개 관계 검증 제안.
+- [DevWorkflow](https://github.com/programinglive/dev-workflow): 로컬 개발 절차·증거·체크포인트 연구; 기존 해총 SWU 정책 대체 없이 부분 비교 제안.
+- 기타 보조 연구 후보: [CodeGraph](https://github.com/codegraph-ai/CodeGraph), [CodeGraph MCP](https://github.com/StarQuant/codegraph-mcp), [Atlas](https://github.com/yoavkozokabab-blip/atlas-repo), [Adaptive AI Orchestrator](https://github.com/1Dhiraj/adaptive-ai-orchestrator). 정확 라이선스 원문·Windows 실기기·고객 재배포 체인 NOT_RUN.
+
+#### 당시 크몽 상품화 TOP3 (추정, 신규 판매 확정 아님)
+- 코드·SQL 구조 시각화: 제안가 12.5만원, 2~4일 추정.
+- AI 개발환경·스킬 구성: 제안가 6만~10만원, 1~3일 추정.
+- 웹사이트 종합 진단: 제안가 7.5만~22.5만원, 1~4일 추정. 기존 AX Web Inspector 보완 기술 참고.
+
+기술→기존 프로젝트의 상세 12행은 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md)에 보존. 당시 12/05 보고서에서 전재한 역사적 관측으로, 실제 GitHub 자동저장·상업배포·구현 완료·검증 완료를 뜻하지 않는다.
