@@ -73,3 +73,13 @@
 - 외부 시각·수치: https://trending.ddewhurst.com/ (12/03 20:00 UTC), https://www.trendrepo.dev/ (12/03 21:20 UTC)
 - 원본 API/README/LICENSE: 위 GitHub 링크의 `README.md`/`LICENSE` 및 repo metadata; 개별 명시는 12/04 조회 결과.
 - 최신 원격 정본: `github-trending-daily`의 해당 파일; 중앙 `kmong-productization` 30개 마스터는 **읽기 전용**.
+
+## 2026-12-05 — DAILY-2026-12-05 / 프로젝트 연계표 이관 보완 (10:05 KST 대화 기준)
+
+> **기록 범위:** 12/05 일간 ChatGPT 조사에서 제안한 ‘기존 프로젝트 연계’와 핵심 기술 분석을 GitHub 원장에 누락 없이 보관하기 위한 보완. 오늘 공식 Trending TOP20·외부 순위·시장 가격 등을 이 작업에서 재조사하지 않았으므로 **해당 전체 12/05 일간 순위/조사는 여전히 PARTIAL**. 이 기록은 새로 검증된 공식 순위나 실제 제품 기술 도입 증거가 아니다.
+
+- **별도 누적 연계 원장:** [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md)의 `2026-12-05` 섹션에 해총, HAE·LA, SOVIA, DBVORA, REA_WEB·FFAX, KIC, PayPal, UGREEN, candle_scraper, MLA·EAI, IAE_dev와 REQ Evidence Auditor 상세 분석 연계까지 기록했다. 12/04 대화 보고 연계표도 같은 원장에 복원했다.
+- **주요 비교시험 후보:** [Microsoft Waza](https://github.com/microsoft/waza) (SWU/AI 실행 검증 근거), [GroundGraph](https://github.com/kyanosq/groundgraph) (REQ·코드·테스트 관계 그래프), [DevWorkflow](https://github.com/programinglive/dev-workflow) (개발 절차·체크포인트). 실제 각 제품 최신 HEAD와의 구현 비교, Windows 실행, 효율 실측, 상업 배포 권리/NOTICE/종속물 검사는 **NOT_RUN**.
+- **원본 존재 확인:** 위 3개 GitHub 저장소의 API 메타데이터만 12/05 재조회. SPDX 표시는 Waza MIT, GroundGraph Apache-2.0, DevWorkflow MIT이며 이는 LICENSE 전문·종속물 법적 감사 완료를 의미하지 않는다. 실제 도입은 **HOLD/비교시험 후보**다.
+- **상품화 상태:** 기존 상품군 유지, 연계 기록으로 신규 SKU·구현 완료·검증 완료·유료 서비스·고객 자료 처리·배포·권한 변경 없음.
+

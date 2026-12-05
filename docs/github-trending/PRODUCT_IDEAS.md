@@ -168,3 +168,10 @@
 - **3D CLI 연구**: [forma](https://github.com/wrong-nebula/forma) API GPL-3.0 표시. 상업 EXE의 라이선스 의무·실행 검증 전 소스 통합/재배포 HOLD, 신규 판매 제안 없음.
 - 지난 12/1~3 보고에서 논의된 LeanREA·Unslop Anything은 원본 식별 미확인 유지. 기존 크몽 30개 마스터 및 조사 이력 보존, 12/04 새 독립 판매 SKU **확정 0건**.
 - 가격·개발기간은 전부 과거 원장 추정/산술 계산. 크몽 최저가·수수료·수요·수정/AS 비용 미조사. 라이선스 종속물·Windows 실기기·고객 환경·판매 게시 **NOT_RUN**.
+
+## 2026-12-05 기존 프로젝트 연계 기술 원장 분리 및 상품 중복 통제
+
+- 기술→기존 프로젝트→구체적 활용 기능→도입/비교 판단→검증 상태의 **일간 누적 상세표**는 [TECH_PROJECT_LINKAGE.md](TECH_PROJECT_LINKAGE.md)의 날짜별 섹션을 정본으로 삼는다. 2026-12-04 및 12-05 대화 일간 보고의 연계표를 보존했다.
+- 12/05 코드·SQL 구조 시각화([GroundGraph](https://github.com/kyanosq/groundgraph)), AI 개발환경·스킬 검증([Waza](https://github.com/microsoft/waza), [DevWorkflow](https://github.com/programinglive/dev-workflow)), 웹사이트 종합 진단([Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp))은 **기존 상품 후보/AX Web Inspector의 기능 보완 제안**이다. 이 기록으로 신규 SKU를 자동 확정하거나 고객용 프로그램의 기술 도입이 완료된 것으로 처리하지 않는다.
+- 현재 최신 제품 HEAD 비교·실제 테스트·LICENSE 원문·종속성·API 이용비·Windows 실기기·판매 검증: **NOT_RUN**. 사용자 승인 없는 기존 후보 삭제/가격 확정/코드·배포 변경 없음.
+

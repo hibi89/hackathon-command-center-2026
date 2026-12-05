@@ -245,3 +245,16 @@
   - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — 2026-12-04 Repo API; 생성 2026-12-02, SPDX GPL-3.0 표시. 3D CLI/MCP 설명·TrendRepo 급상승 연구. README/LICENSE 원문·실행 미검증, EXE 판매 도입 HOLD.
 - 기존 개별 재확인: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) README 54종, API MIT; [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) LICENSE Apache-2.0 표제·API SPDX; [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) LICENSE MIT 원문. 종속물·상업 통합 미감사.
 - GitHub 8개 영역 제한 검색 수행. 상품 중복 신규 생성 0건. 과거 12/1~3 보고는 12월 일간 문서에 요약 복원했으며 독립 재검증 아님.
+
+## 2026-12-05 연구 후보 원본 확인 — 일간 연계표 보존
+
+아래는 12/05 대화 보고의 핵심 3개를 GitHub **Repo API 메타데이터**로 다시 확인해 보존한 기록이다. 실제 LICENSE 전문, README 세부 근거, 종속성, Windows 실행과 기존 제품의 도입 검증은 모두 **NOT_RUN**. 이전 이력/첫 발견일은 덮어쓰지 않는다.
+
+| 원본 repo | 12/05 API 메타데이터 확인 | 확인 범위 / 남은 검증 | 활용 연결 |
+|---|---|---|---|
+| [microsoft/waza](https://github.com/microsoft/waza) | 저장소 확인; SPDX MIT 표시 | 메타데이터만; LICENSE 원문·평가 실행 NOT_RUN | 해총·HAE/LA·MLA/EAI 시험 검토 |
+| [kyanosq/groundgraph](https://github.com/kyanosq/groundgraph) | 저장소 확인; SPDX Apache-2.0 표시 | 메타데이터만; LICENSE 원문·그래프 정확도 NOT_RUN | DBVORA·KIC·REQ Evidence Auditor 연구 |
+| [programinglive/dev-workflow](https://github.com/programinglive/dev-workflow) | 저장소 확인; SPDX MIT 표시 | 메타데이터만; LICENSE 원문·로컬 실행 NOT_RUN | 해총·UGREEN 개발 절차 보완 |
+
+상세 연계표: [TECH_PROJECT_LINKAGE.md](TECH_PROJECT_LINKAGE.md). 이 세 원본을 실제로 재검증하지 않은 이전 보고의 사실까지 검증 완료로 변경하지 않는다.
+
