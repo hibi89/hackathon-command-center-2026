@@ -1,3 +1,5 @@
+> **[OWNER-KMONG-FEASIBILITY-GATE-20261205 · ACTIVE · 사용자 확정]** 신규 Trending 상품은 [상품화 사전 게이트](docs/strategy/KMONG_PRODUCTIZATION_FEASIBILITY_GATE_20261205.md)에 따라 설치·실행 25 / 직접 재사용 20 / 상용·재배포 권리 20 / 의존성·통합 15 / 안정성 10 / 수익성 10으로 근거 기반 평가(80+ 우선, 60~79 조건부, 0~59 후순위, 미확인 UNASSESSED). 점수와 별도로 무료·법적 적합·고객 재현성·안전/승인 필수 게이트, 본개발 전 실제 지원 환경 최소 실행물 확인. 공식 엔진·CLI/API·단순 런타임·검증된 공통 모듈 우선. 권리/보안/실행 차단 시 HOLD. 주 1~2개·50% 가격·V3.1/기존 요구·임무 잠금 유지. 제품 진척·출시 승인 아님. 중앙 시작 HEAD 424fffa2c04f9d3a4bd5c091170c6b1b1dedc2c4. docs-only; 제품 진척 +0, 실행 NOT_RUN, 효율 UNMEASURED.
+
 > **[2026-12-05 KST · OWNER-KMONG-WEEKLY-QUALITY-20261205 · 정책 변경만]** 주 1개 기본/최대 2개, 최소 핵심 실행물 조기 Luna 실환경 검증, V3.1 최종 감사 순서 유지. 상품률·기존 코드·출시 HOLD 불변. 시작 중앙 SHA 1ce7b9601c55163b16bb801160ee540b019f43f6.
 
 > **[OWNER-EXECUTION-ROLES-V3.1-20261205 · ACTIVE · 정책 변경만]** [§0J](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md) / [§0E](docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md): High 개발·Luna 실환경 실행·High 수정·Luna 전체 재검증 후 Sol Max 정규 독립 감사 2종, High/Luna 수정·재검증·인수, 사용자 GO 이후 Luna 등록. 기존 감사 증거·제품 공식률·출시 HOLD·해총 임무 보존. 정책 변경 진척 +0, 실실행 NOT_RUN, 효율 UNMEASURED. 시작 HEAD e5faa30a8392879890a5cbf3c4c1e877be2ad490.
