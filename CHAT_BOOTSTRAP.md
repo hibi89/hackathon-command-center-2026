@@ -1,3 +1,13 @@
+# 해총 중앙 — 최신 시작점 (OWNER-EXECUTION-ROLES-V3.1 / 2026-12-05 KST)
+
+**[OWNER-EXECUTION-ROLES-V3.1-20261205 · ACTIVE · 사용자 확정]** 기본 순서는 ① 웹 GPT High 최종설계·P1 전체 BE/FE 구현 및 필수 국소검사 → ② Codex Luna Extra High 실환경 실행·빌드·오류 재현 → ③ 웹 High 코드 결함 수정·통합 → ④ Luna 지원 OS/PC 전체 실환경 검증 및 변경분 재검증(High가 P2 전체를 총괄) → ⑤ Codex GPT-6.2 Sol Max 독립 기술·아키텍처·코드·보안 검수와 별도 독립 UI/UX 검수 → ⑥ 웹 High 수정·통합 및 Luna 실환경 재검증, 필요한 독립 재검수 후 High 최종 인수 → ⑦ 사용자 상용 GO 후 Luna 크몽 등록. ②~④는 필요한 만큼 반복하되 불필요한 호출·중복검사를 피한다. Windows EXE/OS/Sandbox/장치/실브라우저 등은 실제 지원 환경인 사용자 PC(이 컴퓨터)에서 실행하고, 클라우드는 실제 동등 환경이 입증되거나 OS 독립 작업일 때만 사용한다.
+
+**정규 Sol Max 투입 게이트:** P1 구현 100% 후보 및 제품 고유 P2 진입 게이트를 충족하고, High/Luna의 필수 전체 CI·통합·실환경 기능/보안/회귀·실제 UI 실행 증거와 일반 오류 수정·재검증을 동일 제품 기준 SHA(또는 소스/빌드 입력 동일성을 입증한 문서 전용 후속 SHA)에 확보한 뒤에만 두 독립 감사를 요청한다. 필수 선행 실행 FAIL/NOT_RUN·환경 차단을 숨기거나 단순 SKIP을 PASS로 간주하지 않는다. 독립 감사 자체의 PASS는 투입 전 요구하지 않는다. 미해결 선행 출시 차단은 정규 감사 진입 보류; 기존의 필수 고위험 조기 전문지원 예외(High 원인·대안·순이익·사용자 승인)와 즉시 안전검사는 유지한다. 독립 감사는 같은 기준 SHA의 별도 세션/결과로 수행하며, 변경 범위는 다시 검증하고 필요한 독립 재감사를 거친다. 이미 수행한 감사·발견·실패 증거는 보존한다. 모델 설정/가용성 미확인은 MODEL_UNVERIFIED, 실제 미실행 NOT_RUN. 토큰 절감·속도는 실측 전 UNMEASURED. 제품 요구·SWU/REQ·2+2·권리·보안·CI·사용자 GO 및 해총 임무 잠금 불변.
+
+**정본:** [중앙 §0J](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md) / [SWU §0E](docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md). 해총 단독 `ㄱ`/`ㄱㄱ`은 [중앙 GitHub App 미션](data/haechong_active_mission_20261115.json)만 재개한다. 제품 채팅은 고정 repo/branch의 최신 HEAD→AGENTS→HANDOFF→STATUS→REQ→최종설계→코드/큐를 확인한다. High가 P1 구현 및 P2 총괄을 직접 책임지고 자동 Instant 전환하지 않는다.
+
+## 아래 구형 부트스트랩은 역사이며 현행 V3.1과 상충하는 실행 순서는 폐기
+
 # 해총 중앙 — 최신 시작점 (OWNER-DEV-EXECUTION-V2.1 + SWU-CPAA / 2026-11-17 KST)
 **[OWNER-P1-HIGH-CPAA-WE-20261118]** 지금은 웹 Sol High가 High 설계와 Instant 몫 P1 실제 구현까지 직접 수행한다. CPAA로 임계 SWU를 선택하고 단일 GPT SWU-WE로 1~6개 웨이브를 한 `ㄱ`에 안전하게 반복. 12월 정책 변경 후에도 실제 모델 가용성·사용자 전환 결정 확인 전 Instant 자동 교체 금지. High 자기 설계/일반 오류 우선 해결, Sol Max는 선택적 전문 지원. [중앙 §0J](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md). 해총 단독 `ㄱ` GitHub App 임무 잠금, P1/P2·GO 불변. (아래 기존 Instant 즉시 실행 문구보다 본 최신 역할 지시가 우선.)
 **[SWU-CPAA-20261117]** P1 SWU 크기·REQ·2+2 보존. Instant 기본 구현, 고난도/필수 임계경로는 제품 개발자가 0회 실패부터 Codex GPT-6.1 Sol Max 직접 구현을 요청 가능. 비용·가용성·의존성/병렬 충돌과 총완료시간을 판단하고 `Codex|Work`를 지정한다. [V2.1 §0I](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md)와 [공통 SWU §0D](docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md)가 우선한다. 해총 단독 `ㄱ`은 GitHub App 고정 임무. P1 정책 코드 변경에 따른 제품 진척 +0, 속도 효과 `UNMEASURED`.
