@@ -6,6 +6,102 @@
 > 기본 필드: 조사일 · 적용 프로젝트 · 기술/원본 URL · 활용 기능 · 비교/도입 판단 · 검증 상태. 기술/제품 설명과 라이선스·비용은 독립 검증을 구분한다.
 > 상품화 관련 검토는 [PRODUCT_IDEAS.md](PRODUCT_IDEAS.md), 원본 저장소 조사 이력은 [RESEARCH_HISTORY_INDEX.md](RESEARCH_HISTORY_INDEX.md), 날짜별 전체 조사는 [2026-12 DAILY](2026-12/DAILY.md)를 따른다.
 
+## 2026-11-13~28 — 11월 일간 기술 연계 분석 역사적 보존
+
+현재 GitHub 2026-11 DAILY의 기존 '분석' 절에 실제 남아 있는 **13개 날짜**의 연계 요약을 원문 문장 그대로 이관한다. 각 기술의 원본 URL은 해당 날짜 보고의 개별 프로젝트 표/원본 이력을 참고하며, 이 자리에서 이름만으로 임의 repo URL을 생성하지 않는다. 개별 프로젝트의 기존·현재 HEAD 비교는 **NOT_RUN**.
+
+### 2026-11-13 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: OpenBot 승인·감사 실행; SOVIA: codex-security 보안 근거; DBVORA: AI 코딩/스키마 분석 보조; REA_WEB: modern-web-guidance-src 웹 품질 기준.
+- KIC: Sure의 금융 UI 참고(금융 데이터·투자 조언 혼동 금지); PayPal WORKNOVA: OpenBot 결제 승인 흐름 감사; UGREEN: agent-skills 단계별 NAS 작업 안내; candle_scraper: llama.cpp 로컬 패턴 설명 실험.
+- 각 기술의 실제 호환성·라이선스·재배포 권한은 미검증. 기존 제품의 완성률을 변경하지 않음.
+
+### 2026-11-14 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: plannotator 승인·검수 워크플로; SOVIA: codex-security 보안 검토; DBVORA: open-code-review 정적 규칙 적용 연구; REA_WEB: modern-web-guidance-src + chrome-devtools-mcp 웹 품질 점검.
+- KIC: daily_stock_analysis 데이터·금융 해석 참고(투자 권유 금지); PayPal WORKNOVA: plannotator 인간 승인형 흐름; UGREEN: uptime-kuma NAS 서비스 가동률; candle_scraper: trading-skills 분석 절차. 모두 코드 통합 전 별도 검증 필요.
+
+### 2026-11-15 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE/PayPal WORKNOVA: plannotator 승인·검수 흐름; SOVIA/DBVORA: open-code-review, codex-security 정적·보안 감사; REA_WEB: modern-web-guidance-src, chrome-devtools-mcp 브라우저 품질.
+- KIC/candle_scraper: daily_stock_analysis, claude-trading-skills 리서치 절차 참고(투자 조언과 분리); UGREEN: uptime-kuma 로컬 NAS 감시. 기존 저장소 의존 없는 독립 상품은 아래 3개로 분리.
+
+### 2026-11-16 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- **HAE:** plannotator 승인·검수 단계; **SOVIA:** codex-security/open-code-review의 근거형 보안 판정; **DBVORA:** sure의 데이터/재무 UI 패턴 참고(AGPL 직접 코드 결합 주의); **REA_WEB:** modern-web-guidance-src + chrome-devtools-mcp의 브라우저·접근성 점검.
+- **KIC:** daily_stock_analysis·claude-trading-skills의 데이터 리서치 흐름 참고, 투자 조언과 분리; **PayPal WORKNOVA:** plannotator 인간 승인형 계약/결제 단계 참고(실제 PayPal 연동 별도); **UGREEN:** uptime-kuma NAS 상태 관찰(실 NAS 연동 미검증); **candle_scraper:** trading-skills 분석 프로세스 참고(기존 수집기 코드 변경 없음).
+- 12개 중 이력에 이미 관찰된 저장소만 확인되어 **신규 저장소 0개**. 이전 69개 조사 이력·30개 후보 삭제/재번호 매기기 금지.
+
+### 2026-11-17 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- **HAE:** ag-ui 승인형 FE, plannotator 검수, LoopForge 워크플로, SkillEvaluator 스킬 게이트. **SOVIA:** open-code-review/Claude-BugHunter 보안·감사 증거, ag-ui 승인 UI. **DBVORA:** Univer 데이터/문서 UI, ggml 로컬 추론 실험. **REA_WEB:** Chrome DevTools MCP + modern-web-guidance + stitch-skills로 품질/디자인 감사.
+- **KIC:** trading-skills의 리서치 체크리스트를 재무 근거 검토에 참고. **PayPal:** Univer 계약서/스프레드시트 및 ag-ui 승인형 워크플로 참고(실결제/개인정보 접근 금지). **UGREEN:** SkillEvaluator 스킬 품질 게이트·LoopForge 로컬 흐름 참고(실 NAS 미검증). **candle_scraper:** trading-skills 차트/리서치 프로세스 참고(수집기와 금융데이터 원본 유지).
+- 위는 기존 저장소와의 **연계 분석**이지 실제 호환성, 상업 라이선스, 기능 구현·CI PASS 증거가 아님. 기존 중앙 SVC-14/SVC-07/UPTIME OPS 후보와 중복되는 새 SKU 자동 생성 금지.
+
+### 2026-11-18 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: LoopForge 승인형 워크플로, AG-UI 진행상태 UI; SOVIA: paper-orchestra의 출처·검증 워크플로; DBVORA: Univer 문서·표 UI; REA_WEB: Svelte·Stitch Skills 디자인/구현 연구.
+- KIC: last30days-skill 자료 출처 확인 방식 참고(투자 조언 아님); PayPal: AG-UI 승인/Univer 문서 워크플로(실결제/원본 접근 금지); UGREEN: Arcane Docker 관리의 자체 운영 패턴(실 NAS 미검증); candle_scraper: 최근 30일 리서치와 데이터 수집 정확성 구분.
+- 기존 SVC-07/14, UGREEN, REA_WEB 및 11/17 독립 후보와 고객 납품물이 겹치는 경우 **중복 상품 생성 금지**. 기존 30개 후보/69개 연구 기록은 보존.
+
+### 2026-11-19 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: SkillEvaluator 스킬 품질 게이트 및 CLI-Anything 명령형 자동화; SOVIA: 스킬 감사·근거 기록; DBVORA: 데이터 CLI 진단; REA_WEB: Svelte/Solid UI 연구; KIC: 출처 기반 리서치(투자 조언 금지); PayPal: Appwrite 연계 검토만(실결제 금지); UGREEN: Arcane의 Docker 운영·복구(장비 실검증 없음); candle_scraper: n8n 작업흐름 및 데이터 수집 재현성. 이들은 기술 연계 아이디어이며 기존 제품 기능 구현 증거가 아니다.
+
+### 2026-11-20 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: opensre의 CI 장애 분류·원인 분석, CLI-Anything의 안전한 명령형 인터페이스. SOVIA: Claude-BugHunter·app-store-compliance의 정적 감사/근거 분류. DBVORA: CLI-Anything으로 DB 진단 CLI UX 참고(실제 DB 변경 금지). REA_WEB: diagram-design의 HTML/SVG 출력, AFFiNE의 지식관리 UI 연구. KIC: last30days-skill의 출처/시점 검증. PayPal: 앱 제출 전 결제 정책 점검 아이디어(실결제/스토어 배포 금지). UGREEN: nginx/opensre 운영 상태 가시화. candle_scraper: firecrawl의 출처·robots·약관 준수 데이터 수집 연구(유료 API 호출 금지).
+- 기존 HAE/SOVIA 등의 기능 완료·연동 완료 증거가 아니며, 독립 상품과 별도로 관리.
+
+### 2026-11-21 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: superpowers/CLI-Anything 개발 자동화; SOVIA: Claude-BugHunter 보안 증거 및 opensre 진단; DBVORA: CLI-Anything 데이터 진단 인터페이스; REA_WEB: diagram-design 및 stitch-skills UI 참고.
+- KIC: last30days-skill의 출처 검증; PayPal: app-store-compliance 결제/개인정보 심사 점검(실결제 미수행); UGREEN: nginx/opensre 운영 점검; candle_scraper: firecrawl의 수집 설계·출처/약관 검증(유료 API 미호출).
+
+### 2026-11-22 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: superpowers/CLI-Anything 개발 작업 표준화; SOVIA: Claude-BugHunter 보안 증거·opensre 진단; DBVORA: CLI 기반 데이터 진단; REA_WEB: diagram-design/Stitch UI 시안.
+- KIC: last30days-skill 출처 기반 조사; PayPal: app-store-compliance 앱 결제 정책 사전 점검; UGREEN: nginx/opensre 서버 운영; candle_scraper: firecrawl의 허가된 수집·출처 추적. 유료 API 및 실서비스 연결 미수행.
+
+### 2026-11-23 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+- HAE: superpowers/CLI-Anything 개발 작업 표준화; SOVIA: Claude-BugHunter 보안 감사·opensre 장애 진단; DBVORA: CLI-Anything 데이터 진단 인터페이스; REA_WEB: diagram-design/stitch-skills UI 참고.
+- KIC: last30days-skill 출처 기반 조사; PayPal: app-store-compliance 결제·개인정보 정책 점검; UGREEN: nginx/opensre 운영; candle_scraper: firecrawl 허가된 수집 구조. 호환성·비용·권한 미검증.
+
+### 2026-11-27 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-design; KIC last30days-skill; PayPal app-store-compliance; UGREEN opensre; candle_scraper firecrawl. 연계 제안, 실제 호환성 미검증.
+
+### 2026-11-28 — 과거 일간 연계 분석 원문 보존
+
+> 출처: [2026-11 DAILY 해당 날짜](2026-11/DAILY.md). 기록만 이관했으며 원본 대화 보고 전문, 개별 정확한 repo URL, 최신 코드 호환성, 라이선스·고객 실행 검사는 별도 **NOT_RUN**. 역사적 연구 제안이며 제품 도입이 아니다.
+
+HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-design; KIC last30days-skill; PayPal app-store-compliance; UGREEN opensre; candle_scraper firecrawl. 연계 제안, 호환성 미검증.
+
 ## 2026-12-04 — 대화 일간 보고의 프로젝트 연계표 보존
 
 출처: 2026-12-04 일간 조사 보고(대화 기록에서 이관). 아래 연계는 기능 기반 제안이며 최신 각 프로젝트 HEAD 비교·종속 라이선스·Windows 설치·실제 도입은 **NOT_RUN**. 12/04 대화 보고의 모든 10개 행을 보존한다.
