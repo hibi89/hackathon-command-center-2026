@@ -1,3 +1,5 @@
+> **[2026-12-05 KST · OWNER-KMONG-WEEKLY-QUALITY-20261205 · 정책 변경만]** 주 1개 기본/최대 2개, 최소 핵심 실행물 조기 Luna 실환경 검증, V3.1 최종 감사 순서 유지. 상품률·기존 코드·출시 HOLD 불변. 시작 중앙 SHA 1ce7b9601c55163b16bb801160ee540b019f43f6.
+
 > **[OWNER-EXECUTION-ROLES-V3.1-20261205 · ACTIVE · 정책 변경만]** [§0J](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md) / [§0E](docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md): High 개발·Luna 실환경 실행·High 수정·Luna 전체 재검증 후 Sol Max 정규 독립 감사 2종, High/Luna 수정·재검증·인수, 사용자 GO 이후 Luna 등록. 기존 감사 증거·제품 공식률·출시 HOLD·해총 임무 보존. 정책 변경 진척 +0, 실실행 NOT_RUN, 효율 UNMEASURED. 시작 HEAD e5faa30a8392879890a5cbf3c4c1e877be2ad490.
 
 > **[OWNER-EXECUTION-ROLES-V3-20261204 · BASE ROLES · V3.1 순서 우선]** [중앙 정본 §0J](docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md): High 설계·실제 구현·검증 총괄/수정·UI 구현·인수 / Luna EH 실환경 실행·재현 및 단순 환경 수정 / GPT-6.2 Sol Max 독립 기술·보안 검수와 별도 독립 UI/UX 검수. Astra 고정 배정 및 Instant 전환, Sol Max 일반 구현/전체 P2 실행 역할 폐기. 정책 변경만, 제품 진척 +0. 모델 가용성 MODEL_UNVERIFIED/실행 NOT_RUN. 안전/승인/해총 임무 잠금 유지. 정책 파일 기준 23dbc364e2f1616e9751b9459a52334e90a12bab.
