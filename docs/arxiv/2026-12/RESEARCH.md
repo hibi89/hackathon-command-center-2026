@@ -39,3 +39,35 @@ Official announcement 2026-11-30 (cs.AI/cs.SE recent lists); v1 dates checked on
 - No new customer problem IDs; full 19 SKU catalog not independently reread. Prices/lead times unvalidated. Customer-authorized local copies only, no secrets, independent acceptance, original preservation, license/NOTICE/dependency/model/data rights review before commercial use. NOT_BUILT / RELEASE HOLD; no registration.
 
 Sources: https://arxiv.org/list/cs.AI/recent ; https://arxiv.org/list/cs.SE/recent
+
+
+## ARXIV-2026-12-08
+
+run_id: ARXIV-2026-12-08-RECOVERY-1204
+
+Recovery of five candidates first discovered 2026-12-04, absent from index at start HEAD c2640f8a00e21a4061c3f7408633a635bc1e9644. Announcement 2026-12-03 per prior run's official list observation (not independently reconfirmed for each ID today). Individual arXiv abstract and v1 history verified today; full text audit pending. Unless stated, public code URL unverified; README, LICENSE original, NOTICE, dependency/model/data rights unverified for all. No code reuse. Windows GTX1050Ti/16GB CPU-first synthetic MVP estimates based on small rules/schema/fixtures, not measured; integration and independent acceptance excluded. Project mapping is provisional, not a fresh product-source audit.
+
+### MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing
+- https://arxiv.org/abs/2612.02506 — v1 2026-11-30 UTC.
+- Author abstract evidence: 900 attempts: 400 solved, 172 merge-ready; seven Vue tasks improved merge readiness 23% to 49% after harness changes. Small intervention sample, judge-dependent. Code https://github.com/relai-ai/agent-eval-loop (repository page accessed; README/LICENSE/NOTICE/dependencies not separately verified).
+- Proposed application: HAE/REQ Evidence Auditor: independent scope, test and report checks; 8–16h; fixtures for passing tests with wrong scope.
+
+### Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
+- https://arxiv.org/abs/2612.04234 — v1 2026-12-02 UTC.
+- Author abstract evidence: 95 defects across 57 agent commits; inconsistent sources of truth and incomplete propagation; single deployed system, poster study.
+- Proposed application: FFAX/EAI: cross-module contract fixtures and change propagation checks; 8–16h; verify global invariants.
+
+### "I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows
+- https://arxiv.org/abs/2612.03914 — v1 2026-12-02 UTC.
+- Author abstract evidence: 2,175 evaluations, 145 prompts, 15 models; pooled two models 36.2% vs other 13 5.8% silent overrides. Prompt suite and judging specific; not universal model ranking.
+- Proposed application: HAE/MLA: compare structured approved instructions to output; 6–12h; distinguish legitimate safety refusals from silent edits.
+
+### Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries
+- https://arxiv.org/abs/2612.02524 — v1 2026-12-01 UTC.
+- Author abstract evidence: Controlled three-model analysis: effect-aware interfaces reduced duplicate effects by 0.569 and unsafe commits by 0.500; postcondition checks reduced false terminal claims by 0.278. Fault-specific controlled results.
+- Proposed application: MLA/EAI: SQLite operation journal, idempotency and readback; 8–16h; inject timeout after commit, stale read and restart.
+
+### DUNE: Keeping Derived Memories Consistent with Changing Facts
+- https://arxiv.org/abs/2612.03740 — v1 2026-12-02 UTC.
+- Author abstract evidence: 3,200 two-session scenarios; source update 84.8%, derived update 73.6%. Benchmark-specific; no local reproduction.
+- Proposed application: MLA/EAI: dependency graph in SQLite, invalidate derived facts; 6–12h; test cycles, stale facts and deletion.
