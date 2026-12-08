@@ -47,3 +47,10 @@
 - ARXIV-IDEA-SQL-MEM-01 / DBVORA: 2611.36905; DB operators, read-only workload regression report and reproducible fixtures; KRW 100k–250k / 2–4 days / medium; change-directed workloads; existing extension.
 - ARXIV-RD-HARNESS-01: 2611.35997 internal memory application checks; no new SKU.
 - No new customer problem IDs; full 19 SKU catalog not independently reread. Prices/lead times unvalidated. Customer-authorized local copies only, no secrets, independent acceptance, original preservation, license/NOTICE/dependency/model/data rights review before commercial use. NOT_BUILT / RELEASE HOLD; no registration.
+
+
+## 2026-12-08 recovery review — ARXIV-2026-12-08-RECOVERY-1204
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.02506, 2612.04234, 2612.03914; small teams and outsourcing clients; independent merge-readiness and cross-module contract report; KRW 100k–300k / 2–4 days / medium-high; detects scope drift despite passing tests.
+- ARXIV-RD-HARNESS-01 internal research: 2612.02524; hypothetical automation operator recovery test pack with fault-injection evidence, KRW 100k–300k / 2–5 days / medium-high; distinguishes committed effects from retries.
+- ARXIV-RD-TREEMEM-01 internal research: 2612.03740; hypothetical local agent operator memory consistency report and replay fixtures, KRW 80k–200k / 2–4 days / medium; dependency invalidation rather than retrieval alone.
+- No new IDs/SKUs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, no secrets, original preservation, independent acceptance and commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
