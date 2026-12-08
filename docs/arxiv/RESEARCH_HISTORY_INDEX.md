@@ -56,3 +56,12 @@ Run: `ARXIV-2026-11-27-1130-KST`; 5 new IDs.
 | [2611.35997](https://arxiv.org/abs/2611.35997) | 2026-12-01 | memory | Official announcement 2026-11-30; v1 2026-11-26; abstract checked; code/README/LICENSE/NOTICE/dependencies unverified |
 
 Run: `ARXIV-2026-12-01-1130-KST`; 5 new IDs.
+
+
+| [2612.02506](https://arxiv.org/abs/2612.02506) | 2026-12-04 | merge readiness | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
+| [2612.04234](https://arxiv.org/abs/2612.04234) | 2026-12-04 | integration defects | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
+| [2612.03914](https://arxiv.org/abs/2612.03914) | 2026-12-04 | instruction compliance | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
+| [2612.02524](https://arxiv.org/abs/2612.02524) | 2026-12-04 | recovery | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
+| [2612.03740](https://arxiv.org/abs/2612.03740) | 2026-12-04 | memory | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
+
+Run: `ARXIV-2026-12-08-RECOVERY-1204`; 5 recovered IDs.
