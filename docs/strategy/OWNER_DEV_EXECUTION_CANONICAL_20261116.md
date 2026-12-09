@@ -1,5 +1,8 @@
 # OWNER DEV EXECUTION CANONICAL V3.2 — High/Luna 주력 · Luna 독립 감사 · Sol Max 난제 전용
 
+**[OWNER-KMONG-DAILY-SPRINT-20261210 · ACTIVE FROM 2026-12-14 KST THROUGH 2027-01-31 · 사용자 확정]** [일일 상품화 V4 정본](KMONG_DAILY_RELEASE_SPRINT_20261210.md)이 해당 기간 크몽 경량 트랙의 상충하는 기존 주 1~2개, 모델 배정·Luna A/B 독립 감사·신규 경량 제품 디자인 시안 절차보다 우선한다. 12/13까지 해커톤 필수 마무리, 12/14부터 하루 고유 상품 1개 등록 신청·총 49개 목표. Plus 유지·추가 결제 없음; 웹 High P0/P1/P2·기술/코드/보안/UI 검수·수정·최종 인수 전담, Codex Luna EH 실제 고객 환경 실행/단순 환경 문제/증거 및 사용자 GO 후 크몽 등록 담당. Sol Max 및 Astra 추가 호출 금지. 자기검수는 독립 검수 PASS 아님; 별도 독립 감사 NOT_RUN/정책 면제 경량 트랙에 한정, 제품 고유 필수 독립 감사 미충족 시 HOLD. 권리·필수 CI/안전·수용조건·원본·기존 기능·가격 50%·출시 GO·해총 ㄱ 임무 잠금 유지. 등록 신청/실제 게시/유료 판매/정산 별도. 1/31 실수익 평가 후 연장 또는 중단 사용자 결정. 정책 변경만, 제품 진척 +0, 실환경/등록 NOT_RUN, 속도 UNMEASURED, 타 repo NOT_PROPAGATED. 기준 HEAD cc09262eb2283fdd8a7b5b53763c63cbea749ad6.
+
+
 ## 0J. OWNER-EXECUTION-ROLES-V3.2-20261205 — 최신 사용자 확정
 
 **[OWNER-EXECUTION-ROLES-V3.2-20261205 · ACTIVE · 사용자 확정 · V3/V3.1 상충 모델 배정 대체]** 웹 High가 P0/P1 실제 설계·코딩·통합, P2 총괄·결함 수정·내부 사전감사·최종 인수 담당. Codex Luna Extra High가 실제 PC/지원 OS·빌드·재현·환경 검증 및 전체 회귀 담당. 정규 최종 독립 감사는 **Codex Luna EH 별도 새 세션 A(기술·아키텍처·코드·보안), 별도 새 세션 B(UI/UX)**로 각각 수행한다. Sol Max 정규 고정 감사 2회 배정은 폐기한다. 순서: 상품화 사전 게이트 → High 핵심 BE → Luna 조기 실환경 → High 나머지 P1/통합 → Luna 전체 P2 및 High 수정/재검증 → 동일 고정 SHA Luna 독립 감사 A/B → High 수정·Luna 재검증/필요 독립 재감사·High 최종 인수 → 사용자 GO → Luna 크몽 등록.
