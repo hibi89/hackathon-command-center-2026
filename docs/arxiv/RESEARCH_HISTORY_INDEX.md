@@ -65,3 +65,12 @@ Run: `ARXIV-2026-12-01-1130-KST`; 5 new IDs.
 | [2612.03740](https://arxiv.org/abs/2612.03740) | 2026-12-04 | memory | First candidate discovery 2026-12-04; abstract/v1 verified 2026-12-08; full text and commercial rights pending |
 
 Run: `ARXIV-2026-12-08-RECOVERY-1204`; 5 recovered IDs.
+
+
+| [2612.07455](https://arxiv.org/abs/2612.07455) | 2026-12-08 | coding memory | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
+| [2612.06859](https://arxiv.org/abs/2612.06859) | 2026-12-08 | local coding | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
+| [2612.07503](https://arxiv.org/abs/2612.07503) | 2026-12-08 | recoverable memory | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
+| [2612.07500](https://arxiv.org/abs/2612.07500) | 2026-12-08 | routing | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
+| [2612.06203](https://arxiv.org/abs/2612.06203) | 2026-12-08 | requirements QA | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
+
+Run: `ARXIV-2026-12-11-RECOVERY-1208`; 5 recovered IDs.
