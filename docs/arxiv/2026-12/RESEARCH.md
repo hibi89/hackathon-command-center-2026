@@ -71,3 +71,42 @@ Recovery of five candidates first discovered 2026-12-04, absent from index at st
 - https://arxiv.org/abs/2612.03740 — v1 2026-12-02 UTC.
 - Author abstract evidence: 3,200 two-session scenarios; source update 84.8%, derived update 73.6%. Benchmark-specific; no local reproduction.
 - Proposed application: MLA/EAI: dependency graph in SQLite, invalidate derived facts; 6–12h; test cycles, stale facts and deletion.
+
+
+## ARXIV-2026-12-11
+
+run_id: ARXIV-2026-12-11-RECOVERY-1208
+
+Start HEAD 6da0a5a332f178ac58f8827c36b070478cae3aba. Prior 12/04 five IDs present in all relevant ledgers; no duplicate recovery. Five candidates first discovered 2026-12-08, individual official abstracts and v1 histories checked today. Announcement dates 12/07 for first four and 12/04 for last per prior observation, not independently reconfirmed. Full text audit and local reproduction pending. Except S-Code, public code URL unverified; README, LICENSE original, NOTICE, dependencies/model/data rights unverified for all. No reuse. Windows GTX1050Ti/16GB CPU-first synthetic MVP estimates, not measured; project mapping provisional, no fresh product source audit. Latest 12/10 official cs.AI/cs.SE lists screened partially; follow-up candidates 2612.15434, 2612.14628, 2612.14604, 2612.14398, 2612.15333 not individually verified. cs.DB/cs.CL separate screening pending.
+
+### Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents
+- https://arxiv.org/abs/2612.07455 — v1 2026-12-04 UTC.
+- Author abstract: success +10.6/+12.0 percentage points at two call budgets, 22–23% fewer calls per solved task; smaller gains on adapted benchmarks. Approval and two independent evaluators for shared skills. Code https://github.com/sai-foundation/s-code (repository page checked; README/LICENSE/NOTICE/dependencies not separately verified).
+- Proposed application: HAE/MLA: approved repair lessons with version-bound evidence; 8–16h schema, replay fixtures and approval checks; reject stale or unsafe lessons.
+
+### How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?
+- https://arxiv.org/abs/2612.06859 — v1 2026-12-04 UTC.
+- 70 notebooks, 27B/122B models; no significant gain after round eight; error-free but incorrect output gap 8.8–35.7%. Hardware/model mismatch: neither model fits 4GB VRAM.
+- Proposed application: MLA/EAI: bounded revision with deterministic output oracle and best-round retention; 8–16h; compare 4B baseline and cap runtime.
+
+### CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents
+- https://arxiv.org/abs/2612.07503 — v1 2026-12-04 UTC.
+- Controlled procurement benchmark: Qwen3-4B fault-weighted accuracy +12.9–23.5 points vs baselines; task-specific storage and fault assumptions.
+- Proposed application: MLA/EAI/HAE: SQLite provenance and complementary evidence paths; 10–20h; inject missing records, enforce access restrictions and fail closed.
+
+### Three Types of Cost-Aware LLM Routing
+- https://arxiv.org/abs/2612.07500 — v1 2026-12-04 UTC.
+- Eight routing methods evaluated with financial cost and estimated energy; similar quality-cost frontiers can differ by objective; no universal savings figure in abstract.
+- Proposed application: MLA/FFAX: distinguish per-task cap, marginal gain and shared budget; 6–12h rules and replay; test budget exhaustion and no paid fallback.
+
+### Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs
+- https://arxiv.org/abs/2612.06203 — v1 2026-12-03 UTC.
+- 433 requirements and 408 tests across four datasets; Mistral-7B GPTQ/AWQ comparable to full precision with GPU memory reduced by more than half; latency not necessarily improved.
+- Proposed application: REQ Evidence Auditor/HAE: local candidate trace links with deterministic evidence and human acceptance; 8–16h; test false links, missing requirements and memory limits.
+
+### Product review
+
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.06203, 2612.07455; small teams and outsourcing clients; standalone requirement-test evidence matrix and approved repair replay report; KRW 100k–250k / 2–4 days / medium-high; deterministic acceptance instead of model-only links.
+- ARXIV-RD-HARNESS-01 internal research: 2612.06859, 2612.07500; hypothetical local automation operators; standalone bounded revision and budget benchmark report; KRW 80k–200k / 2–4 days / medium; best-round selection and budget caps.
+- ARXIV-RD-TREEMEM-01 internal research: 2612.07503; hypothetical agent operators; standalone missing-evidence recovery fixtures and report; KRW 100k–250k / 2–5 days / medium-high; permission-aware recovery.
+- No new SKU or candidate IDs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
