@@ -54,3 +54,11 @@
 - ARXIV-RD-HARNESS-01 internal research: 2612.02524; hypothetical automation operator recovery test pack with fault-injection evidence, KRW 100k–300k / 2–5 days / medium-high; distinguishes committed effects from retries.
 - ARXIV-RD-TREEMEM-01 internal research: 2612.03740; hypothetical local agent operator memory consistency report and replay fixtures, KRW 80k–200k / 2–4 days / medium; dependency invalidation rather than retrieval alone.
 - No new IDs/SKUs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, no secrets, original preservation, independent acceptance and commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
+
+
+## 2026-12-11 research review — ARXIV-2026-12-11-RECOVERY-1208
+
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.06203, 2612.07455; small teams and outsourcing clients; standalone requirement-test evidence matrix and approved repair replay report; KRW 100k–250k / 2–4 days / medium-high; deterministic acceptance instead of model-only links.
+- ARXIV-RD-HARNESS-01 internal research: 2612.06859, 2612.07500; hypothetical local automation operators; standalone bounded revision and budget benchmark report; KRW 80k–200k / 2–4 days / medium; best-round selection and budget caps.
+- ARXIV-RD-TREEMEM-01 internal research: 2612.07503; hypothetical agent operators; standalone missing-evidence recovery fixtures and report; KRW 100k–250k / 2–5 days / medium-high; permission-aware recovery.
+- No new SKU or candidate IDs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
