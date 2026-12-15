@@ -110,3 +110,49 @@ Start HEAD 6da0a5a332f178ac58f8827c36b070478cae3aba. Prior 12/04 five IDs presen
 - ARXIV-RD-HARNESS-01 internal research: 2612.06859, 2612.07500; hypothetical local automation operators; standalone bounded revision and budget benchmark report; KRW 80k–200k / 2–4 days / medium; best-round selection and budget caps.
 - ARXIV-RD-TREEMEM-01 internal research: 2612.07503; hypothetical agent operators; standalone missing-evidence recovery fixtures and report; KRW 100k–250k / 2–5 days / medium-high; permission-aware recovery.
 - No new SKU or candidate IDs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
+
+
+## ARXIV-2026-12-15
+
+run_id: ARXIV-2026-12-15-RECOVERY-1211
+
+Start HEAD 4c2657a8bd148088cd4065204da1e383fd4756f2. Prior 12/04 and 12/08 candidate IDs present in index; 12/11 five candidates individually checked today. Announcement 2026-12-10 per prior official list observation, not independently reconfirmed. All v1 2026-12-09 UTC. Abstract-level evidence only; full text and local reproduction pending. Three linked public repositories accessed; README, LICENSE original, NOTICE, dependencies/model/data rights not separately verified for any. No code reuse. Windows GTX1050Ti/16GB CPU-first synthetic MVP estimates based on rules, schema and fixtures; not measured; integration and independent acceptance excluded. Project mapping provisional.
+
+### Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System
+- https://arxiv.org/abs/2612.14604
+- Author evidence/limits: 441 failures attempted; 186/280 PRs merged, covering 220 failures; 154 confirmed, 18 recurred, 48 pending. Median nonpass rate 5.8% to 1.6%. Commercial agent costs $3.30/diagnosis and $20.96/merged PR; not free or independently reproduced.
+- Proposed application: HAE/REQ Evidence Auditor: repeated deterministic regression and failure signature tracking, 8–16h; distinguish flaky tests from product defects; no CI modification.
+- Public code: Code URL unverified.
+
+### Which Rules Govern Which Actions: Specification Modeling of Agent Skills
+- https://arxiv.org/abs/2612.14628
+- Author evidence/limits: 20 real skills; reviewed specifications yielded 86.4%/87.3% answer accuracy vs 69.2%/72.5% direct source. Human review and manual TLA+ case study limit automation claims.
+- Proposed application: HAE SovereignGuard/MLA/EAI: action-rule-evidence matrix, 8–16h; deny unknown actions, test conflicting rules and approval boundaries.
+- Public code: https://github.com/luan-xiaokun/remit
+
+### Four-Boundary Assurance for Authorization Compilation Across Data Platforms
+- https://arxiv.org/abs/2612.14398
+- Author evidence/limits: Ranger matched 122880 generated requests; PostgreSQL and Unity Catalog only eight/four decisions; 157 corrupted artifacts rejected. Parser trusted; narrow fragment admitted none of 226 CedarBench scenarios.
+- Proposed application: DBVORA/HAE: compare intended policy, compiled model, runtime and installed state on synthetic fixtures, 10–20h; read-only, deny by default, no live grants.
+- Public code: Code URL unverified.
+
+### Multiplicity Amnesia and Paralysis in LLM Data Agents
+- https://arxiv.org/abs/2612.15333
+- Author evidence/limits: 328 frontier sessions; null false findings 18/28 unassisted vs 0/28 ledger and prompted statistician; planted signal recovery 55.6% vs 13.9%. Alternative BH protocol recovered 69.4% vs ledger 57.2%; no demonstrated added ledger benefit for frontier models. Local study 656 sessions; synthetic credit data and 31B model limit transfer.
+- Proposed application: DBVORA/DATA2WEB/candle_scraper: count hypotheses, stratify and correct multiple tests, 8–16h; null/known-signal fixtures, no investment claims.
+- Public code: https://github.com/eldridzakis/signal-guard
+
+### Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
+- https://arxiv.org/abs/2612.15434
+- Author evidence/limits: 8520 planned cells, six models/five providers; second suite savings 21.8% and 16.6% for two models, absent on first suite. Cache accounting reversed effect for three models; cache breakpoint changed cost 3.4x. No universal savings.
+- Proposed application: MLA/FFAX/CPAA: local elapsed time, tokens, success and retry ledger, 6–12h; counterbalance order and separate cost per success; no paid API.
+- Public code: https://github.com/Max6617/agent-cost-pitfalls
+
+### Product review
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.14604, 2612.14628; small teams/outsourcing clients; standalone repeated regression and action-policy evidence report; KRW 100k–300k / 2–5 days / medium-high; distinguishes transient passes and missing approvals.
+- ARXIV-IDEA-SQL-MEM-01 / DBVORA EXTENSION: 2612.14398, 2612.15333; DB operators/analysts; standalone read-only authorization and statistical validity report with synthetic fixtures; KRW 150k–400k / 3–6 days / medium-high; detects privilege drift and false discoveries.
+- ARXIV-RD-HARNESS-01 internal research: 2612.15434; automation operators; standalone cost-per-success and runtime benchmark report; KRW 80k–200k / 2–4 days / medium; cache/order-aware measurement.
+- Existing customer problems retained; no new SKU or candidate IDs. Full 19 SKU catalog and product source not reread. Prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
+
+### Follow-up candidates (list-level only, not indexed)
+Official cs.DB/cs.CL recent lists partially screened: 2026-12-14 CleanBench 2612.17791, DASC-SQL 2612.17377, Proof-Carrying Claims 2612.18116, Keep the Receipts 2612.18963, 2026-12-11 Merge Without Measure 2612.15556. Individual verification pending. Sources https://arxiv.org/list/cs.DB/recent and https://arxiv.org/list/cs.CL/recent. New cs.AI/cs.SE lists not separately screened today.
