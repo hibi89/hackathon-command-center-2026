@@ -62,3 +62,10 @@
 - ARXIV-RD-HARNESS-01 internal research: 2612.06859, 2612.07500; hypothetical local automation operators; standalone bounded revision and budget benchmark report; KRW 80k–200k / 2–4 days / medium; best-round selection and budget caps.
 - ARXIV-RD-TREEMEM-01 internal research: 2612.07503; hypothetical agent operators; standalone missing-evidence recovery fixtures and report; KRW 100k–250k / 2–5 days / medium-high; permission-aware recovery.
 - No new SKU or candidate IDs; full 19 SKU catalog not reread, prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
+
+
+## 2026-12-15 research review — ARXIV-2026-12-15-RECOVERY-1211
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.14604, 2612.14628; small teams/outsourcing clients; standalone repeated regression and action-policy evidence report; KRW 100k–300k / 2–5 days / medium-high; distinguishes transient passes and missing approvals.
+- ARXIV-IDEA-SQL-MEM-01 / DBVORA EXTENSION: 2612.14398, 2612.15333; DB operators/analysts; standalone read-only authorization and statistical validity report with synthetic fixtures; KRW 150k–400k / 3–6 days / medium-high; detects privilege drift and false discoveries.
+- ARXIV-RD-HARNESS-01 internal research: 2612.15434; automation operators; standalone cost-per-success and runtime benchmark report; KRW 80k–200k / 2–4 days / medium; cache/order-aware measurement.
+- Existing customer problems retained; no new SKU or candidate IDs. Full 19 SKU catalog and product source not reread. Prices unvalidated. Customer-authorized local copies, original preservation, no secrets, independent acceptance, commercial LICENSE/NOTICE/dependency/model/data rights review required. NOT_BUILT / RELEASE HOLD.
