@@ -74,3 +74,12 @@ Run: `ARXIV-2026-12-08-RECOVERY-1204`; 5 recovered IDs.
 | [2612.06203](https://arxiv.org/abs/2612.06203) | 2026-12-08 | requirements QA | First discovery 2026-12-08; abstract/v1 checked 2026-12-11; full text and rights pending |
 
 Run: `ARXIV-2026-12-11-RECOVERY-1208`; 5 recovered IDs.
+
+
+| [2612.14604](https://arxiv.org/abs/2612.14604) | 2026-12-11 | CI repair | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
+| [2612.14628](https://arxiv.org/abs/2612.14628) | 2026-12-11 | policy mapping | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
+| [2612.14398](https://arxiv.org/abs/2612.14398) | 2026-12-11 | authorization | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
+| [2612.15333](https://arxiv.org/abs/2612.15333) | 2026-12-11 | SQL statistics | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
+| [2612.15434](https://arxiv.org/abs/2612.15434) | 2026-12-11 | cost measurement | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
+
+Run: `ARXIV-2026-12-15-RECOVERY-1211`; 5 recovered IDs.
