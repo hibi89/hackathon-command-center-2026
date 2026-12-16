@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "arbitrum-robinhood-buildathon-2027-20261216",
+  "owner": "hibi89",
+  "names": [
+    "Arbitrum-Robinhood-Buildathon-2027"
+  ],
+  "project": "Arbitrum Robinhood Buildathon 2027",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
