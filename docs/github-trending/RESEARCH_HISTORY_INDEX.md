@@ -296,8 +296,9 @@
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 11 / +506 | README 5c398ed, GPL-3.0 LICENSE f288702 | bdf8553 | README·LICENSE·최근 커밋 확인; forma와 관계 미확인 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 12 / +455 | README 915ce83, MIT LICENSE 85cfac9 | 3bf3f00 | README·LICENSE·최근 커밋 확인 |
 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 별도 급상승 탐색 | README 37719b4; 루트 LICENSE 결과 없음 | dccc31a | README·최근 커밋 확인; 라이선스·IP 검토 보류 |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 18 / +425 | README e051615, Apache-2.0 LICENSE 334d9b8 | 60d84a6 | README·LICENSE·최근 커밋 확인; 실제 하드웨어 적합성 NOT_RUN |
 
-Rank Radar 나머지 13개 행은 DAILY.md 표에 원문 표시 그대로 보존했으나, 이번 표에 없는 repo의 파일·LICENSE·최근 커밋은 모두 NOT_RUN. magnitudedev/magnitude는 저장소 파일을 조회하지 못해 검증 후보에서 제외했다. 외부 순위는 인기의 신호일 뿐 품질·보안·상업 적합성 판단이 아니다.
+Rank Radar 나머지 12개 행은 DAILY.md 표에 원문 표시 그대로 보존했으나, 이번 표에 없는 repo의 파일·LICENSE·최근 커밋은 모두 NOT_RUN. 외부 순위는 인기의 신호일 뿐 품질·보안·상업 적합성 판단이 아니다.
 
 ### C. 8개 분야 최근 생성 repo 검색
 
