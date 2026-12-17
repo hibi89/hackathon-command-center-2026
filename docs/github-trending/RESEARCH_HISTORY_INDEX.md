@@ -258,3 +258,51 @@
 
 상세 연계표: [TECH_PROJECT_LINKAGE.md](TECH_PROJECT_LINKAGE.md). 이 세 원본을 실제로 재검증하지 않은 이전 보고의 사실까지 검증 완료로 변경하지 않는다.
 
+
+
+## 2026-12-17 일간 트렌드 조사 — DAILY-2026-12-17
+
+> 공식 GitHub Trending 웹 조회는 Internal Error로 실패해 공식 순위는 미확인. 아래 순위·증가는 각각 외부 사이트가 표시한 독립 관측값이다. 첫 보드 기준 12개 repo README·LICENSE·최신 커밋을 조회했다. 두 번째 보드와 별도 검색은 후보별 검증 상태를 나눠 기록한다.
+
+### A. Trending Repos 보드 — 2026-12-17 00:00 UTC 표시
+
+| repo URL | 표시 순위 / 증가 | README SHA | 루트 LICENSE 확인 | 최신 커밋 SHA | 검증 등급 |
+|---|---:|---|---|---|---|
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 1 / +2,614 | c6275d1 | bc9eae9 · Apache-2.0 | 42c3488 | README·LICENSE·최근 커밋 확인 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 2 / +2,118 | bbc3fff | ae06b37 · Apache-2.0 | f3dff1b | README·LICENSE·최근 커밋 확인 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 3 / +1,313 | ec29f5 | f1dd2c · MIT | 0cf239c | README·LICENSE·최근 커밋 확인 |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 4 / +1,040 | bbd5b39 | e0b3a2 · LGPL-3.0 | 466a537 | README·LICENSE·최근 커밋 확인 |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 5 / +825 | 857cbcc | f1a97b · MIT | 70533cc | README·LICENSE·최근 커밋 확인 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 6 / +753 | ea9e7d | a618c2 · MIT | cee187a | README·LICENSE·최근 커밋 확인 |
+| [openai/plugins](https://github.com/openai/plugins) | 7 / +620 | e901b4 | 루트 LICENSE 404 | b81fd9e | README·최근 커밋 확인, 라이선스 불명 |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 8 / +523 | b4727a | 701ddc · MIT | c2b57fa | README·LICENSE·최근 커밋 확인 |
+| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 9 / +173 | eb92e0 | 191fd0 · MIT | 424a0eb | README·LICENSE·최근 커밋 확인 |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 10 / +48 | 9ba2df | 261eeb · Apache-2.0 | cad0835 | README·LICENSE·최근 커밋 확인 |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 11 / +33 | c58364 | 8f953f · MIT | 1c96e07 | README·LICENSE·최근 커밋 확인 |
+| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 12 / +6 | 96c2c4 | 261eeb · Apache-2.0 | fdc6fdf | README·LICENSE·최근 커밋 확인 |
+
+첫 보드 표시 오늘 증가량 합계는 +10,066. 이 값은 외부 추적기 표시값이며 공식 GitHub 값이 아니다. 정확한 저장소별 기능·라이선스 위험과 제품 연계 제안은 2026-12-17 DAILY.md 및 TECH_PROJECT_LINKAGE.md를 참조한다. 원문 LICENSE의 종속물·상표·콘텐츠 권리는 별도 미감사다.
+
+### B. Trending Rank Radar 보드 및 교차 후보 확인
+
+[zhuikan.com/b/daily](https://zhuikan.com/b/daily)의 2026-12-17 Daily Growth 목록은 별도 관측 창으로 표시됐다. 페이지가 snapshot 누적 중이며 2일치 데이터가 필요하다는 안내를 표시했다. 순위·증가량을 A 보드와 혼합하지 않는다.
+
+| repo URL | 보드 순위 / 증가 | 개별 원본 검증 | 최신 커밋 SHA | 검증 등급 |
+|---|---:|---|---|---|
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 1 / +3,835 | README 47f9536, MIT LICENSE 87ad63f | 4ddb9ab | README·LICENSE·최근 커밋 확인; 플랫폼 지원 범위 추가 확인 필요 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 2 / +1,678 | README cf7bf0a, MIT LICENSE fbf46fc | 355d05a | README·LICENSE·최근 커밋 확인 |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 3 / +1,046 | README/루트 LICENSE를 조회하지 못함 | 미확인 | 원본 불명; 후보 확정 제외 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 6 / +742 | README c7345c1, MIT LICENSE 55ee675 | 51c6141 | README·LICENSE·최근 커밋 확인 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 11 / +506 | README 5c398ed, GPL-3.0 LICENSE f288702 | bdf8553 | README·LICENSE·최근 커밋 확인; forma와 관계 미확인 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 12 / +455 | README 915ce83, MIT LICENSE 85cfac9 | 3bf3f00 | README·LICENSE·최근 커밋 확인 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 별도 급상승 탐색 | README 37719b4; 루트 LICENSE 결과 없음 | dccc31a | README·최근 커밋 확인; 라이선스·IP 검토 보류 |
+
+Rank Radar 나머지 13개 행은 DAILY.md 표에 원문 표시 그대로 보존했으나, 이번 표에 없는 repo의 파일·LICENSE·최근 커밋은 모두 NOT_RUN. magnitudedev/magnitude는 저장소 파일을 조회하지 못해 검증 후보에서 제외했다. 외부 순위는 인기의 신호일 뿐 품질·보안·상업 적합성 판단이 아니다.
+
+### C. 8개 분야 최근 생성 repo 검색
+
+AI agent orchestration, MCP, developer workflow, reverse engineering, security scanning, financial data, design/UI, local inference 8개 주제로 검색했다. 호출당 최대 3개 결과만 읽었고, reverse engineering은 0건이었다. 나머지는 검색명/요약만으로 실제 구현·라이선스를 판단하지 않아 연구 후보 색인에 추가하지 않았다. 검색색인과 기간 제한에 따른 비전수 결과다.
+
+### D. 원문 및 기기 검증 경계
+
+개별 README·루트 LICENSE·최근 commit SHA는 표에 기록한 범위에서 GitHub 원본으로 확인했다. CI 상태, 전체 릴리스 기록, 의존 라이선스·데이터/모델 권리, 실제 설치·실행, Windows 11/GTX 1050 Ti 적합성, 상업 재배포·시장 수요는 별도 NOT_RUN이다. 상업 사용 가능으로 단정하지 않는다.
