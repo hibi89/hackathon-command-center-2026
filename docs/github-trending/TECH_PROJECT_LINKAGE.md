@@ -138,6 +138,27 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | IAE_dev | [Adaptive AI Orchestrator](https://github.com/1Dhiraj/adaptive-ai-orchestrator) | 로컬 에이전트 실행·작업 자동화 구조 연구 | 연구 후보 | NOT_RUN (제품별 최신 코드/실행/상업권 독립검증) |
 | REQ Evidence Auditor | [GroundGraph](https://github.com/kyanosq/groundgraph) | REQ→코드→테스트 근거 관계 및 누락 탐지 (12/05 상세분석 항목) | 합성 요구사항 20개 비교 후보 | NOT_RUN (제품별 최신 코드/실행/상업권 독립검증) |
 
+## 2026-12-17
+
+> 기준 보고: DAILY-2026-12-17. 외부 보드에서 확인한 기술을 기존 프로젝트에 연결하는 제안이며, 코드 도입·기능 구현·제품 승인·상업 사용권 확보를 뜻하지 않는다.
+
+| 기존 프로젝트 | 기술 원본 repo URL | 실제 제안 활용 기능 | 도입 또는 비교시험 판단 | 검증 상태 |
+|---|---|---|---|---|
+| SOVIA | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 허가된 합성 표적·격리 환경에서 보안 점검 에이전트의 발견/증거 기록 구조를 비교 | 구조 연구만. 공개 서비스·제3자 시스템에는 실행하지 않고 SOVIA의 승인·범위 통제를 대체하지 않음 | README·Apache-2.0·최근 커밋 확인; 제품 코드 비교·실행·권한 검증 NOT_RUN |
+| 크몽 제품 소개자료 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 권리 확인된 자체 화면으로 짧은 제품 UI 데모 MP4 생성 | 자체 상품 자료 1편의 품질·시간 비교 후보. 독립 판매 등록은 보류 | README·Apache-2.0·최근 커밋 확인; Windows 렌더·미디어 권리·종속물·실기기 NOT_RUN |
+| 해총·IAE_dev 개발 절차 | [mattpocock/skills](https://github.com/mattpocock/skills) | 에이전트용 스킬 구조와 재사용 가능한 개발 절차를 현 SWU 체크포인트와 비교 | 일부 사례 비교. 기존 해총 정책·승인 절차의 교체 근거로 사용하지 않음 | README·MIT·최근 커밋 확인; 정책/코드 차이 분석·실행 NOT_RUN |
+| 해총·IAE_dev 개발 절차 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 스킬·에이전트·오케스트레이션 예시의 감사 가능성과 검증 분리 비교 | 문서 참고만. 특정 모델/도구로의 이전 또는 제품 도입은 결정하지 않음 | README·MIT·최근 커밋 확인; 실제 workflow 비교·실행 NOT_RUN |
+| 게임 재구현 프로젝트 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 클라이언트 상태·렌더링·통신 계층을 분리한 게임 재구현 구조 연구 | 허가된 자체 구현의 구조 비교 후보; 기존 게임 자산·프로토콜·상표 복제 금지 | README·LGPL-3.0·최근 커밋 확인; 제품 코드 비교·빌드·Windows 실행 NOT_RUN |
+| HAE TrustFlow / IAE_dev | [openai/plugins](https://github.com/openai/plugins) | 외부 도구/플러그인 연결 예제에서 요청·응답 계약과 오류 경계 참고 | 공개 예제 읽기만. 라이선스 미확인이라 코드 복사·재배포 불가 | README·최근 커밋 확인; 루트 LICENSE 경로 404; 제품 적합성·도입 NOT_RUN |
+| SOVIA / 제품 릴리스 점검 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 공개 합성 저장소의 의존성·SBOM·취약점·라이선스 결과를 릴리스 전 읽기 전용 점검 | 오탐·비밀정보 노출을 검토하는 비교시험 후보. 고객 원본은 별도 권한·보호 규칙 없이는 스캔하지 않음 | README·Apache-2.0·최근 커밋 확인; 스캔 실행·제품 코드 비교·Windows 검증 NOT_RUN |
+| RAG/AI 자동화 연구 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | BM25→하이브리드 검색→Agentic RAG 단계의 평가 지표·근거 연결을 연구 | 아키텍처 참고만. Docker/OpenSearch 의존성과 사용자 환경 제약을 확인하기 전 실행 보류 | README·MIT·최근 커밋 확인; 강의 전체 재현·의존성·실행 NOT_RUN |
+| HAE·IAE_dev 에이전트 운영 | [stablyai/orca](https://github.com/stablyai/orca) | 데스크톱 에이전트의 봇·자동화 스케줄러 분리 구조와 승인 흐름을 비교 | 읽기 전용 구조 연구. 기존 자동화 예약을 변경하거나 사용자 세션에서 실행하지 않음 | README·MIT·최근 커밋 확인; 현 코드 비교·보안·실행 NOT_RUN |
+| 연구 조사 자동화 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 공개 웹 자료의 URL·출처를 수집해 조사 노트에 연결하는 흐름 참고 | 출처·플랫폼 약관·robots·로그인 필요성 확인 전 자동 수집하지 않음 | README·MIT·최근 커밋 확인; 외부 사이트별 약관·실행 NOT_RUN |
+| IAE_dev 원격 작업 흐름 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 코딩 에이전트를 모바일에서 원격 제어할 때 승인·작업 상태 표시 방식 연구 | UX 비교만. 원격 접근권한·비밀·실행 보안 검토 전 도입 보류 | README·MIT·최근 커밋 확인; 현재 도구와 비교·보안·실행 NOT_RUN |
+| 게임·웹 재구현 연구 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | clean-room 설명의 요구사항 관찰·기능 목록화 방식 참고 | 범위·권리 검토 전 연구 보류; 원본의 구현·에셋·브랜드 재현을 제안하지 않음 | README·최근 커밋 확인; 루트 LICENSE 결과 없음; 법적/IP 검토·실행 NOT_RUN |
+
+**오늘 링크를 만들지 않은 후보:** rusty-teams·Passenger·GoFiber는 현재 프로젝트 요구와 직접 연결되는 비교 과제가 확인되지 않았고, vllm-ascend는 Ascend 전용 하드웨어 요구가 사용자 로컬 GPU와 맞지 않아 별도 연계하지 않았다. Rank Radar에서 나온 forma/magnitude는 원본 파일 확인에 실패해 보류했다. 새 SKU·기능 구현·도입 확정은 0건이다.
+
 ## 다음 일간 실행부터 필수 기록
 
 1. 해당 날짜의 `DAILY-YYYY-MM-DD` 보고에서 발견한 기술별로 적용 프로젝트와 구체적 활용 기능을 **보고서와 이 원장에 모두** 기록한다. 신규 후보가 없으면 `NO_CHANGE`로 표기한다.
