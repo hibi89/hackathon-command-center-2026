@@ -144,3 +144,100 @@
 - 웹사이트 종합 진단: 제안가 7.5만~22.5만원, 1~4일 추정. 기존 AX Web Inspector 보완 기술 참고.
 
 기술→기존 프로젝트의 상세 12행은 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md)에 보존. 당시 12/05 보고서에서 전재한 역사적 관측으로, 실제 GitHub 자동저장·상업배포·구현 완료·검증 완료를 뜻하지 않는다.
+
+
+## DAILY-2026-12-17
+
+> 관측 기준: 2026-12-17 외부 일간 보드. 아래 외부 증가는 각 사이트의 자체 관측치이며 GitHub 공식 Trending 순위·증가량과 구분한다. 저장 전 브랜치 HEAD는 ccca55ddb82f81f95aaa3106856f75d76e61e948, 이 파일 blob은 3b03fec4262d15d8a52cfb593cafa0ccbb61b82e였다.
+
+### 1. 공식 GitHub Trending 상태
+
+공식 주소 https://github.com/trending?since=daily 를 열었으나 웹 조회 도구가 Internal Error를 반환했다. **공식 순위와 공식 stars today는 미확인**이며, 외부 보드 값을 공식 순위로 대체하지 않는다.
+
+### 2. 외부 일간 추적기 A — Trending Repos
+
+[Trending Repos](https://trending.ddewhurst.com/)는 화면에 2026-12-17 00:00 UTC(09:00 KST) 갱신, 12개 저장소, 합계 +10,066을 표시했다. 이 사이트의 1~12위만 보존하며 13~20위는 표시되지 않았다.
+
+| 표시 순위 | 원본 저장소 | 사이트 표시 오늘 증가 | 사이트 표시 총 스타 | README 기준 핵심 기능 | 루트 라이선스 | 최신 커밋(짧은 SHA) |
+|---:|---|---:|---:|---|---|---|
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2,614 | 17,896 | 자율 red-team 보안 평가 에이전트 | Apache-2.0 | 42c3488 |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +2,118 | 108,529 | HTML/웹 장면을 영상으로 렌더링하는 프레임워크 | Apache-2.0 | f3dff1b |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | +1,313 | 349,556 | 코딩 에이전트용 스킬·개발 절차 | MIT | 0cf239c |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +1,040 | 14,806 | Rust 기반 게임 클라이언트 재구현 | LGPL-3.0 | 466a537 |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +825 | 2,597 | Rust 네이티브 채팅 클라이언트 | MIT | 70533cc |
+| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +753 | 71,256 | Claude Code 에이전트·명령·스킬 운영 예시 | MIT | cee187a |
+| 7 | [openai/plugins](https://github.com/openai/plugins) | +620 | 10,068 | 플러그인·도구 연결 예제 | 루트 LICENSE 조회 404 |
+| 8 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | +523 | 1,883 | .NET 개발용 디버거·프로파일러·IDE | MIT | c2b57fa |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | +173 | 10,883 | BM25·하이브리드 검색·Agentic RAG 실습 과정 | MIT | 424a0eb |
+| 10 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +48 | 40,477 | 의존성·취약점·IaC·비밀정보·라이선스 검사 | Apache-2.0 | cad0835 |
+| 11 | [gofiber/fiber](https://github.com/gofiber/fiber) | +33 | 40,667 | Go용 고성능 웹 프레임워크 | MIT | 1c96e07 |
+| 12 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | +6 | 3,357 | Ascend 가속기용 vLLM 지원 | Apache-2.0 | fdc6fdf |
+
+위 12개는 개별 README와 루트 LICENSE를 조회했고 최신 커밋 식별자를 확인했다. OpenAI Plugins는 README는 확인했으나 루트 LICENSE 경로가 404였다. 종속 라이선스·상표·데이터/모델 권리·전체 최신 릴리스·Windows 설치 및 실행은 별도 검증하지 않았다.
+
+### 3. 외부 일간 추적기 B — GitHub Trending Rank Radar
+
+[GitHub Trending Rank Radar](https://zhuikan.com/b/daily)는 2026-12-17 Daily Growth 보드를 표시했다. 사이트 설명은 UTC 02:00/14:00 스냅샷을 사용한다고 안내하며, 현재는 스냅샷이 누적 중이고 성장 순위에 최소 2일 자료가 필요하다는 경고를 표시했다. 아래 수치는 첫 추적기와 관측 창이 달라 직접 비교·합산하지 않는다. 두 번째 표의 모든 프로젝트에 README/LICENSE/최신 커밋 검증을 수행한 것은 아니다.
+
+| 보드 순위 | 저장소 | 표시 증가 |
+|---:|---|---:|
+| 1 | walidboulanouar/freefall | +3,835 |
+| 2 | stablyai/orca | +1,678 |
+| 3 | wrong-nebula/forma | +1,046 |
+| 4 | ccch1mneyyy/dsh-Go | +889 |
+| 5 | morluto/rea | +826 |
+| 6 | pingdotgg/t3code | +742 |
+| 7 | heygen-com/hyperframes | +558 |
+| 8 | DietrichGebert/ponytail | +527 |
+| 9 | gelenmedya/rustyfiles | +522 |
+| 10 | BitterSecurity/Decepticon | +513 |
+| 11 | wrong-nebula/sculta | +506 |
+| 12 | Panniantong/Agent-Reach | +455 |
+| 13 | Ray-lea/Argus | +452 |
+| 14 | Hithink-Tech-Org/Financial-API | +450 |
+| 15 | openai/plugins | +440 |
+| 16 | shanraisshan/claude-code-best-practice | +428 |
+| 17 | mattpocock/skills | +425 |
+| 18 | magnitudedev/magnitude | +425 |
+| 19 | BaaRai/ARTEX | +421 |
+| 20 | LewisOrton/tailremote | +421 |
+
+### 4. 순위 밖 후보 및 개별 원본 확인
+
+두 번째 보드에서 올라온 일부 후보를 GitHub 원본으로 추가 확인했다. 이들은 두 외부 순위표의 값과 섞지 않았다.
+
+| 저장소 | 원본 확인 | 초기 판단 |
+|---|---|---|
+| [stablyai/orca](https://github.com/stablyai/orca) | README·MIT LICENSE·최신 커밋 355d05a 확인; 데스크톱 에이전트/봇과 자동화 기능 설명 | 에이전트 운영 구조 비교 연구. 제품 채택·실행은 NOT_RUN |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | README·MIT LICENSE·최신 커밋 51c6141 확인; 코딩 에이전트 원격 제어 제품 | 사용자 승인·원격 제어 경계를 읽기 전용 비교. 채택은 NOT_RUN |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | README·MIT LICENSE·최신 커밋 3bf3f00 확인; 여러 웹·소셜 플랫폼의 검색·열람을 에이전트에 연결 | 공개 자료 조사 구조 참고. 사이트 약관·접근권한 검증 전 크롤링·실행 보류 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | README·최신 커밋 dccc31a 확인; 루트 LICENSE 조회 결과 없음 | 웹·앱·게임을 분석해 clean-room 방식으로 재구현한다는 설명. 지식재산·라이선스 검토 전 도입 및 상품화 보류 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | README·GPL-3.0 LICENSE·최신 커밋 bdf8553 확인 | 소형 Rust 3D 모델링 엔진. 상업 재배포 의무 및 제품 적합성 검토 전 보류 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | README·MIT LICENSE·최신 커밋 4ddb9ab 확인; README 플랫폼 표시는 macOS 14+, 최근 커밋 메시지는 Linux/Windows 수정도 언급 | 실제 Windows 지원 수준이 불명확하고 현 PC 실행은 NOT_RUN. 도입 후보로 계산하지 않음 |
+
+Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오지 못했다. wrong-nebula/sculta는 별도 원본으로 확인됐으나 forma와의 관계는 미확인이라 동일 프로젝트로 합치거나 별개 채택 후보로 확정하지 않는다. magnitudedev/magnitude도 이번 조회에서 원본 파일을 확인하지 못해 후보 확정에서 제외했다.
+
+### 5. 최근 저장소 검색 — 8개 분야
+
+최근 생성 저장소 검색을 에이전트 오케스트레이션, MCP 도구, 개발 워크플로, 역공학, 보안 스캐너, 금융 데이터, UI/디자인, 로컬 추론의 8개 분야로 실행했다. 각 검색은 상위 최대 3건만 받았고 역공학 검색은 결과 0건이었다. 나머지는 후보 이름이 반환됐지만 이번 보고의 핵심 목록으로 채택할 수준의 README/LICENSE/최근 커밋 검증은 하지 않았다. 검색 결과는 해당 분야 전체를 대표하지 않는다.
+
+### 6. 제품 후보와 기존 프로젝트 연계
+
+**독립 크몽 상품 TOP3 검토(가격·기간은 초기 추정, 수요 조사 아님):**
+
+1. **웹 기반 제품 소개 영상 제작** — HyperFrames로 제품 UI·화면을 30~60초 MP4로 구성. 기준가 10만~20만원, 1~2일, 난이도 중(추정). 기존 AutoClip 쇼츠·자막 편집과 입력물/납품물이 달라 별도 후보로 검토한다. HyperFrames 루트 Apache-2.0 확인; 폰트·이미지·음원·전이효과·종속물·Windows 렌더링은 NOT_RUN. 이번에는 아이디어로만 기록하고 등록하지 않는다.
+2. **오픈소스 의존성·라이선스 사전 점검 보고서** — Trivy로 SBOM·취약점·라이선스 경고를 정리. 기준가 7만~15만원, 1~2일, 난이도 중(추정). 기존 코드 보안감사 상품과 중복될 수 있어 별도 SKU 대신 기능 보강 가능성을 먼저 검토한다. Apache-2.0 확인; 실제 스캔·오탐·고지·고객 코드 처리 규칙은 NOT_RUN.
+3. **RAG 검색 품질·근거 연결 점검** — BM25와 하이브리드/Agentic RAG 구조를 참고해 테스트 질의와 근거표를 납품하는 후보. 기준가 15만~35만원, 2~4일, 난이도 중상(추정). 기존 AI 자동화와 중복 가능하고 원본 과정은 Docker Compose/OpenSearch 등 종속성이 있어 현재 환경 적합성·수요 검증 전 보류. MIT LICENSE 확인; 실행은 NOT_RUN.
+
+- **상위 연구 우선순위:** Trivy는 공개 가능한 합성 프로젝트를 대상으로 릴리스 전 읽기 전용 보안 점검 비교, HyperFrames는 자체 제품 소개 자료 한 편 렌더 시간·한글·품질 비교, agentic RAG는 코드 없이 README/아키텍처 검토. 실제 실행·도입·판매 등록은 하지 않았다.
+- **신규 판매 SKU 확정: 0건.** HyperFrames 후보만 PRODUCT_IDEAS.md에 연구 아이디어로 추가하고, 기존 30개 제품 목록·중앙 원장·제품 코드·가격은 변경하지 않는다.
+- 전체 기술→프로젝트 제안과 검증 상태는 TECH_PROJECT_LINKAGE.md의 2026-12-17 섹션, 신규 repo 이력은 RESEARCH_HISTORY_INDEX.md의 2026-12-17 섹션을 참조한다. 추가 원본 개별 확인 결과는 위 4절, 공개 표시 증가값은 각 추적기 링크에서 확인할 수 있다.
+
+### 7. 검증·한계
+
+- 공식 GitHub Trending 순위: **미확인**(웹 조회 Internal Error).
+- 대체 순위: 외부 추적기 2곳, 서로 다른 관측 창으로 분리 기록.
+- README/LICENSE/최신 커밋: 첫 보드 12개 개별 확인; 두 번째 보드 추가 후보 6개 확인(README/LICENSE 결과가 없는 forma/magnitude는 제외 또는 미확인).
+- 8개 분야 검색: 수행, 상위 3개 결과만 확인; 검색색인·쿼리 한계로 전수 목록 아님.
+- 실제 Windows 실기기·제품 HEAD 비교·라이선스 종속물/상업 재배포·렌더링 품질·시장 가격/수요·고객 데이터 처리는 **NOT_RUN**.
+- 지난 저장 보고와의 세부 순위 증감 비교는 자료의 날짜/관측창 차이가 커 수행하지 않음.
