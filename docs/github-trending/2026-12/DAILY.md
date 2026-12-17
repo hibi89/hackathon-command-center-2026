@@ -202,7 +202,7 @@
 | 19 | BaaRai/ARTEX | +421 |
 | 20 | LewisOrton/tailremote | +421 |
 
-### 4. 순위 밖 후보 및 개별 원본 확인
+### 4. 추가 후보 및 개별 원본 확인
 
 두 번째 보드에서 올라온 일부 후보를 GitHub 원본으로 추가 확인했다. 이들은 두 외부 순위표의 값과 섞지 않았다.
 
@@ -214,8 +214,9 @@
 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | README·최신 커밋 dccc31a 확인; 루트 LICENSE 조회 결과 없음 | 웹·앱·게임을 분석해 clean-room 방식으로 재구현한다는 설명. 지식재산·라이선스 검토 전 도입 및 상품화 보류 |
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | README·GPL-3.0 LICENSE·최신 커밋 bdf8553 확인 | 소형 Rust 3D 모델링 엔진. 상업 재배포 의무 및 제품 적합성 검토 전 보류 |
 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | README·MIT LICENSE·최신 커밋 4ddb9ab 확인; README 플랫폼 표시는 macOS 14+, 최근 커밋 메시지는 Linux/Windows 수정도 언급 | 실제 Windows 지원 수준이 불명확하고 현 PC 실행은 NOT_RUN. 도입 후보로 계산하지 않음 |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | README e051615, Apache-2.0 LICENSE 334d9b, 최신 커밋 60d84a6 확인; GPU·RAM·SSD에 오픈 모델 추론을 분산한다는 설명 | 로컬 추론 비교 연구 후보. 하드웨어 적합성·성능은 NOT_RUN |
 
-Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오지 못했다. wrong-nebula/sculta는 별도 원본으로 확인됐으나 forma와의 관계는 미확인이라 동일 프로젝트로 합치거나 별개 채택 후보로 확정하지 않는다. magnitudedev/magnitude도 이번 조회에서 원본 파일을 확인하지 못해 후보 확정에서 제외했다.
+Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오지 못했다. wrong-nebula/sculta는 별도 원본으로 확인됐으나 forma와의 관계는 미확인이라 동일 프로젝트로 합치거나 별개 채택 후보로 확정하지 않는다. magnitudedev/magnitude는 README·Apache-2.0 LICENSE·최신 커밋을 확인해 로컬 추론 비교 후보로 기록했다.
 
 ### 5. 최근 저장소 검색 — 8개 분야
 
@@ -230,14 +231,14 @@ Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오�
 3. **RAG 검색 품질·근거 연결 점검** — BM25와 하이브리드/Agentic RAG 구조를 참고해 테스트 질의와 근거표를 납품하는 후보. 기준가 15만~35만원, 2~4일, 난이도 중상(추정). 기존 AI 자동화와 중복 가능하고 원본 과정은 Docker Compose/OpenSearch 등 종속성이 있어 현재 환경 적합성·수요 검증 전 보류. MIT LICENSE 확인; 실행은 NOT_RUN.
 
 - **상위 연구 우선순위:** Trivy는 공개 가능한 합성 프로젝트를 대상으로 릴리스 전 읽기 전용 보안 점검 비교, HyperFrames는 자체 제품 소개 자료 한 편 렌더 시간·한글·품질 비교, agentic RAG는 코드 없이 README/아키텍처 검토. 실제 실행·도입·판매 등록은 하지 않았다.
-- **신규 판매 SKU 확정: 0건.** HyperFrames 후보만 PRODUCT_IDEAS.md에 연구 아이디어로 추가하고, 기존 30개 제품 목록·중앙 원장·제품 코드·가격은 변경하지 않는다.
+- **신규 판매 SKU 확정: 0건.** HyperFrames 후보만 PRODUCT_IDEAS.md에 연구 아이디어로 추가하고, 기존 제품 목록·중앙 원장·제품 코드·가격은 변경하지 않는다.
 - 전체 기술→프로젝트 제안과 검증 상태는 TECH_PROJECT_LINKAGE.md의 2026-12-17 섹션, 신규 repo 이력은 RESEARCH_HISTORY_INDEX.md의 2026-12-17 섹션을 참조한다. 추가 원본 개별 확인 결과는 위 4절, 공개 표시 증가값은 각 추적기 링크에서 확인할 수 있다.
 
 ### 7. 검증·한계
 
 - 공식 GitHub Trending 순위: **미확인**(웹 조회 Internal Error).
 - 대체 순위: 외부 추적기 2곳, 서로 다른 관측 창으로 분리 기록.
-- README/LICENSE/최신 커밋: 첫 보드 12개 개별 확인; 두 번째 보드 추가 후보 6개 확인(README/LICENSE 결과가 없는 forma/magnitude는 제외 또는 미확인).
+- README/LICENSE/최신 커밋: 첫 보드 12개 개별 확인; 두 번째 보드 추가 후보 7개 확인(README/LICENSE 결과가 없는 forma/magnitude는 제외 또는 미확인).
 - 8개 분야 검색: 수행, 상위 3개 결과만 확인; 검색색인·쿼리 한계로 전수 목록 아님.
 - 실제 Windows 실기기·제품 HEAD 비교·라이선스 종속물/상업 재배포·렌더링 품질·시장 가격/수요·고객 데이터 처리는 **NOT_RUN**.
 - 지난 저장 보고와의 세부 순위 증감 비교는 자료의 날짜/관측창 차이가 커 수행하지 않음.
