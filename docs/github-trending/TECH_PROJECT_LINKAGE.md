@@ -154,10 +154,11 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | RAG/AI 자동화 연구 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | BM25→하이브리드 검색→Agentic RAG 단계의 평가 지표·근거 연결을 연구 | 아키텍처 참고만. Docker/OpenSearch 의존성과 사용자 환경 제약을 확인하기 전 실행 보류 | README·MIT·최근 커밋 확인; 강의 전체 재현·의존성·실행 NOT_RUN |
 | HAE·IAE_dev 에이전트 운영 | [stablyai/orca](https://github.com/stablyai/orca) | 데스크톱 에이전트의 봇·자동화 스케줄러 분리 구조와 승인 흐름을 비교 | 읽기 전용 구조 연구. 기존 자동화 예약을 변경하거나 사용자 세션에서 실행하지 않음 | README·MIT·최근 커밋 확인; 현 코드 비교·보안·실행 NOT_RUN |
 | 연구 조사 자동화 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 공개 웹 자료의 URL·출처를 수집해 조사 노트에 연결하는 흐름 참고 | 출처·플랫폼 약관·robots·로그인 필요성 확인 전 자동 수집하지 않음 | README·MIT·최근 커밋 확인; 외부 사이트별 약관·실행 NOT_RUN |
+| 로컬 추론 연구 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 오픈 모델을 GPU·RAM·SSD 자원에 분산하는 추론 방식과 메모리/속도 측정 항목 비교 | 로컬 Qwen 계열 추론 연구용 비교 후보; 설치·장치 호환성 결과 없이 실제 적합성을 단정하지 않음 | README·Apache-2.0·최근 커밋 확인; 로컬 설치·벤치마크·하드웨어 검증 NOT_RUN |
 | IAE_dev 원격 작업 흐름 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 코딩 에이전트를 모바일에서 원격 제어할 때 승인·작업 상태 표시 방식 연구 | UX 비교만. 원격 접근권한·비밀·실행 보안 검토 전 도입 보류 | README·MIT·최근 커밋 확인; 현재 도구와 비교·보안·실행 NOT_RUN |
 | 게임·웹 재구현 연구 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | clean-room 설명의 요구사항 관찰·기능 목록화 방식 참고 | 범위·권리 검토 전 연구 보류; 원본의 구현·에셋·브랜드 재현을 제안하지 않음 | README·최근 커밋 확인; 루트 LICENSE 결과 없음; 법적/IP 검토·실행 NOT_RUN |
 
-**오늘 링크를 만들지 않은 후보:** rusty-teams·Passenger·GoFiber는 현재 프로젝트 요구와 직접 연결되는 비교 과제가 확인되지 않았고, vllm-ascend는 Ascend 전용 하드웨어 요구가 사용자 로컬 GPU와 맞지 않아 별도 연계하지 않았다. Rank Radar에서 나온 forma/magnitude는 원본 파일 확인에 실패해 보류했다. 새 SKU·기능 구현·도입 확정은 0건이다.
+**오늘 링크를 만들지 않은 후보:** rusty-teams·Passenger·GoFiber는 현재 프로젝트 요구와 직접 연결되는 비교 과제가 확인되지 않았다. vllm-ascend는 Ascend 전용 가속기 생태계용이라 별도 연계하지 않았다. Rank Radar의 forma는 원본 README/LICENSE 확인 실패로 보류했다. 새 SKU·기능 구현·도입 확정은 0건이다.
 
 ## 다음 일간 실행부터 필수 기록
 
