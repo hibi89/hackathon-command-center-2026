@@ -175,3 +175,24 @@
 - 12/05 코드·SQL 구조 시각화([GroundGraph](https://github.com/kyanosq/groundgraph)), AI 개발환경·스킬 검증([Waza](https://github.com/microsoft/waza), [DevWorkflow](https://github.com/programinglive/dev-workflow)), 웹사이트 종합 진단([Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp))은 **기존 상품 후보/AX Web Inspector의 기능 보완 제안**이다. 이 기록으로 신규 SKU를 자동 확정하거나 고객용 프로그램의 기술 도입이 완료된 것으로 처리하지 않는다.
 - 현재 최신 제품 HEAD 비교·실제 테스트·LICENSE 원문·종속성·API 이용비·Windows 실기기·판매 검증: **NOT_RUN**. 사용자 승인 없는 기존 후보 삭제/가격 확정/코드·배포 변경 없음.
 
+
+
+## 2026-12-17 — HyperFrames 기반 제품 UI 소개 영상 (연구 후보, SKU 미등록)
+
+- **원본:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). Trending Repos 2026-12-17 화면에서 +2,118 / 총 108,529 표시. README·루트 LICENSE(Apache-2.0)·최신 커밋 식별자를 확인했다.
+- **고객:** 소프트웨어·웹서비스 제작자, 소규모 온라인 사업자.
+- **납품물:** 고객이 권리 보유한 화면·로고·문구로 제작하는 30~60초 제품 UI 소개 MP4 및 재사용 가능한 장면 원본.
+- **초기 예상:** 기준가 100,000~200,000원, 작업 1~2일, 난이도 중. 50% 판매 정책 산술 적용 시 50,000~100,000원 제안가. 모두 시장 조사·실제 수요 확인 전 추정이다.
+- **차별화 가정:** 기존 AutoClip 후보가 긴 영상에서 쇼츠·자막을 만드는 흐름이라면, 이 후보는 화면·웹 장면을 제품 데모 영상으로 구성한다. 고객이 이미 가진 제품 설명 자료를 영상화하는 보조 서비스로 시험할 수 있다.
+- **라이선스·권리:** HyperFrames 루트 Apache-2.0 확인. 폰트·이미지·음원·템플릿·렌더 종속성별 상업권과 고객 제공 자료 권리는 별도로 확인해야 한다.
+- **필수 검증:** 사용 중인 Windows 환경 렌더 가능성, 한글 글꼴·자막, 실제 MP4 품질/시간, 미디어 권리 및 수정 범위. 이번 회차 실행·시장 조사·고객 검증은 NOT_RUN.
+- **판정:** 기존 30개 제품과 중복 여부를 다시 확인하기 전 독립 상품 등록·판매 확정하지 않는다. 현재는 상품 소개 영상 자체를 내부 시범 출력하는 연구 아이디어만 추가했다.
+
+### 함께 검토했으나 신규 아이디어로 추가하지 않은 항목
+
+| 후보 기술 | 검토 내용 | 이번 회차 판정 |
+|---|---|---|
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 오픈소스 의존성·SBOM·취약점·라이선스 점검 보고 | 기존 코드 보안 감사와 중복 가능; 신규 SKU 대신 기존 후보의 기능 보강으로 검토 |
+| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 근거가 붙은 RAG 검색 품질 평가·구축 안내 | 기존 AI 자동화와 범위 중복 가능, Docker/OpenSearch 종속성 및 실행 적합성 미확인; 연구 보류 |
+
+실제 구현·실행·판매 등록·가격 확정·고객 자료 처리는 하지 않았다.
