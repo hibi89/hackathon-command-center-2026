@@ -83,3 +83,16 @@ Run: `ARXIV-2026-12-11-RECOVERY-1208`; 5 recovered IDs.
 | [2612.15434](https://arxiv.org/abs/2612.15434) | 2026-12-11 | cost measurement | First discovery 2026-12-11; abstract/v1 checked 2026-12-15; full text and rights pending |
 
 Run: `ARXIV-2026-12-15-RECOVERY-1211`; 5 recovered IDs.
+
+
+| [2612.18116](https://arxiv.org/abs/2612.18116) | 2026-12-15 | claim evidence | Abstract/v1 checked 2026-12-18; announced 2026-12-14 (prior list observation); full text/local reproduction and commercial rights pending |
+| [2612.25263](https://arxiv.org/abs/2612.25263) | 2026-12-18 | test reasoning | Abstract/v1 checked 2026-12-18; announced 2026-12-17 (official cs.SE new list); full text/local reproduction and commercial rights pending |
+| [2612.18963](https://arxiv.org/abs/2612.18963) | 2026-12-15 | memory revision | Abstract/v1 checked 2026-12-18; announced 2026-12-14 (prior list observation); full text/local reproduction and commercial rights pending |
+| [2612.17791](https://arxiv.org/abs/2612.17791) | 2026-12-15 | data cleaning | Abstract/v1 checked 2026-12-18; announced 2026-12-14 (prior list observation); full text/local reproduction and commercial rights pending |
+| [2612.15556](https://arxiv.org/abs/2612.15556) | 2026-12-15 | memory dedup | Abstract/v1 checked 2026-12-18; announced 2026-12-11 (prior list observation); full text/local reproduction and commercial rights pending |
+| [2612.17377](https://arxiv.org/abs/2612.17377) | 2026-12-15 | SQL synthesis | Abstract/v1 checked 2026-12-18; announced 2026-12-14 (prior list observation); full text/local reproduction and commercial rights pending |
+| [2612.25259](https://arxiv.org/abs/2612.25259) | 2026-12-18 | RAG evidence | Abstract/v1 checked 2026-12-18; announced 2026-12-17 (official cs.CL new list); full text/local reproduction and commercial rights pending |
+| [2612.25152](https://arxiv.org/abs/2612.25152) | 2026-12-18 | agent planning | Abstract/v1 checked 2026-12-18; announced 2026-12-17 (official cs.AI new list); full text/local reproduction and commercial rights pending |
+| [2612.25200](https://arxiv.org/abs/2612.25200) | 2026-12-18 | stable UI anchors | Abstract/v1 checked 2026-12-18; announced 2026-12-17 (official cs.DB new list); full text/local reproduction and commercial rights pending |
+
+Run: `ARXIV-2026-12-18-RECOVERY-1215`; five recovered candidates and four newly screened IDs.
