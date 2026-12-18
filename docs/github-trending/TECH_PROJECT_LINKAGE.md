@@ -167,3 +167,18 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 3. 다른 날짜에 동일 기술을 재평가해도 신규 증거나 활용 제안이 달라질 때만 해당 날짜에 추가하고, 이전 기록·출처 링크는 보존한다.
 4. `PRODUCT_IDEAS.md`의 SKU/상품화 기록과 연계표를 분리해, 연구 후보를 임의 신규 크몽 상품/도입 확정으로 표시하지 않는다.
 5. 최신 브랜치 HEAD·blob SHA 확인 → 중복 검사 → 필요한 행만 추가 → GitHub commit SHA 및 **원격 readback** 확인. 실패한 파일은 `GITHUB_SYNC_PENDING`으로 보고한다.
+
+
+## 2026-12-18
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| candle_scraper·DBVORA | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 합성 CSV·집계 명령의 실행시간/메모리/출력 동등성 비교 | 비교시험 우선; 실제 데이터/원본 수정 금지 | README·MIT 원문 일부·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| REA_WEB·FFAX | [TN0123/one-shot-ui](https://github.com/TN0123/one-shot-ui) | 자체 화면 3개 시각 차이·CSS 수정 제안 | 비교시험 우선; 권리 확인된 기준 화면만 | README·MIT·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| MLA·EAI·DBVORA | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | 로컬 문서 검색·출처 표시 및 색인 품질 | Lite/오프라인 비교시험 우선; 외부 연결 금지 | README·Apache-2.0·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| HAE·LA·IAE_dev | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Windows preview 릴리스의 승인/음성 화면 UX 비교 | 12/17 v0.3.0 신규 근거; 미서명 설치 보류 | README·MIT·commit·release 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| MLA·EAI | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | CPU 추론 후보의 모델별 RAM·토큰 처리량 비교 | 네이티브 Windows 미확인으로 HOLD | README·MIT·commit·release 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| REA_WEB·FFAX | [SyzLord/Visual-Patch-Verification-Agent](https://github.com/SyzLord/Visual-Patch-Verification-Agent) | 고정 빌드 DOM/ROI·해시 기반 검증 보고 | 구조 참고; 라이선스 미확인 HOLD | README·commit 확인, LICENSE 404; 실행/제품 HEAD 비교 NOT_RUN |
+| HAE·IAE_dev | [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 자체 호스팅 workflow 실행·검증 경계 비교 | AGPL 검토 전 HOLD | README·AGPL·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+
+연계 제안 7행; 실행/제품 코드 비교/도입/판매 NOT_RUN.
