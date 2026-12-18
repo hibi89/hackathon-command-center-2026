@@ -156,3 +156,61 @@ Start HEAD 4c2657a8bd148088cd4065204da1e383fd4756f2. Prior 12/04 and 12/08 candi
 
 ### Follow-up candidates (list-level only, not indexed)
 Official cs.DB/cs.CL recent lists partially screened: 2026-12-14 CleanBench 2612.17791, DASC-SQL 2612.17377, Proof-Carrying Claims 2612.18116, Keep the Receipts 2612.18963, 2026-12-11 Merge Without Measure 2612.15556. Individual verification pending. Sources https://arxiv.org/list/cs.DB/recent and https://arxiv.org/list/cs.CL/recent. New cs.AI/cs.SE lists not separately screened today.
+
+
+## ARXIV-2026-12-18
+
+run_id: ARXIV-2026-12-18-RECOVERY-1215
+
+Start HEAD 16ad57b9d99f57544f063e7efead04a34bc02234. Prior five 12/04 IDs all present in three ledgers; prior 12/15 candidate five absent from index, verified first, then four additional 12/17 papers selected. Prior announcement dates from previous official list observation, not independently reconfirmed today; current four announcement dates checked in official lists. Earlier v1 dates on some December IDs transcribed as shown, not inferred from ID. All nine abstract/v1 checked, selected HTML sections checked for code URLs; no full-text audit or local reproduction. Sources https://arxiv.org/list/cs.AI/new, https://arxiv.org/list/cs.SE/new, https://arxiv.org/list/cs.DB/new, https://arxiv.org/list/cs.CL/new (17 Dec listings partially screened; 15–16 Dec not exhaustively reviewed). Five linked repositories' READMEs fetched; original LICENSE retrieved for four; no NOTICE retrieved, absence not established; dependency licenses and all model/data rights unverified. No code reused. Windows GTX1050Ti/16GB CPU-first synthetic MVP estimates for top five based on small schemas, rules and test fixtures (38–76h total); actual integration and independent audit excluded. Catalog mappings provisional; no latest product source or final design audit.
+
+### Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements
+- https://arxiv.org/abs/2612.18116 — discovered 2026-12-15; announced 2026-12-14 (prior list observation); first submission 2026-12-11; v2 2026-12-16 UTC.
+- Author evidence / limits: Four models on 1000 questions produced mechanically acceptable claims on 87–95% of first attempts. On 315 false statements with correct numbers, PCC accepted zero; numeric-only verification accepted 79%. Guarantees conditional on five assumptions, declared vocabulary and selected records; no guarantee for source selection or free text.
+- Proposed application / code evidence: DATA2WEB/DBVORA/HAE: deterministic record-bound claim frames, unit/entity/date/direction checks and refusal on missing evidence; 8–16h; fixtures with correct numbers but wrong entities or comparison. Code URL unverified.
+
+### Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation
+- https://arxiv.org/abs/2612.25263 — discovered 2026-12-18; announced 2026-12-17 (official cs.SE new list); first submission 2026-12-14 UTC.
+- Author evidence / limits: 41730 generations, 107 single-function Python bugs, six models. Highest effort vs no reasoning improved strict bug detection 1.8–4.2x, green detection 1.2–1.4x; lowest effort beat extra nonreasoning samples in 17/20 equal-token strict comparisons. Vendor effort settings differ; fixed-code prompts, not general agent performance.
+- Proposed application / code evidence: HAE/FFAX/REQ Evidence Auditor: compare known-bug regression checks and equal-budget sample strategies; 6–12h; independent hidden fixtures, no paid calls, local 4B performance unknown. Code https://github.com/simonleunig/llm-test-generation-temperature-reasoning; README read, LICENSE/NOTICE/requirements fetch produced no file result, rights unverified.
+
+### Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision
+- https://arxiv.org/abs/2612.18963 — discovered 2026-12-15; announced 2026-12-14 (prior list observation); first submission 2026-12-11 UTC.
+- Author evidence / limits: 1065 revision scenarios. Baseline frontier models identify new values in 74–81% but correct complete states only 9–11%. Ledger extractor emits 4–52x fewer output tokens in restate/revert; near-frontier result requires oracle dependency slots; inferred links yield JGA 0.33–0.71. Only two open models significantly beat own tuned baseline on single revisions.
+- Proposed application / code evidence: MLA/EAI/HAE: SQLite declared dependencies, retract/restore and preserve unrelated fields; 8–16h; wrong inferred links, cycles, rollback and deletion tests. Authors promise release; actual code URL unverified.
+
+### CleanBench: A Real-World Benchmark for Unsupervised Data Cleaning
+- https://arxiv.org/abs/2612.17791 — discovered 2026-12-15; announced 2026-12-14 (prior list observation); first submission 2026-12-11 UTC.
+- Author evidence / limits: 1000 real tables, 1409 human-labeled erroneous cells among 364804 cells; README reports errors in 168 tables and 842 ambiguous cells. Benchmark, not universal repair accuracy; labeling uses model candidates and human verification.
+- Proposed application / code evidence: DATA2WEB/PREP/DBVORA: read-only anomaly report, repair preview and abstention on ambiguous values; 8–16h; clean-table false-positive and injected known-error tests. https://github.com/kckevinchen/cleanbenchfull README and MIT LICENSE original read; requirements manifest read, dependency licenses unverified; NOTICE not retrieved; third-party table rights separate.
+
+### Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems
+- https://arxiv.org/abs/2612.15556 — discovered 2026-12-15; announced 2026-12-11 (prior list observation); first submission 2026-09-02 (as official v1 metadata displays) UTC.
+- Author evidence / limits: Six pinned systems, 15/16 applicable accountability criteria negative and one partial. Benchmark grader experiment aggregate 78.2% vs 80.8%, p=0.83; opposite outcomes across current-value and lookback strata. No reviewed memory system executed; source review not runtime benchmark.
+- Proposed application / code evidence: MLA/EAI: reversible merge journal with explicit false-link budget; 8–16h; same-name/different-entity fixtures, history and restore tests. https://github.com/mnemoverse/merge-accountability README and Apache-2.0 LICENSE original read, NOTICE/requirements not retrieved; third-party excerpts not automatically relicensed.
+
+### DASC-SQL: Difficulty-aware and Structure-controllable Approach for Efficient Text-to-SQL Data Synthesis
+- https://arxiv.org/abs/2612.17377 — discovered 2026-12-15; announced 2026-12-14 (prior list observation); first submission 2026-09-14 (as official v1 metadata displays) UTC.
+- Author evidence / limits: 3169 synthetic examples, eight AST complexity dimensions, seven benchmarks, one-GPU QLoRA. Authors report equal-data improvement; exact accuracy not checked; single GPU does not mean 4GB VRAM.
+- Proposed application / code evidence: DBVORA/HAE: AST-stratified read-only SQL fixtures and execution-equivalence checks; no fine-tuning or production SQL, code URL unverified.
+
+### TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG
+- https://arxiv.org/abs/2612.25259 — discovered 2026-12-18; announced 2026-12-17 (official cs.CL new list); first submission 2026-11-05 (as official v1 metadata displays) UTC.
+- Author evidence / limits: Three multi-hop QA benchmarks; contract-specific familywise error control and token-budgeted evidence selection; abstract has no universal savings percentage. Calibration depends on deployed retrieval policy.
+- Proposed application / code evidence: MLA/EAI/HAE: fixed evidence selection budget, abstain on unsupported facets; https://github.com/tomzhang97/trident README and Apache-2.0 LICENSE original read; NOTICE/requirements not retrieved; dependency/model/data licenses unverified.
+
+### RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning
+- https://arxiv.org/abs/2612.25152 — discovered 2026-12-18; announced 2026-12-17 (official cs.AI new list); first submission 2026-10-09 (as official v1 metadata displays) UTC.
+- Author evidence / limits: Task-specific graph partitioning with specialized agents and aggregation; authors report improvements especially on larger graphs, exact numbers not checked; graph tasks are not software development DAGs.
+- Proposed application / code evidence: HAE/CPAA: compare dependency-preserving deterministic partitioning against baseline; no claims of parallel workers or speed gains. Code URL unverified.
+
+### Text Editing with Character IDs: Collaboration Made Simple
+- https://arxiv.org/abs/2612.25200 — discovered 2026-12-18; announced 2026-12-17 (official cs.DB new list); first submission 2026-10-14 (as official v1 metadata displays) UTC.
+- Author evidence / limits: Immutable character identifiers and reconciliation. HTML evaluation trace 182315 inserts and 77463 deletes; single-user replay, not concurrency performance.
+- Proposed application / code evidence: FFAX/REA_WEB: optional stable annotation/diff anchors, compare with existing offset-based method; https://github.com/mweidner037/articulated README and MIT LICENSE original read; package.json read, dependency licenses unverified; NOTICE not retrieved.
+
+### Product review
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.25263, 2612.18116; outsourced software clients and small teams; standalone hidden regression suite and claim-to-evidence matrix; KRW 100k–300k / 2–5 days / medium-high; measure real defect detection, not coverage alone.
+- ARXIV-IDEA-SQL-MEM-01 / SVC-08 and SVC-01/02 adjacent EXTENSION: 2612.17791, 2612.17377, 2612.18116; DB operators and spreadsheet users; standalone read-only anomaly report, repair preview and SQL fixture pack; KRW 100k–300k / 2–5 days / medium-high; abstain on ambiguity and preserve originals.
+- ARXIV-RD-TREEMEM-01 / SVC-11,13 adjacent internal research: 2612.18963, 2612.15556, 2612.25259; automation operators; hypothetical standalone dependency/merge rollback and evidence fixture report; KRW 80k–250k / 2–5 days / medium-high; no new SKU. 2612.25152 and 2612.25200 remain research references for planning and UI anchors.
+- Compared all 19 ranked service IDs and packages in data/kmong_service_catalog_20261113.json, blob 93da57450d009039591fdd656fdf2477ab650384. Existing customer problems retained; zero new candidate IDs/SKUs. This dated catalog is not current listing evidence. Product source and final designs not independently audited; no implementation/registration. Estimates unmeasured. Customer-authorized local inputs only, no secrets, reversible changes, independent acceptance, commercial code/NOTICE/dependency/model/data rights required. NOT_BUILT / RELEASE HOLD.
