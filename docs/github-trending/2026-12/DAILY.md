@@ -242,3 +242,90 @@ Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오�
 - 8개 분야 검색: 수행, 상위 3개 결과만 확인; 검색색인·쿼리 한계로 전수 목록 아님.
 - 실제 Windows 실기기·제품 HEAD 비교·라이선스 종속물/상업 재배포·렌더링 품질·시장 가격/수요·고객 데이터 처리는 **NOT_RUN**.
 - 지난 저장 보고와의 세부 순위 증감 비교는 자료의 날짜/관측창 차이가 커 수행하지 않음.
+
+
+## 2026-12-18 — DAILY-2026-12-18 (약 10:00 KST 관찰)
+
+### 사실: 공식 및 외부 순위
+- 공식 https://github.com/trending?since=daily : 웹 Internal Error, 공식 1~20위·증가 모두 미확인. 장애 원인 미확인, 우회 없음.
+- A https://trending.ddewhurst.com/ : 12/18 00:00 UTC = 09:00 KST, GitHub Trending 표본/공개 API, stars today 정렬 11개 +8,143. 공식 순위 아님. 원본 README·LICENSE 앞부분(404 별도)·최근 commit SHA는 11개 조회. 릴리스 전수 미확인.
+
+| 외부 A 순위 | 원본 URL | Today | 총 stars | 기능/사례 | LICENSE | 최근 commit |
+|---:|---|---:|---:|---|---|---|
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +1419 | 19156 | 허가 범위 보안 평가 연구 | Apache-2.0 | 9cea3bb |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | +1347 | 350823 | 코딩 에이전트 개발 절차 | MIT | 61703f8 |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +1265 | 72484 | 개발 에이전트 운용 예시 | MIT | cee187a |
+| 4 | [openai/plugins](https://github.com/openai/plugins) | +1248 | 11216 | Codex 플러그인 계약 예제 | 미확인(루트 LICENSE 404) | 9eb71b6 |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +670 | 3053 | Rust 기반 Teams 클라이언트 | MIT | 859f66f |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | +571 | 339774 | 개발 스킬·방법론 | MIT | 522986d |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | +386 | 2150 | .NET IDE·디버깅·프로파일링 | MIT | eb496c0 |
+| 8 | [gofiber/fiber](https://github.com/gofiber/fiber) | +385 | 40964 | Go 웹 API 프레임워크 | MIT | fe1ad30 |
+| 9 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +369 | 40801 | SBOM·의존성·설정 검사 | Apache-2.0 | ec07ddd |
+| 10 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | +265 | 5937 | Gemini API/SDK 스킬 | Apache-2.0 | 32f0a3c |
+| 11 | [commaai/openpilot](https://github.com/commaai/openpilot) | +218 | 65303 | 차량 운전자 보조 연구 | MIT 문구 | 7b463c9 |
+
+- B https://trendrepo.dev/ : 12/17 23:33 UTC = 12/18 08:33 KST. US Pacific 자정 이후 Today, Above Pace(전일 예상 속도 대비) 정렬. 독립 계산이며 A와 합산 금지. 아래 1~20은 보드 표시명; 원본 URL/README/LICENSE/commit을 검증하지 못한 B 단독 항목은 모두 미확인. 7d/30d는 일부 음수 표시로 별개 지표, 추정하지 않음.
+
+| B 순위 | 표시명 | 총 stars | Today | Above pace |
+|---:|---|---:|---:|---:|
+| 1 | openset-llm | 1899 | 16 | 776 |
+| 2 | writing-guide | 1246 | 864 | 642 |
+| 3 | awesome-native-macosx-apps | 2623 | 722 | 615 |
+| 4 | webrouter | 682 | -4 | 586 |
+| 5 | MacOverseas | 493 | 493 | 493 |
+| 6 | AutoRAG | 6339 | 12 | 461 |
+| 7 | figure-guide | 654 | 480 | 377 |
+| 8 | whitepaper | 19720 | 1 | 337 |
+| 9 | sprix-sage-router | 1752 | 0 | 331 |
+| 10 | open-science | 4080 | 1 | 330 |
+| 11 | sonicloud_opensdk | 1248 | 0 | 330 |
+| 12 | dramaclaw | 5585 | 3 | 326 |
+| 13 | BrowserKitten | 1147 | 0 | 326 |
+| 14 | kividb | 1310 | 1 | 325 |
+| 15 | rune | 11284 | 372 | 322 |
+| 16 | delivery-harness | 481 | 0 | 321 |
+| 17 | mouse-sdk | 502 | 0 | 317 |
+| 18 | USB-LiDAR-VL53L9 | 2008 | 309 | 297 |
+| 19 | dscode | 412 | 0 | 272 |
+| 20 | heym | 1534 | -4 | 246 |
+
+- C https://zhuikan.com/b/daily/2026-12-17 : 독립 API snapshot 차분, 정규 시각 02/14 UTC = 11/23 KST. 12/17 날짜 보드 관찰: 1 freefall +7675, 2 dsh-Go +1891, 3 orca +1678, 4 hyperframes +1278, 5 sculta +1116. 12/18 표시 보드는 조회시각보다 늦은 정규 11시 snapshot 가능성이 있어 기준시각 확정 전 오늘 수치 채택하지 않음. forma/sculta 중복 가능성, 합산 금지. C는 A와 별도 표본, B와도 다른 방식. 나머지 C 순위 전수 검증 NOT_RUN.
+- GitHub repository search 9개 쿼리: 최근 30일 생성(2026-11-18 이후) stars>100, coding agent MCP, code graph reverse engineering, workflow automation n8n, UI visual regression, agent testing security, local LLM CPU, data automation, 최근 push agent workflow. 상위 2~3건씩, 검색 도구 결과에 정확 생성일/스타 미포함. 웹 검색도 별도 수행. 모든 결과의 품질·보안·권리 확인을 뜻하지 않음.
+
+### 분석: 공식 순위 밖 핵심 기술(공식 목록 자체는 미확인)
+| 원본 URL | 시점/별 근거 | 라이선스 원문 앞부분 | 최근 commit | 기능·적합성·검증 |
+|---|---|---|---|---|
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 신규 30일 검색 결과; v3 전환(원본 README, 12/13 v3.0.0 외부 기록); 총/증가 미확인 | MIT 원문 일부; README MIT OR Apache-2.0 | 592e81e | Node 24.14+, Git, Windows x64 worker. 프로파일→격리 사본→출력/시간/메모리 비교. 기존 candle_scraper/DBVORA 병목 비교에 적합할 가능성. 실행 권한·원본 보호·반복 계측 필수. |
+| [TN0123/one-shot-ui](https://github.com/TN0123/one-shot-ui) | 생성일/릴리스/스타 미확인 | MIT | b3f90a7 | Node/Playwright(캡처). 픽셀·간격·색·타이포 차이를 CSS 수정안으로 제시. REA_WEB/FFAX 자체 화면 3개 비교 후보. 권리·폰트·동적 영역·DPR 검증. |
+| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | TrendRepo 6위: 총 6339, Today +12; 12/13 v2.17.5 외부 기록(원본 tag 열람 실패) | Apache-2.0 | df44efd | 로컬 우선/no-Docker CLI/MCP. MLA/EAI 문서 검색·인용, DBVORA 파일 인덱스 비교. 모델 없는 Lite 검색부터; 원격 relay/호스팅 모델 금지, 파서·저장소 권한·삭제 검증. |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 신규 30일 검색 결과; 12/17 v0.3.0 원본 릴리스 확인; Radar 12/17 총 21602, +7675 | MIT | 2a563a4 | macOS 14+ Apple silicon 중심, Windows MSI 미서명 preview. HAE/LA 승인 UI 연구, 실행·설치 보류. |
+| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | TrendRepo 1위: 총 1899, Today +16, 34일 경과; v0.3.8 12/09 원본 릴리스 | MIT | e817f14 | Linux/WSL2, x86 AVX2/AVX-512, 모델별 2~8GB RAM 주장. Windows 네이티브 경로 미확인으로 HOLD; 모델 권리·실측 별도. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 신규 30일 검색; v0.4.7 12/14 원본 릴리스; Radar 12/17 총 30472, +1116 | GPL-3.0 | bdf8553 | Rust headless 3D CLI/MCP, Node 18+ 또는 native Windows. forma-3d→sculta-3d 전환 안내 있으나 외부 집계 중복 여부 미확인; 독립 CAD 연구, GPL 배포 의무 검토. |
+| [SyzLord/Visual-Patch-Verification-Agent](https://github.com/SyzLord/Visual-Patch-Verification-Agent) | 신규 30일 검색 결과; 생성일/릴리스/스타 미확인 | 미확인(루트 LICENSE 404) | 2c37acf | 고정 빌드 Playwright, DOM/ROI 검증, SHA-256 HTML 보고. REA_WEB/FFAX 증거 구조 참고만; 라이선스 확인 전 코드 도입 금지. |
+| [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 신규 30일 검색 결과; 생성일/릴리스/스타 미확인 | AGPL-3.0 | 3c3e7b1 | Node 22+ self-hosted workflow; HAE/IAE_dev 실행 계약과 n8n 대체 비교 가능성. AGPL 네트워크 소스 제공 의무 검토 전 보류. |
+| [bizzono/aegis-graph](https://github.com/bizzono/aegis-graph) | 신규 30일 검색 결과; 생성일/릴리스/스타 미확인 | 비상업/유료 상업 이중 라이선스 | cfe0dd1 | WASM 코드 보호 연구. SOVIA/REA_WEB와 목적 차이, 상용 금지/권리 보류. 실행 요구사항 상세 미확인. |
+
+- 12/17 기존 보고의 Freefall는 Windows 미확인; 이번 12/17 v0.3.0 릴리스 페이지에서 미서명 Windows preview 확인. 기존 Sculta의 forma 관계는 패키지 전환 안내까지 확인, 별 수치 중복 여부 미확인. Waza v0.42.5 (12/10 원본 README 표시)는 이전 v0.42.2 대비 후속 버전이므로 회귀평가 참고, 금일 별도 실행/라이선스 원문 재검증 NOT_RUN.
+- 우선 비교 3: Fast Anything 합성 명령 5개 baseline/후보 결과 일치·시간·메모리; one-shot-ui 자체 권리 화면 3개 의도적 차이 검출; AutoRAG 합성 문서 20개 인용 정확도·네트워크 차단. 기존 개발 시간/비용 절감은 모두 UNMEASURED.
+
+### 기존 프로젝트 연계(제안)
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| candle_scraper·DBVORA | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 합성 CSV·집계 명령의 실행시간/메모리/출력 동등성 비교 | 비교시험 우선; 실제 데이터/원본 수정 금지 | README·MIT 원문 일부·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| REA_WEB·FFAX | [TN0123/one-shot-ui](https://github.com/TN0123/one-shot-ui) | 자체 화면 3개 시각 차이·CSS 수정 제안 | 비교시험 우선; 권리 확인된 기준 화면만 | README·MIT·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| MLA·EAI·DBVORA | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | 로컬 문서 검색·출처 표시 및 색인 품질 | Lite/오프라인 비교시험 우선; 외부 연결 금지 | README·Apache-2.0·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| HAE·LA·IAE_dev | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Windows preview 릴리스의 승인/음성 화면 UX 비교 | 12/17 v0.3.0 신규 근거; 미서명 설치 보류 | README·MIT·commit·release 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| MLA·EAI | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | CPU 추론 후보의 모델별 RAM·토큰 처리량 비교 | 네이티브 Windows 미확인으로 HOLD | README·MIT·commit·release 확인; 실행/제품 HEAD 비교 NOT_RUN |
+| REA_WEB·FFAX | [SyzLord/Visual-Patch-Verification-Agent](https://github.com/SyzLord/Visual-Patch-Verification-Agent) | 고정 빌드 DOM/ROI·해시 기반 검증 보고 | 구조 참고; 라이선스 미확인 HOLD | README·commit 확인, LICENSE 404; 실행/제품 HEAD 비교 NOT_RUN |
+| HAE·IAE_dev | [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 자체 호스팅 workflow 실행·검증 경계 비교 | AGPL 검토 전 HOLD | README·AGPL·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
+
+전체 표: [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md). SOVIA/KIC/PayPal/UGREEN 등은 이전 연구 항목 보존, 오늘 새 연계 근거 부족으로 NO_CHANGE. 각 제품 최신 HEAD/실제 코드 비교 NOT_RUN.
+
+### 독립 크몽/프리랜서 TOP3 (기존 제품 repo 없이 납품 가능한 기존 후보 보강)
+| 기존 후보 보강 | 원본·관찰일 | 고객 | 납품물 | 가격/기간/난이도 추정 | 라이선스/위험 | 차별화·필수 검증 |
+|---|---|---|---|---|---|---|
+| WEB-04 기존 웹 UI 품질 감사 보강 | [TN0123/one-shot-ui](https://github.com/TN0123/one-shot-ui) · 2026-12-18 | 웹 제작사/소형 SaaS | 기준-실제 화면 차이표, PNG 증거, CSS 수정 우선순위 | 8만~30만원 / 2~4일 / 중 | MIT 고지·폰트/화면 권리·종속물 | 픽셀+레이아웃 수치; 3개 합성 화면, DPR·동적 영역·오탐 시험 |
+| 코드 성능 진단 옵션(기존 코드/구조 감사에 병합; 별도 SKU 미확정) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) · 2026-12-18 | 소형 개발팀/업무 자동화 운영자 | 병목 프로파일, baseline/후보 측정표, 선택 diff/롤백 설명 | 12만~40만원 / 2~4일 / 중상 | MIT 또는 Apache-2.0 고지/NOTICE 해당 여부; 권한·종속물 | 동일 출력 및 반복 측정; 원본 변경 없이 합성 명령 5개, 회귀·메모리 검증 |
+| AI-02 기존 AI 근거 검색 보강 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) · 2026-12-18 | 문서가 많은 소기업·개인 사업자 | 로컬 문서 검색 구성, 인용 리포트·설치/삭제 매뉴얼 | 15만~45만원 / 2~5일 / 중상 | Apache-2.0, NOTICE·파서·모델·원격 서비스 계약 | 모델 없는 로컬 검색부터; 합성 문서 20개, 정답 검색·권한·네트워크 차단·삭제 시험 |
+
+신규 SKU 확정 0, 기존 30개 후보 및 69개 연구 이력 보존. 제품코드/CI/배포/권한/결제/설치/고객 자료 작업 없음. MIT/Apache 고지 및 종속성·모델 권리 검증, GPL/AGPL 배포 의무 검토 필요. 모든 실행·실측·실판매·시장가 검증 NOT_RUN.
