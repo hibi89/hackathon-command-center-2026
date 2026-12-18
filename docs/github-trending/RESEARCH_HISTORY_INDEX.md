@@ -307,3 +307,18 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 ### D. 원문 및 기기 검증 경계
 
 개별 README·루트 LICENSE·최근 commit SHA는 표에 기록한 범위에서 GitHub 원본으로 확인했다. CI 상태, 전체 릴리스 기록, 의존 라이선스·데이터/모델 권리, 실제 설치·실행, Windows 11/GTX 1050 Ti 적합성, 상업 재배포·시장 수요는 별도 NOT_RUN이다. 상업 사용 가능으로 단정하지 않는다.
+
+
+## 2026-12-18 — 신규 원본 색인(기존 URL 중복 제거)
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 2026-12-18 | README·LICENSE 앞부분 Apache-2.0·commit 32f0a3c 확인; 외부 A; 실행 NOT_RUN |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | 2026-12-18 | README·LICENSE 앞부분 MIT 문구·commit 7b463c9 확인; 외부 A; 실행 NOT_RUN |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 2026-12-18 | README·LICENSE MIT 원문 일부; README MIT OR Apache-2.0·commit 592e81e 확인 범위; 실행 NOT_RUN |
+| [TN0123/one-shot-ui](https://github.com/TN0123/one-shot-ui) | 2026-12-18 | README·LICENSE MIT·commit b3f90a7 확인 범위; 실행 NOT_RUN |
+| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | 2026-12-18 | README·LICENSE Apache-2.0·commit df44efd 확인 범위; 실행 NOT_RUN |
+| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 2026-12-18 | README·LICENSE MIT·commit e817f14 확인 범위; 실행 NOT_RUN |
+| [SyzLord/Visual-Patch-Verification-Agent](https://github.com/SyzLord/Visual-Patch-Verification-Agent) | 2026-12-18 | README·LICENSE 미확인(루트 LICENSE 404)·commit 2c37acf 확인 범위; 실행 NOT_RUN |
+| [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 2026-12-18 | README·LICENSE AGPL-3.0·commit 3c3e7b1 확인 범위; 실행 NOT_RUN |
+| [bizzono/aegis-graph](https://github.com/bizzono/aegis-graph) | 2026-12-18 | README·LICENSE 비상업/유료 상업 이중 라이선스·commit cfe0dd1 확인 범위; 실행 NOT_RUN |
