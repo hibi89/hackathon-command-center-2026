@@ -322,3 +322,19 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | [SyzLord/Visual-Patch-Verification-Agent](https://github.com/SyzLord/Visual-Patch-Verification-Agent) | 2026-12-18 | README·LICENSE 미확인(루트 LICENSE 404)·commit 2c37acf 확인 범위; 실행 NOT_RUN |
 | [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 2026-12-18 | README·LICENSE AGPL-3.0·commit 3c3e7b1 확인 범위; 실행 NOT_RUN |
 | [bizzono/aegis-graph](https://github.com/bizzono/aegis-graph) | 2026-12-18 | README·LICENSE 비상업/유료 상업 이중 라이선스·commit cfe0dd1 확인 범위; 실행 NOT_RUN |
+
+
+## 2026-12-19 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/Leonxlnx/cinetic | 2026-12-19 | README·LICENSE 앞부분·HEAD ba59853 확인; MIT; 실행 NOT_RUN |
+| https://github.com/unitycatalog/unitycatalog | 2026-12-19 | README·LICENSE 앞부분·HEAD fe0560e 확인; Apache-2.0; 실행 NOT_RUN |
+| https://github.com/NVIDIA/physicsnemo | 2026-12-19 | README·LICENSE 앞부분·HEAD 36d3601 확인; Apache-2.0 (LICENSE.txt 웹 원문); 실행 NOT_RUN |
+| https://github.com/php/php-src | 2026-12-19 | README·LICENSE 앞부분·HEAD f94e9ce 확인; 루트 LICENSE 원문 일부 확인; 정확 SPDX 미확인; 실행 NOT_RUN |
+| https://github.com/fastrepl/anarlog | 2026-12-19 | README·LICENSE 앞부분·HEAD a1a15e7 확인; MIT; 실행 NOT_RUN |
+| https://github.com/StanislavV01/pdfctx | 2026-12-19 | README·LICENSE 앞부분·HEAD ec3e6fa 확인; MIT; 실행 NOT_RUN |
+| https://github.com/DeadInternetStudios/unslop-godot | 2026-12-19 | README·LICENSE 앞부분·HEAD ebc5d53 확인; MIT; 실행 NOT_RUN |
+| https://github.com/web-casa/divemakeup | 2026-12-19 | README·LICENSE 앞부분·HEAD 9bb5f5a 확인; Apache-2.0; 실행 NOT_RUN |
+| https://github.com/n8n-io/skills | 2026-12-19 | README·LICENSE 앞부분·HEAD 626f50f 확인; Apache-2.0; 실행 NOT_RUN |
+| https://github.com/nexu-io/opengame | 2026-12-19 | README·LICENSE 앞부분·HEAD e21c494 확인; Apache-2.0; 실행 NOT_RUN |
