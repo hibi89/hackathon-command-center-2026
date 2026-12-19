@@ -1,0 +1,49 @@
+name: Haechong public repository rename
+on:
+  push:
+    branches: [kmong-productization]
+    paths:
+      - 'requests/repo_rename/*.json'
+      - 'tools/repo_provisioner/rename.py'
+      - 'tools/repo_provisioner/test_rename.py'
+      - '.github/workflows/haechong-repo-rename.yml'
+permissions:
+  contents: read
+concurrency:
+  group: haechong-repo-provisioner-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      requested: ${{ steps.detect.outputs.requested }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s tools/repo_provisioner -p 'test_*.py' -v
+      - id: detect
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if ! git diff --quiet "$BEFORE" "$GITHUB_SHA" -- requests/repo_rename/; then
+            PYTHONPATH=tools/repo_provisioner python3 -B -c 'import os, rename; rename.read_push(os.environ)'
+            echo "requested=true" >> "$GITHUB_OUTPUT"
+          fi
+  rename:
+    needs: validate
+    if: needs.validate.outputs.requested == 'true' && github.actor == 'hibi89' && github.triggering_actor == 'hibi89' && github.repository == 'hibi89/hackathon-command-center-2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Rename one public repository and verify its immutable ID
+        env:
+          BEFORE: ${{ github.event.before }}
+          REPO_RENAME_TOKEN: ${{ secrets.REPO_RENAME_TOKEN }}
+        run: python3 -I -B tools/repo_provisioner/rename.py

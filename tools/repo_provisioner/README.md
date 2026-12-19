@@ -42,3 +42,25 @@ Dry run needs no token, network or GH settings. Execute mode additionally requir
 
 ## Mandatory PUBLIC mode — 2026-11-18 user decision
 All NEW GitHub repositories must be PUBLIC, with no changes to existing repository visibility. Stop if the intended repository name or description risks leaking customer data, secrets, private designs or other non-public content.
+
+## Rename an existing public repository
+
+The separate [rename workflow](../../.github/workflows/haechong-repo-rename.yml) preserves the creation app's permissions. Never grant the creation app administration access. The original creation manifest records the historical name. Do not replay an old creation request after a rename, since the old name could become available again.
+
+For an explicitly authorized rename, set the Actions secret `REPO_RENAME_TOKEN` in the central repository to a short-lived fine-grained token scoped to **only the target repository** with Administration write and metadata read. This GitHub permission is broader than rename. Restrict secret access to trusted workflows and revoke the token after verification. Never commit a token or paste it in chat. Missing credentials stop execution.
+
+Submit one new file at `requests/repo_rename/<unique-id>.json` as the sole change in one owner push to `kmong-productization`. Example with a synthetic repository ID follows.
+
+```json
+{
+  "owner": "hibi89",
+  "repository_id": 17,
+  "from": "Old",
+  "to": "New",
+  "approval": "owner-approved-public-rename"
+}
+```
+
+Read the numeric ID from GitHub before requesting the rename. An unavailable source, unexpected redirect, different target ID, private or archived source, changed request or mixed push stops the operation. The only PATCH field is name. A rerun with the same ID at the destination reports ALREADY_RENAMED. If verification fails, inspect the destination ID before rerunning. Update local remotes and downstream references separately. Historical requests remain unchanged.
+
+Run the offline suite with `python3 -B -m unittest discover -s tools/repo_provisioner -v`. A passing suite does not establish live rename permissions.
