@@ -182,3 +182,18 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·IAE_dev | [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) | 자체 호스팅 workflow 실행·검증 경계 비교 | AGPL 검토 전 HOLD | README·AGPL·commit 확인; 실행/제품 HEAD 비교 NOT_RUN |
 
 연계 제안 7행; 실행/제품 코드 비교/도입/판매 NOT_RUN.
+
+
+## 2026-12-19
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| MLA·EAI·DBVORA | https://github.com/StanislavV01/pdfctx | PDF/문서 표·근거 좌표 검색을 기존 검색 방식과 비교 | 우선 비교; 합성 문서만 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/DeadInternetStudios/unslop-godot | 격리 사본 정적 검사→실제 실행 증거의 검증 방식 참고 (Godot 대상 한정) | 비교시험; 게임 외 적용은 설계 연구 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/web-casa/divemakeup | 화면 주석·읽기 전용 기본값·승인/취소 경계 | 미서명 Windows 빌드 설치 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/n8n-io/skills | 워크플로 오류 처리·자격증명 경계·MCP 실행 계약 비교 | 문서 비교; 연결/실행 금지 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/Leonxlnx/cinetic | 권리 보유 UI 제품 소개 영상 및 편집 가능한 코드 출력 | HyperFrames와 비교; 제품 코드와 분리 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/nexu-io/opengame | 자체 소형 게임 제작·테스트 템플릿 구조 | 고사양·IP·배포 비용 검토 전 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/fastrepl/anarlog | 로컬 SQLite 회의 기록·전사·삭제 UX | Windows 지원 및 녹음 동의 확인 전 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+
+신규 연계 제안 7행; 제품 실행·도입·판매 NOT_RUN.
