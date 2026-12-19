@@ -329,3 +329,68 @@ Rank Radar의 wrong-nebula/forma 경로에서는 README와 LICENSE를 가져오�
 | AI-02 기존 AI 근거 검색 보강 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) · 2026-12-18 | 문서가 많은 소기업·개인 사업자 | 로컬 문서 검색 구성, 인용 리포트·설치/삭제 매뉴얼 | 15만~45만원 / 2~5일 / 중상 | Apache-2.0, NOTICE·파서·모델·원격 서비스 계약 | 모델 없는 로컬 검색부터; 합성 문서 20개, 정답 검색·권한·네트워크 차단·삭제 시험 |
 
 신규 SKU 확정 0, 기존 30개 후보 및 69개 연구 이력 보존. 제품코드/CI/배포/권한/결제/설치/고객 자료 작업 없음. MIT/Apache 고지 및 종속성·모델 권리 검증, GPL/AGPL 배포 의무 검토 필요. 모든 실행·실측·실판매·시장가 검증 NOT_RUN.
+
+
+## DAILY-2026-12-19
+
+조회: 2026-12-19 10시대 KST. 공식 https://github.com/trending?since=daily : Internal Error / URL not accessible via this tool. 공식 1~20위 및 증가 미확인. 차단 원인 단정 금지.
+
+### 사실 — 외부 A (공식 아님)
+https://trending.ddewhurst.com/ : 12/19 09:00 KST (00:00 UTC), 13개, 표시 Today 스타 증가 기준 재정렬, 합계 6,888. GitHub Trending/API 활용하는 외부 출처.
+
+| A 순위 | 원본 URL | Today 증가 | 총 스타 | 핵심 기능/사례 | LICENSE 원문 앞부분 | README | 최근 HEAD |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/mattpocock/skills | +1243 | 352022 | 에이전트 스킬·개발 절차 | MIT | 확인 | 349eb10 |
+| 2 | https://github.com/shanraisshan/claude-code-best-practice | +1184 | 73551 | 개발 에이전트 운용 가이드 | MIT | 확인 | 8836a53 |
+| 3 | https://github.com/openai/plugins | +1136 | 11991 | Codex 플러그인 예제 | 미확인(루트 LICENSE 404) | 확인 | 9eb71b6 |
+| 4 | https://github.com/commaai/openpilot | +719 | 65831 | 운전자 보조 시스템 | MIT | 확인 | 7b463c9 |
+| 5 | https://github.com/google-gemini/gemini-skills | +718 | 6566 | Gemini API/SDK 개발 가이드 | Apache-2.0 | 확인 | f4f25e3 |
+| 6 | https://github.com/obra/superpowers | +712 | 340426 | 계획·구현·검증 스킬 | MIT | 확인 | 522986d |
+| 7 | https://github.com/Leonxlnx/cinetic | +677 | 3991 | 코드 기반 제품 모션 영상 | MIT | 확인 | ba59853 |
+| 8 | https://github.com/aquasecurity/trivy | +323 | 41092 | SBOM·취약점·설정 진단 | Apache-2.0 | 확인 | d44b6ba |
+| 9 | https://github.com/unitycatalog/unitycatalog | +68 | 4005 | 데이터·AI 카탈로그/거버넌스 | Apache-2.0 | 확인 | fe0560e |
+| 10 | https://github.com/NVIDIA/physicsnemo | +38 | 3810 | PyTorch 물리 AI 모델 | Apache-2.0 (LICENSE.txt 웹 원문) | 확인 | 36d3601 |
+| 11 | https://github.com/php/php-src | +24 | 41979 | PHP 인터프리터 | 루트 LICENSE 원문 일부 확인; 정확 SPDX 미확인 | 확인 | f94e9ce |
+| 12 | https://github.com/fastrepl/anarlog | +24 | 10550 | 로컬 우선 회의 메모·전사 | MIT | 확인 | a1a15e7 |
+| 13 | https://github.com/vllm-project/vllm-ascend | +22 | 3506 | Ascend 추론 가속 | Apache-2.0 | 확인 | fe2b18b |
+
+README 앞부분 및 HEAD 13/13 확인, LICENSE 원문 일부 12/13 확인(PhysicsNeMo LICENSE.txt 포함). 릴리스 Cinetic v3.0.0 12/16, Anarlog desktop_v2.0.20 12/18 21:54 UTC(12/19 06:54 KST), 나머지 NOT_RUN. 외부 순위와 공식 순위 혼합 금지.
+
+### 독립 출처 B/C
+- B https://trendrepo.dev/ : 12/19 08:20 KST (12/18 23:20 UTC), Today=미국 태평양 자정부터 부분일, Above pace 정렬. #1 rattle 총7418/Today+7418/above+7418, #2 NoModem 2201/+1992/+1876, #3 AdvisoryGuard 1218/+1217/+1217, #4 unslop-godot 1340/+950/+949, #5 idorbite 862/+862/+862, #10 cinetic 3956/+797/+367, #12 anarlog 10534/+328/+317, #13 divemakeup 745/+483/+316. 상위 3개와 idorbite의 정확 원본 식별/검증 미완료, 비선정. A와 별도 시간·정렬.
+- C https://zhuikan.com/b/daily/2026-12-18 : 12/18 날짜 보드, UTC 02:00/14:00(11:00/23:00 KST) 스냅샷 차분 방식, 해당 행 정확 관측시각 미확인. #1 freefall +5932, #2 orca +2923, #3 dsh-Go +2083, #4 rea +1549, #5 Argus +1498. 12/19 보드는 오전 기준 이후 스냅샷 혼입 가능성으로 미채택. 기존 후보 반복 추천 제외. B/C는 독립적인 스타 집계; 공식 순위 아님. 외부 B/C 전체 행의 원본 개별 검증 NOT_RUN.
+
+### 분석 — 별도 기술 발굴 (공식 순위 포함 여부 미확인)
+GitHub 검색: created:>=2026-11-19 stars:>10; AI agent, MCP, reverse engineering code graph, workflow automation, UI visual regression, testing security, local LLM, data automation 각 최대4개; 역공학 코드그래프/UI 회귀 0건, 별도 웹 검색 병행. 신규 생성 전체 검색 stars:>100 최대25. 검색 API 응답에 스타/생성일 미포함; 미확인 수치 추정 금지. 신규 릴리스: https://github.com/n8n-io/n8n/releases (12/18 v2.50.16 및 3.6.8 관측; 엔진 별도 라이선스 전체 재검증 NOT_RUN). 기존 Waza v0.42.5 변화 없음.
+
+| 중요도 | 원본 URL | 생성/릴리스 근거 | 스타 총수/기간 증가 | LICENSE 앞부분 | HEAD | 기능/환경/비교 |
+|---:|---|---|---|---|---|---|
+| 1 | https://github.com/StanislavV01/pdfctx | 신규 30일 API 검색; 정확 생성일 미확인; v0.4.1 12/14 UTC | 730 GitHub 원본 표시 / 증가 미확인 | MIT | ec3e6fa | Python 3.11+; 모델 없는 색인·페이지/좌표·표 검색, 97%는 저자 lenient 평가(77.6% strict, 알려진 문서); 20개 합성 문서 비교시험. Windows 실행·정확도·비용 UNMEASURED. |
+| 2 | https://github.com/DeadInternetStudios/unslop-godot | 2026-12-03 (NicheDB); README 0.3.0; 릴리스 페이지 접근 실패 | 1,340 / +950 Today (B #4) | MIT | ebc5d53 | Node 20+, Godot 4; 74개 규칙 및 격리 사본 검사. 자체 예제의 결함 10개, 오탐·수정 전후 비교; 원본 수정 금지. |
+| 3 | https://github.com/web-casa/divemakeup | B 1일령(정확 생성일 미확인); v0.5.1 12/18 18:32 UTC | 745 / +483 Today (B #13); GitHub 페이지 457 별도 스냅샷 | Apache-2.0 | 9bb5f5a | Windows 10/11 패키지 제공, 미서명; 읽기 전용 기본 모드·화면 공유/입력 승인 경계 연구. 설치 보류, 합성 화면 5개·네트워크 차단·승인/취소 비교. 로컬 모델 품질 미확인. |
+| 4 | https://github.com/n8n-io/skills | 생성일/릴리스 미확인; n8n v2.50.16 12/18 및 Skill Sync 12/07 별도 근거 | 총수/증가 미확인 | Apache-2.0 | 626f50f | n8n 2.2+ MCP 활성화 필요; 14개 스킬. 별도 승인 전 연결 금지, JSON/실행 계약 연구. n8n 엔진의 별도 이용약관·호스팅 권리 검토. |
+| 5 | https://github.com/nexu-io/opengame | 신규 30일 API 검색; 정확 생성일 미확인; releases 접근 실패 | 7.2k GitHub 원본 표시 / 증가 미확인 | Apache-2.0 | e21c494 | Node 22.18+; 로컬 에이전트와 게임 제작 템플릿; 3D 엔진/상업 에셋·모델 비용 검토. 기존 장치에서 대형 Unity/Unreal 보류; 자체 소형 게임만 연구. 수익 홍보 문구는 근거 아님. |
+
+원문 README·LICENSE 앞부분·최근 HEAD 5/5 확인. 최근 릴리스 원문: pdfctx/divemakeup 확인; unslop-godot/opengame 접근 실패, n8n skills 릴리스 NOT_RUN. TOP3: pdfctx 우선 비교, unslop-godot 우선 비교(해당 엔진만), divemakeup 설치 보류/문서 비교. Cinetic은 A에 있으므로 별도 발굴 순위에 중복하지 않음. 모든 성능·비용 절감 UNMEASURED. 공개/허용 중앙 정책 HEAD b47341d516a1164bf45580e2c1ab854af98e5dfa 및 AGENTS/STATUS/정본 일부 읽음, 개별 제품 최신 HEAD/코드 비교 NOT_RUN.
+
+### 기존 프로젝트 연계(제안)
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| MLA·EAI·DBVORA | https://github.com/StanislavV01/pdfctx | PDF/문서 표·근거 좌표 검색을 기존 검색 방식과 비교 | 우선 비교; 합성 문서만 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/DeadInternetStudios/unslop-godot | 격리 사본 정적 검사→실제 실행 증거의 검증 방식 참고 (Godot 대상 한정) | 비교시험; 게임 외 적용은 설계 연구 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/web-casa/divemakeup | 화면 주석·읽기 전용 기본값·승인/취소 경계 | 미서명 Windows 빌드 설치 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/n8n-io/skills | 워크플로 오류 처리·자격증명 경계·MCP 실행 계약 비교 | 문서 비교; 연결/실행 금지 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/Leonxlnx/cinetic | 권리 보유 UI 제품 소개 영상 및 편집 가능한 코드 출력 | HyperFrames와 비교; 제품 코드와 분리 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/nexu-io/opengame | 자체 소형 게임 제작·테스트 템플릿 구조 | 고사양·IP·배포 비용 검토 전 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/fastrepl/anarlog | 로컬 SQLite 회의 기록·전사·삭제 UX | Windows 지원 및 녹음 동의 확인 전 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
+
+전체 원장 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md). SOVIA/KIC/PayPal/UGREEN/candle_scraper 신규 근거 부족 NO_CHANGE. 개인/고객 원본 전송·설치·실행 금지.
+
+### 독립 크몽 후보 TOP3 (제안)
+| 기존 후보 보강 | 원본·관찰일 | 고객 | 납품물 | 가격/기간/난이도 추정 | 라이선스/위험 | 차별화·필수 검증 |
+|---|---|---|---|---|---|---|
+| 기존 12/17 제품 UI 소개 영상 보강 | https://github.com/Leonxlnx/cinetic · 2026-12-19 | 소형 SaaS/웹 제작자 | 30초 MP4·장면 코드·수정 안내 | 기준 10~20만원 / 50% 산술 제안 5~10만원 / 1~2일 / 중 | MIT; 음악·폰트·FFmpeg 코덱·Remotion 별도 권리 | HyperFrames와 같은 자체 화면 비교; 한글·렌더시간·프레임 품질 |
+| AI-02 기존 근거 검색 보강 | https://github.com/StanislavV01/pdfctx · 2026-12-19 | 문서 많은 소기업 | 로컬 검색 설정·페이지/표 인용·설치 삭제 매뉴얼 | 기준 15~45만원 / 50% 산술 제안 7.5~22.5만원 / 2~5일 / 중상 | MIT; 파서·문서 권리·선택 모델 계약 | 모델 없는 색인과 표 인용; 합성 문서 20개·정답/좌표·네트워크·삭제 |
+| DEV-07 기존 게임 개발 워크플로 보강 | https://github.com/DeadInternetStudios/unslop-godot · 2026-12-19 | Godot 인디 게임팀 | 정적 오류 목록·재현 보고·격리 사본 수정 제안 | 기준 8~30만원 / 50% 산술 제안 4~15만원 / 1~3일 / 중상 | MIT; Godot/에셋 권리·고객 승인 | 원본 무변경; 자체 예제 10개 오류·오탐·빌드/회귀 |
+
+신규 SKU 확정 0; 기존 마스터/상품 원장의 납품물 기준 3개 보강. 모든 가격/기간 추정, 수요·실판매·상업 종속물 감사 NOT_RUN. 50% 가격은 원장 정책의 산술 예시이지 게시 승인 아님. 기존 30개 후보/69개 연구 이력 삭제 없음. 제품 코드·CI·배포·권한·결제 변경 없음.
