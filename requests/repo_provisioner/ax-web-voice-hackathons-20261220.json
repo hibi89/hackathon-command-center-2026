@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request_id": "ax-web-voice-hackathons-20261220",
+  "owner": "hibi89",
+  "names": [
+    "Cognizant-Open-Agentic-Web-2027",
+    "Twilio-Voice-AI-Hackathon-2027"
+  ],
+  "project": "AX Hackathons 2027",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
