@@ -197,3 +197,18 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | MLA·EAI | https://github.com/fastrepl/anarlog | 로컬 SQLite 회의 기록·전사·삭제 UX | Windows 지원 및 녹음 동의 확인 전 보류 | README·LICENSE 앞부분·HEAD 확인; 제품 HEAD 비교·원본 코드/Windows 실행 NOT_RUN |
 
 신규 연계 제안 7행; 제품 실행·도입·판매 NOT_RUN.
+
+
+## 2026-12-20
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·IAE_dev·SOVIA | https://github.com/chen9965/shift | 격리 worktree·명세 기반 교차검증·변경 영수증 비교 | 우선 문서/합성 비교; 실제 병렬/모델 비용 미검증 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| MLA·EAI·DBVORA | https://github.com/gogoymh/ontology-anything | 근거가 연결된 개체·관계 추출 및 HWP/PDF→그래프 | 오프라인 구조 추출 우선 비교; LLM 원격 호출 금지 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/NVIDIA/NOCA | 컴퓨터 조작의 승인·격리·기록 구조 | VM/샌드박스 제약으로 직접 설치 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| MLA·EAI·HAE | https://github.com/HiveForensics-AI/knolo-core | 작업 지식 패키지 해시 고정·근거 조회 영수증 | 합성 패키지 무결성 비교; 해시가 사실성을 보장하지 않음 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/Bndrwe/bob | 자체 3D 제품 시각화 및 GLB/STL 산출 비교 | WSL/Docker 금지 환경으로 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| KIC·candle_scraper | https://github.com/HKUDS/Vibe-Trading | 백테스트 설계·데이터 누수·거래 비용 검증 항목 비교 | 문서 연구만; 주문/API/실거래 금지 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| UGREEN | https://github.com/immich-app/immich | NAS 사진·영상 백업/복구 UX 비교 | AGPL/장치·Docker 제약 검토 전 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+
+신규 연계 제안 7행; 제품 실행·도입·판매 NOT_RUN.
