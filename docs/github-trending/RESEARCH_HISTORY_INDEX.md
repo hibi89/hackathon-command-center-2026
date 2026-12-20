@@ -338,3 +338,21 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/web-casa/divemakeup | 2026-12-19 | README·LICENSE 앞부분·HEAD 9bb5f5a 확인; Apache-2.0; 실행 NOT_RUN |
 | https://github.com/n8n-io/skills | 2026-12-19 | README·LICENSE 앞부분·HEAD 626f50f 확인; Apache-2.0; 실행 NOT_RUN |
 | https://github.com/nexu-io/opengame | 2026-12-19 | README·LICENSE 앞부분·HEAD e21c494 확인; Apache-2.0; 실행 NOT_RUN |
+
+
+## 2026-12-20 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/google/GNM | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD 90ba15b; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/0x4m4/hexstrike-ai | 2026-12-20 | README·LICENSE 일부 MIT·HEAD d689933; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/immich-app/immich | 2026-12-20 | README·LICENSE 일부 AGPL-3.0·HEAD 57b4282; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/seemoo-lab/openhaystack | 2026-12-20 | README·LICENSE 일부 AGPL-3.0·HEAD ea05dad; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/sickn33/agentic-awesome-skills | 2026-12-20 | README·LICENSE 일부 MIT·HEAD 8d8669e; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/HKUDS/Vibe-Trading | 2026-12-20 | README·LICENSE 일부 MIT·HEAD 83294ca; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/antirez/ds4 | 2026-12-20 | README·LICENSE 일부 MIT·HEAD dd23541; 릴리스 NOT_RUN; 외부 A; 실행 NOT_RUN |
+| https://github.com/HiveForensics-AI/knolo-core | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD cda32d9; 릴리스 latest 접근 실패; README core 6.2.6/CLI 6.2.12; 외부 A; 실행 NOT_RUN |
+| https://github.com/chen9965/shift | 2026-12-20 | README·LICENSE 일부 MIT·HEAD 26c994a7d074ac7f3182a1bd2df344e9a8e10d05; B #3 총969/Today+968/above+968, 19일령; README v0.3.0, 릴리스 접근 실패; 실행 NOT_RUN |
+| https://github.com/gogoymh/ontology-anything | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD d5255b7519af83280973199a5bc387c42ec87e8b; GitHub 표시 1.3k/증가·생성일 미확인; v0.1.0 12/13 표시; 실행 NOT_RUN |
+| https://github.com/NVIDIA/NOCA | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD ccf20b80fa8633a611d3690a40a612aca763dc09; B #10 총845/Today+556/above+371, 4개월령; v0.0.1 12/16 표시; 실행 NOT_RUN |
+| https://github.com/Bndrwe/bob | 2026-12-20 | README·LICENSE 일부 MIT·HEAD 0d3b2c11114c93b06d7e8dbe5b3330d67846f4a5; B #1 총1156/Today+1152/above+1149, 1일령; v0.1.8 12/20 00:09 페이지 표시; 실행 NOT_RUN |
