@@ -394,3 +394,62 @@ GitHub 검색: created:>=2026-11-19 stars:>10; AI agent, MCP, reverse engineerin
 | DEV-07 기존 게임 개발 워크플로 보강 | https://github.com/DeadInternetStudios/unslop-godot · 2026-12-19 | Godot 인디 게임팀 | 정적 오류 목록·재현 보고·격리 사본 수정 제안 | 기준 8~30만원 / 50% 산술 제안 4~15만원 / 1~3일 / 중상 | MIT; Godot/에셋 권리·고객 승인 | 원본 무변경; 자체 예제 10개 오류·오탐·빌드/회귀 |
 
 신규 SKU 확정 0; 기존 마스터/상품 원장의 납품물 기준 3개 보강. 모든 가격/기간 추정, 수요·실판매·상업 종속물 감사 NOT_RUN. 50% 가격은 원장 정책의 산술 예시이지 게시 승인 아님. 기존 30개 후보/69개 연구 이력 삭제 없음. 제품 코드·CI·배포·권한·결제 변경 없음.
+
+
+## DAILY-2026-12-20 — KST 오전 조사
+
+### 사실 — 공식 및 외부 순위
+공식 https://github.com/trending?since=daily 먼저 조회: Internal Error / URL not accessible via this tool. 공식 1~20 미확인(원인 단정 금지). 외부 A https://trending.ddewhurst.com/ 12/20 09:00 KST (00:00 UTC), GitHub Trending/API 기반 표시 stars today 내림차순, 14개 합계 +5444. 공식 순위 아님. 외부 B https://trendrepo.dev/ 12/20 08:23 KST (12/19 23:23 UTC) Today=미국 태평양 자정 이후 부분일, Above pace 순. B 방법론 https://trendrepo.dev/about : GH Archive/검색으로 발굴, GitHub 스타 이력 및 주기별 카운트로 집계; A와 독립 집계. C https://zhuikan.com/b/daily/2026-12-19 접근 실패. 수치 합산 금지.
+
+| A 순위 | 원본 URL | 총 스타 | Today 증가 | 기능·활용 | LICENSE 원문 일부 | HEAD(앞7) | 릴리스 |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/Leonxlnx/cinetic | 5283 | +1319 | 코드 기반 모션·제품 영상 | MIT | 3f7836b | v3.0.0 확인 |
+| 2 | https://github.com/mattpocock/skills | 353049 | +1170 | 코딩 에이전트 스킬·개발 템플릿 | MIT | 6634aff | NOT_RUN |
+| 3 | https://github.com/fastrepl/anarlog | 11082 | +595 | 로컬 회의 기록·전사 | MIT | 402172e | desktop_v2.0.20 확인 |
+| 4 | https://github.com/google-gemini/gemini-skills | 7082 | +464 | Gemini API 개발 스킬 | Apache-2.0 | f4f25e3 | NOT_RUN |
+| 5 | https://github.com/commaai/openpilot | 66194 | +382 | 로봇/운전자 보조 | MIT 문구 | 1b90e80 | NOT_RUN |
+| 6 | https://github.com/google/GNM | 2921 | +351 | 파라메트릭 디지털 휴먼 | Apache-2.0 | 90ba15b | NOT_RUN |
+| 7 | https://github.com/NVIDIA/physicsnemo | 4116 | +304 | 물리 AI·시뮬레이션 | Apache-2.0 (LICENSE.txt 웹 원문) | c341084 | NOT_RUN |
+| 8 | https://github.com/0x4m4/hexstrike-ai | 15725 | +299 | 보안 평가 MCP (허가 범위 연구만) | MIT | d689933 | NOT_RUN |
+| 9 | https://github.com/immich-app/immich | 122303 | +165 | 자체 호스팅 사진·영상 관리 | AGPL-3.0 | 57b4282 | NOT_RUN |
+| 10 | https://github.com/seemoo-lab/openhaystack | 14941 | +128 | 개인 Bluetooth 태그 연구 | AGPL-3.0 | ea05dad | NOT_RUN |
+| 11 | https://github.com/sickn33/agentic-awesome-skills | 52141 | +91 | 에이전트 스킬 검색·재사용 | MIT | 8d8669e | NOT_RUN |
+| 12 | https://github.com/HKUDS/Vibe-Trading | 40694 | +78 | 트레이딩 에이전트·백테스트 연구 | MIT | 83294ca | NOT_RUN |
+| 13 | https://github.com/antirez/ds4 | 24855 | +77 | 대형 모델 로컬 추론 | MIT | dd23541 | NOT_RUN |
+| 14 | https://github.com/HiveForensics-AI/knolo-core | 446 | +21 | 해시 고정 지식 패키지·조회 영수증 | Apache-2.0 | cda32d9 | latest 접근 실패; README core 6.2.6/CLI 6.2.12 |
+
+A 14/14 README·LICENSE 원문 일부·HEAD 개별 확인(PhysicsNeMo 루트 LICENSE 404, LICENSE.txt 웹 확인). 릴리스 일부만 검증. Cinetic/Anarlog 이전 버전 동일, 재추천하지 않음. A 외의 B 상위 10은 #1 bob 1156/+1152/+1149, #2 성인 콘텐츠 목록 1062/+1060/+1060, #3 shift 969/+968/+968, #4 swarmholler 1000/+821/+712, #5 humanoit 4084/+1252/+590, #6 GTA-VI-PC-PORT 543/+543/+543, #7 GNM 2890/+665/+439, #8 Arke 19699/+1078/+431, #9 3uFPSync 392/+392/+392, #10 NOCA 845/+556/+371 (총/Today/above). #34 knolo-core 438/+179/+162. B 비선정 행 원본 및 릴리스 NOT_RUN; 위험/권리 미확인 후보 제외. A/B의 knolo/GNM 동시 관측은 서로 다른 시간창.
+
+### 별도 발굴 — 공식 포함 여부 미확인
+GitHub 검색: created:>=2026-11-20 stars:>100 최대15, AI agent/MCP/reverse engineering code graph/workflow automation/UI visual regression/testing security/local LLM/data automation 각 stars:>10 최대3, shift/bob/NOCA 추가 검색. 코드그래프/UI 검색 0, 일부 무관/기존/위험 후보 제외; API 응답에 생성일·스타 미포함. 웹 키워드 검색 병행. n8n 2.50.16 12/18 재확인(이미 조사), Waza v0.42.5 12/10 재확인(신규 변화 미확인).
+
+| 중요도 | 원본 URL | LICENSE | HEAD | 날짜/스타 근거 | 활용/환경 |
+|---:|---|---|---|---|---|
+| 1 | https://github.com/chen9965/shift | MIT | 26c994a7d074ac7f3182a1bd2df344e9a8e10d05 | B #3 총969/Today+968/above+968, 19일령; README v0.3.0, 릴리스 접근 실패 | Windows 표시·MCP/워크트리·독립 교차검증; 모델 호출 비용/권한/동시 작업 충돌 검증 필요 |
+| 2 | https://github.com/gogoymh/ontology-anything | Apache-2.0 | d5255b7519af83280973199a5bc387c42ec87e8b | GitHub 표시 1.3k/증가·생성일 미확인; v0.1.0 12/13 표시 | Rust CLI, HTTP/gRPC, 오프라인 구조 추출 및 선택적 LLM; HWP/PDF/표 관계와 출처. 원격 모델 금지, 20개 합성 문서 비교 |
+| 3 | https://github.com/NVIDIA/NOCA | Apache-2.0 | ccf20b80fa8633a611d3690a40a612aca763dc09 | B #10 총845/Today+556/above+371, 4개월령; v0.0.1 12/16 표시 | OpenShell 샌드박스와 격리 대상 PC, 승인·기록. VM 예시; 기존 Windows 무VM 환경 직접 적용 HOLD |
+| 4 | https://github.com/Bndrwe/bob | MIT | 0d3b2c11114c93b06d7e8dbe5b3330d67846f4a5 | B #1 총1156/Today+1152/above+1149, 1일령; v0.1.8 12/20 00:09 페이지 표시 | 경량 CPU 3D 렌더링·GLB/STL, 네이티브 Linux 바이너리, Windows WSL/Docker 필요로 HOLD |
+
+원문 README/LICENSE 일부 및 HEAD 4/4 확인. 정확 생성일 미확인(외부 표시 나이와 구별). Shift 저자 비용/성능 주장 독립 재현 아님; 5개 합성 작업 동일 조건 비교. Ontology 저자 F1(영어 개체 0.889, 한국어 0.880, 영어 관계 0.620) 모델 포함 자체 평가이며 오프라인 점수 아님; 20개 합성 문서 정답·출처 비교. NOCA는 읽기/쓰기 승인·거부·중단·격리 문서 비교; 현 환경 VM 금지, 설치 보류. Bob 저자 Blender 대비 속도 주장 독립 미검증, WSL/Docker 금지로 HOLD. 추가 핵심 A 후보 Knolo는 로컬 모델 비호출 지식 패키지로 조회 영수증·해시 검증 제공, 사실성 검증 아님; 2개 에이전트 합성 지식 패키지 무결성/변조·삭제·근거 비교. ds4는 README 고사양 장비 대상으로 4GB GPU/16GB RAM 적합성 미입증, HOLD. 모든 성능·비용 UNMEASURED, 상품화 사전 게이트 UNASSESSED.
+
+### 분석 — 기존 프로젝트 연계(제안)
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·IAE_dev·SOVIA | https://github.com/chen9965/shift | 격리 worktree·명세 기반 교차검증·변경 영수증 비교 | 우선 문서/합성 비교; 실제 병렬/모델 비용 미검증 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| MLA·EAI·DBVORA | https://github.com/gogoymh/ontology-anything | 근거가 연결된 개체·관계 추출 및 HWP/PDF→그래프 | 오프라인 구조 추출 우선 비교; LLM 원격 호출 금지 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/NVIDIA/NOCA | 컴퓨터 조작의 승인·격리·기록 구조 | VM/샌드박스 제약으로 직접 설치 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| MLA·EAI·HAE | https://github.com/HiveForensics-AI/knolo-core | 작업 지식 패키지 해시 고정·근거 조회 영수증 | 합성 패키지 무결성 비교; 해시가 사실성을 보장하지 않음 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/Bndrwe/bob | 자체 3D 제품 시각화 및 GLB/STL 산출 비교 | WSL/Docker 금지 환경으로 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| KIC·candle_scraper | https://github.com/HKUDS/Vibe-Trading | 백테스트 설계·데이터 누수·거래 비용 검증 항목 비교 | 문서 연구만; 주문/API/실거래 금지 | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| UGREEN | https://github.com/immich-app/immich | NAS 사진·영상 백업/복구 UX 비교 | AGPL/장치·Docker 제약 검토 전 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+
+PayPal 신규 연계 근거 부족 NO_CHANGE. 기존 제품 최신 HEAD/소스 비교 및 Windows 실행 NOT_RUN. 중앙 kmong-productization HEAD 4a1a013a323a267fba80bccebdc330b2f19609ba 및 AGENTS/STATUS/정본 §0J·§0E 앞부분 확인(읽기 전용). 전체 연계 원장 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md).
+
+### 제안 — 독립 상품 TOP3 (기존 SKU 보강)
+| 기존 후보 보강 | 원본·관찰일 | 고객 | 납품물 | 가격/기간/난이도 추정 | 라이선스/위험 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| DEV-02 기존 AI 개발환경 검수 보강 | https://github.com/chen9965/shift · 2026-12-20 | AI 코딩 소팀 | 격리 작업 설계·합성 평가·변경 증거 보고서 | 기준 10~30만원 / 50% 5~15만원 / 1~3일 / 중상 | MIT, 모델/구독 약관·권한·워크트리 | 동일 작업 5개 비용·회귀·충돌·독립성 검증 |
+| AI-02 기존 근거 검색 보강 | https://github.com/gogoymh/ontology-anything · 2026-12-20 | 문서가 많은 소기업 | 합성 문서 스키마·관계 그래프·출처 표·설치 설명 | 기준 16~40만원 / 50% 8~20만원 / 2~5일 / 중상 | Apache-2.0, NOTICE·문서·파서·선택 모델 권리 | 문서 20개 개체/관계·원문 연결·오프라인 검증 |
+| DEV-04 기존 승인형 자동화 설계 보강 | https://github.com/NVIDIA/NOCA · 2026-12-20 | 업무 자동화 운영팀 | 권한 경계 설계·승인 흐름·합성 안전시험 명세(실행 제품 아님) | 기준 10~30만원 / 50% 5~15만원 / 1~3일 / 중상 | Apache-2.0, OpenShell/모델/환경 별도; 실제 구현 HOLD | 읽기/쓰기 분리·거부/취소·네트워크·비밀 보호 검증 |
+
+기존 30개 상품 스냅샷 및 PRODUCT_IDEAS/연구 인덱스와 중복 비교, 신규 SKU 0. 가격/기간 추정, 50% 기준 산술 예시. 실제 설치·판매·고객 자료 처리·유료 API·코드·CI·배포·권한 변경 없음. 외부 순위 미선정 행 원문·릴리스 전수 및 종속권리 미검증. 전체 기술 비교 성능 UNMEASURED.
