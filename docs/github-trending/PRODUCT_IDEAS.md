@@ -48,3 +48,12 @@
 | 2026-11-23 | 로컬 코드·SQL 구조 보고 (기존 Graphify/DBVORA 후보 고도화) | 레거시 인수팀·개발자 | 의존성·SQL 그래프·HTML/PDF·위험 목록 | 10만~35만원 / 1~3일 / 중상, 추정 | https://github.com/Graphify-Labs/graphify ; https://github.com/HKUDS/CLI-Anything ; LICENSE/종속물 미확인·재배포 HOLD | 외부 전송 0·근거 위치 표시 | 소스 동의·비밀 마스킹·대형 코드 성능·정확성 |
 
 - 위 항목은 독립 납품 **서비스 가설**이며 신규 중복 SKU 자동 생성·출시 승인 아님. 출처: 2026-11-23 외부 https://zhuikan.com/b/weekly ; 공식 GitHub Trending 순위 미확인.
+
+
+## WEEKLY-2026-12-21 — 기존 상품 보강(신규 SKU 0, 미출시)
+| 발견/재관찰일 | 기존 ID | 고객 | 납품물 | 기준가→50% 추정 / 기간 / 난이도 | 원본·권리 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | DEV-04 | 소기업·개인 | 합성 Windows 업무 3개·승인/중지 설정안·보고서 | 10~30→5~15만원 / 2~4일 / 중상 | https://github.com/saadkamal/opensky MIT, 모델·음성 별도 | 오프라인·사람 승인, 20개 합성 화면·거부/취소/무전송·실기기 검증 |
+| 2026-12-21 | MEDIA-03 | 소기업·판매자 | MP4 30초·SRT·수정 코드 | 12~30→6~15만원 / 1~3일 / 중 | https://github.com/Leonxlnx/cinetic MIT; https://github.com/heygen-com/hyperframes Apache-2.0; Popost 결과물만 별도 권리 확인 | 자체 자산·편집성, 1080p/한글/음원·폰트·종속권리 검증 |
+| 2026-12-21 | DEV-02 | 1인·소팀 개발자 | 컨텍스트 A/B 비교·설정안·복구 문서 | 12~30→6~15만원 / 1~3일 / 중상 | https://github.com/mksglu/context-mode ELv2, 실질 기능의 hosted/managed 서비스 금지 | 고객 로컬·로그 마스킹·동일 작업 토큰/성공률 검증 |
+기존 30개 master와 상품 원장 비교, 세 항목은 기존 ID 보강이며 실판매·설치·출시 아님. 가격·기간 추정, 권리·실환경 게이트 HOLD.
