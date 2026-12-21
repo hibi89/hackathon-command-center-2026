@@ -119,3 +119,36 @@
 | google-research/paper-orchestra | 2026-11-23 | https://github.com/google-research/paper-orchestra | 외부 zhuikan 주간 성장 관찰; README/최근 커밋/릴리스 미확인; LICENSE 미확인 (원문 미확인) |
 | erkamyaman/rust-anything | 2026-11-23 | https://github.com/erkamyaman/rust-anything | 외부 zhuikan 주간 성장 관찰; README/최근 커밋/릴리스 미확인; LICENSE 미확인 (원문 미확인) |
 | kajisho5/ffmpeg-skill | 2026-11-23 | https://github.com/kajisho5/ffmpeg-skill | 외부 zhuikan 주간 성장 관찰; README/최근 커밋/릴리스 미확인; LICENSE API MIT (원문 미확인) |
+
+
+## WEEKLY-2026-12-21 — 주간 원본 추가 (기존 이력 보존, 주간 색인 기준 신규)
+
+| 원본 | 관찰일 | 확인 상태 |
+|---|---|---|
+| https://github.com/walidboulanouar/freefall | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/anthropics/rattle | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/Ray-lea/Argus | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/wrong-nebula/sculta | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/rokartur/rscode | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/BitterSecurity/Decepticon | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/heygen-com/hyperframes | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/twobirdsfly/Hentai-Park | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/Koimsurai/Arke | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/gelenmedya/rustyfiles | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/skuza-oss/vodka | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/LewisOrton/tailremote | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/the-shop/mitnc | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/tiann/iDroid | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/gary23w/f-ck_data_brokers | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/shanraisshan/claude-code-best-practice | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/magnitudedev/magnitude | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/Niko1221/Strata | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/mksglu/context-mode | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/openai/plugins | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/saadkamal/opensky | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/azakhary/humanoit | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/PopostAI/popost | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/Leonxlnx/cinetic | 2026-12-21 | README·최근 commit 조회, LICENSE/릴리스 상태는 주간 표 참조 |
+| https://github.com/n8n-io/n8n | 2026-12-21 | release 페이지 확인, README/LICENSE/commit NOT_RUN |
+
+forma는 sculta 이전명으로 별도 신규 수 제외. 실제 설치·상업권·종속물 미검증. 일간에 이미 등장한 원본이 포함될 수 있음.
