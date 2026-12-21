@@ -212,3 +212,19 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | UGREEN | https://github.com/immich-app/immich | NAS 사진·영상 백업/복구 UX 비교 | AGPL/장치·Docker 제약 검토 전 HOLD | README·LICENSE 일부·HEAD 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
 
 신규 연계 제안 7행; 제품 실행·도입·판매 NOT_RUN.
+
+
+## 2026-12-21
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| REA_WEB·FFAX | https://github.com/TiElixir/blender-anything | 권리 보유 영상 기반 편집 가능한 3D 공간/치수 오차 표시 | 우선 합성 비교; 제품 직접 대체 아님 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/aliumutidiz/frame-rust | 자체 제작 애니메이션의 Windows 배경 출력·절전 테스트 | 권리·자원 검증 전 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/stencil-hq/tern | 터미널 세션 복구·병렬 작업 상태/로그 분리 | 문서 비교; 원격 연결 보류 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/Sudhendra/pretrain-index | AI 기술 출처·관계 그래프의 로컬 읽기/근거 추적 | 표본 검증; 원격 MCP 금지 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·IAE_dev·SOVIA | https://github.com/1jehuang/jcode | 비용 계측 누락과 실제 작업 검증 분리, 병렬 작업 조정 | Shift와 합성 비교; 미서명 설치 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·LA·REA_WEB | https://github.com/ag-ui-protocol/ag-ui | 12/18 변경의 이벤트·세션 버전 및 승인 상태 계약 비교 | 마이그레이션 일방향으로 HOLD; 기존 후보 보강 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/debpalash/VoiceStudio | 권리 보유 음성의 로컬 전사/더빙 기능 경계 | 미서명 설치·모델 권리·4GB VRAM 검증 전 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/google-research/harness2 | 하네스 개선의 비용/작업 성공률 비교 설계 | 외부 모델/벤치 실행 금지, 문서 연구 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+
+연계 제안 8행; 제품 원본 비교/실행/도입/판매 NOT_RUN.
