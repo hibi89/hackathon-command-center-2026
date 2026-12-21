@@ -453,3 +453,86 @@ PayPal 신규 연계 근거 부족 NO_CHANGE. 기존 제품 최신 HEAD/소스 �
 | DEV-04 기존 승인형 자동화 설계 보강 | https://github.com/NVIDIA/NOCA · 2026-12-20 | 업무 자동화 운영팀 | 권한 경계 설계·승인 흐름·합성 안전시험 명세(실행 제품 아님) | 기준 10~30만원 / 50% 5~15만원 / 1~3일 / 중상 | Apache-2.0, OpenShell/모델/환경 별도; 실제 구현 HOLD | 읽기/쓰기 분리·거부/취소·네트워크·비밀 보호 검증 |
 
 기존 30개 상품 스냅샷 및 PRODUCT_IDEAS/연구 인덱스와 중복 비교, 신규 SKU 0. 가격/기간 추정, 50% 기준 산술 예시. 실제 설치·판매·고객 자료 처리·유료 API·코드·CI·배포·권한 변경 없음. 외부 순위 미선정 행 원문·릴리스 전수 및 종속권리 미검증. 전체 기술 비교 성능 UNMEASURED.
+
+
+## DAILY-2026-12-21
+
+### 사실 — 일간 조사 (2026-12-21 오전 KST)
+공식 https://github.com/trending?since=daily 조회 Internal Error / URL inaccessible; 공식 1~20 미확인. 원인 단정 없음.
+
+외부 A https://trending.ddewhurst.com/ : 12/21 09:00 KST (00:00 UTC), GitHub Trending/API 기반 표시 stars today 내림차순, 14개/합계 +6955. 아래는 공식 순위 아님. GitHub README/LICENSE 앞부분 및 최근 commit 검색 각각 14/14 확인, latest release 페이지 10/14 성공·4/14 접근 실패. 최신 branch HEAD와 search commit 구분.
+
+| 외부 A 순위·원본 | 총 스타 | Today 표시 | 기능/사례 | LICENSE 원문 일부 | 최근 commit | latest release 페이지 |
+|---|---:|---:|---|---|---|---|
+| 1. https://github.com/Leonxlnx/cinetic | 6827 | +1369 | 영상 모션 디자인 / 제품 데모 | MIT | 3f7836b6b7b49f09c4b9768d8930b1ca8004164b | v3.0.0 |
+| 2. https://github.com/google/GNM | 4183 | +1240 | 3D 얼굴·인체 모델 / 아바타 연구 | Apache-2.0 | 90ba15b0d4ab97c32414a363463f66e8e9215b18 | 접근 실패 |
+| 3. https://github.com/immich-app/immich | 122945 | +682 | 자체 호스팅 사진 관리 / NAS 백업 | AGPL-3.0 | 5b14411764a781db201da9f6ae9752f7809ae50e | v4.0.0 |
+| 4. https://github.com/debpalash/VoiceStudio | 131458 | +659 | 로컬 음성 합성·더빙·전사 / 권리 보유 음원 제작 | AGPL-3.0 | 9a4bdeb85c02bdc60c7f1378c03da728a2177d3e | v0.6.1 (12/12) |
+| 5. https://github.com/sickn33/agentic-awesome-skills | 52750 | +613 | 에이전트 스킬 목록 / 개발 절차 재사용 | MIT | b73b14ee447e54fc4f8d65cd9319157aa8fa3a28 | v22.9.0 |
+| 6. https://github.com/fastrepl/anarlog | 11750 | +533 | 로컬 회의 기록 / 동의 기반 회의록 | MIT | 3315681d047bc38681082777e5b3f2790116dfdc | desktop_v2.0.20 |
+| 7. https://github.com/openhackai/OpenHack | 2921 | +511 | AI 보안 검토 / 허가된 소스 검수 | AGPL-3.0 | 2789eadd8e41e8c15444a835f25f46a30a4cefe0 | 접근 실패 |
+| 8. https://github.com/google-research/harness2 | 30884 | +352 | 재귀적 에이전트 하네스 최적화 / 합성 평가 | Apache-2.0 | 6868817518876de8fd170c6a8354daca273b6191 | 접근 실패 |
+| 9. https://github.com/HiveForensics-AI/knolo-core | 792 | +327 | 지식 패키지 무결성 / 근거 인계 | Apache-2.0 | 6b32d41f91616cb8a7715a974fbe9785442fb70d | v5.5.1 (README 6.2.0과 차이) |
+| 10. https://github.com/antirez/ds4 | 25043 | +202 | 대형 LLM 추론 / 로컬 모델 연구 | MIT | dd23541a2df726dae82fbba1cbb4fb233a6e5f02 | 접근 실패 |
+| 11. https://github.com/SnailSploit/Claude-Red | 12944 | +188 | 보안 연구 스킬 / 권한 있는 방어 검토 참고 | MIT | 6196ba7464662de34e8744d359f175d1a7bca530 | v0.3.0 |
+| 12. https://github.com/1jehuang/jcode | 23045 | +180 | Rust 코딩 에이전트 / 병렬 개발·비용 증거 | MIT | 8bbcecc41f737e137d658e95a40678bb45be529e | v1.11.7 (12/19) |
+| 13. https://github.com/ag-ui-protocol/ag-ui | 23332 | +57 | 에이전트 UI 이벤트 프로토콜 / 승인·진행 표시 | MIT | 116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545 | release/2026-12-18 |
+| 14. https://github.com/ZigZagBoi1/V14.00-v14.23-Research | 926 | +42 | 콘솔 보안 연구 / 비상업 참고만 | CC BY-NC 4.0 | 6f19ee97ba3e8bf1b6146c4e57381dc18f5f10b8 | marhen-v0.1 |
+
+외부 B https://trendrepo.dev/ : 12/21 08:20 KST (12/20 23:20 UTC) 스냅샷, US Pacific 12/20 자정(12/20 17:00 KST)부터 부분일. Above pace 정렬. https://trendrepo.dev/about : GH Archive 및 GitHub 검색은 후보 발굴, GitHub star history/자체 주기 수집이 순위 계산. A의 공식 Trending 표시 기반과 별개 계산. 동일 기반의 githubtrending.today 복제성 집계는 독립 증거로 미사용. Top Repo 12/21 보드 press time 20:18 UTC 날짜 귀속 불명으로 숫자 제외.
+
+| B 순위 | 표시명 | 총 스타 | Today | Above pace |
+|---:|---|---:|---:|---:|
+| 1 | mitnc | 11899 | +7199 | +4195 |
+| 2 | tern | 1551 | +1551 | +1551 |
+| 3 | pretrain-index | 750 | +715 | +693 |
+| 4 | NOCA | 2472 | +1228 | +618 |
+| 5 | frame-rust | 625 | +562 | +540 |
+| 6 | open-suite | 3268 | +509 | +502 |
+| 7 | heretic | 48799 | +636 | +454 |
+| 8 | garak | 10940 | +419 | +407 |
+| 9 | opentick | 989 | +609 | +366 |
+| 10 | VoiceStudio | 131411 | +778 | +365 |
+| 11 | zword | 4508 | +683 | +346 |
+| 12 | get-cheap-claude | 334 | +334 | +334 |
+| 13 | get-cheap-ai | 332 | +332 | +332 |
+| 14 | get-cheap-gpt | 319 | +319 | +319 |
+| 15 | 3uFPSync | 1563 | +786 | +293 |
+| 16 | blender-anything | 1583 | +418 | +268 |
+| 17 | 3uFPSync-iOS | 638 | +404 | +254 |
+| 18 | VMware-vCenter-Converter | 231 | +230 | +230 |
+| 19 | unfairplay | 1735 | +269 | +226 |
+| 20 | tesla-stock | 395 | +288 | +226 |
+B 전체 원본 검증 미완료: 선택 4개 및 A와 중복 VoiceStudio만 당일 확인, 나머지는 NOT_RUN/원본 식별 미확정; 유사한 API 중계·권리 위험 기술은 활용 후보 제외. A/B 수치 합산 금지.
+
+### 별도 기술 발굴
+공개 GitHub repository search 최근 30일(>=11/21) 및 stars 조건, 분야별 AI 자동화/MCP/역공학·코드그래프/n8n/UI 회귀/테스트·보안/로컬 LLM/데이터 자동화 8개 조회. 제한된 역공학 및 UI 회귀 쿼리 0건; 외부 B에서 추가 후보 확보. 검색 응답에 created_at/stars 미제공; 정확 생성일 미확인, 아래 나이는 외부 관측. 웹 검색도 수행. 최근 릴리스 n8n 2.50.16 (12/18) 및 3.6 Assistant (12/08, Business/Enterprise 자체 호스팅, 모델/샌드박스 비용·데이터 경계로 HOLD) 출처 https://github.com/n8n-io/n8n/releases?after=n8n-core%400.63.0 및 https://github.com/n8n-io/n8n-docs/blob/main/docs/changelog/README.md ; n8n README/LICENSE/최근 commit 당일 재검증 NOT_RUN. 기존 순위 공식 포함 여부 미확인.
+
+| 중요도·원본 | LICENSE/최근 commit | B 수치/나이 | release | 기능·환경·검증 |
+|---|---|---|---|---|
+| 1. https://github.com/TiElixir/blender-anything | MIT / 8469b2a9404c86e91ce37c18ca13325ec6aaa247 | B #16 총1583/Today+418/above+268, 4일령 | 릴리스 접근 실패 | Blender 5/Python 3.10+, 에이전트가 영상 프레임을 읽고 측정/추정/추측 구분, 실제 영상 외부 전송 금지. 자체 합성 영상/정답 치수 비교, 비측량용. 4GB GPU 렌더 적합성 미검증. |
+| 2. https://github.com/aliumutidiz/frame-rust | MIT OR Apache-2.0 / 2367a03496f5e2f7be0f8fccc7ed12a06beae5a1 | B #5 총625/Today+562/above+540, 7일령 | v2.3.2 (12/20 페이지 표시) | Windows 10/11, Live2D/영상/웹 배경, 자체 GIF/영상만 비교; Live2D SDK·libmpv LGPL·Steam 자산 권리 별도. Workshop 씬에는 Wallpaper Engine 필요. 설치/실행 금지. |
+| 3. https://github.com/stencil-hq/tern | MIT / 5803524438263d8d76024bfbcf373c4b27eaf4f1 | B #2 총1551/Today+1551/above+1551, 12일령 | 릴리스 접근 실패 | Rust 네이티브 세션 데몬/터미널, Windows x64 표기, 설치/원격 연결 금지. Git Bash/PowerShell 재연결·작업 격리·로그 비밀·자원 측정 비교. 설치 스크립트 주장 검증 필요. |
+| 4. https://github.com/Sudhendra/pretrain-index | CC0-1.0 / eba0034d774ee3c9dbd188e24c0a42f762975a8e | B #3 총750/Today+715/above+693, 1일령 | 릴리스 접근 실패 | Markdown 기술 지식그래프·MCP. 저자 주장 354 기술 명세/1450 관계, 외부 근거 개별 미검증. 로컬 문서 열람은 저사양 적합 추정, 원격 MCP 호출 금지; 출처 20개 표본 검증. |
+4개 README·LICENSE 앞부분·최근 commit 확인. frame-rust 루트 LICENSE 404, LICENSE-MIT 및 LICENSE-APACHE 원문 확인. B 데이터 관측 08:20 KST, 원본 오전 조사; 정확 분 단위 미기록. 핵심 TOP3 Blender/Frame/Tern 최소 비교시험은 위 표. A 중 jcode v1.11.7 비용 측정 누락 방지/Windows 미서명, AG-UI 12/18 어댑터 세션 변경 일방향, VoiceStudio v0.6.1 Windows 미서명, Harness2 재귀 하네스 연구 참고. Knolo README와 release latest 버전 불일치로 고정 버전 검증 필요. 모든 실제 환경/속도/비용 UNMEASURED.
+
+### 분석 — 기존 프로젝트 연계
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| REA_WEB·FFAX | https://github.com/TiElixir/blender-anything | 권리 보유 영상 기반 편집 가능한 3D 공간/치수 오차 표시 | 우선 합성 비교; 제품 직접 대체 아님 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/aliumutidiz/frame-rust | 자체 제작 애니메이션의 Windows 배경 출력·절전 테스트 | 권리·자원 검증 전 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/stencil-hq/tern | 터미널 세션 복구·병렬 작업 상태/로그 분리 | 문서 비교; 원격 연결 보류 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/Sudhendra/pretrain-index | AI 기술 출처·관계 그래프의 로컬 읽기/근거 추적 | 표본 검증; 원격 MCP 금지 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·IAE_dev·SOVIA | https://github.com/1jehuang/jcode | 비용 계측 누락과 실제 작업 검증 분리, 병렬 작업 조정 | Shift와 합성 비교; 미서명 설치 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·LA·REA_WEB | https://github.com/ag-ui-protocol/ag-ui | 12/18 변경의 이벤트·세션 버전 및 승인 상태 계약 비교 | 마이그레이션 일방향으로 HOLD; 기존 후보 보강 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| MLA·EAI | https://github.com/debpalash/VoiceStudio | 권리 보유 음성의 로컬 전사/더빙 기능 경계 | 미서명 설치·모델 권리·4GB VRAM 검증 전 HOLD | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/google-research/harness2 | 하네스 개선의 비용/작업 성공률 비교 설계 | 외부 모델/벤치 실행 금지, 문서 연구 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
+DBVORA·KIC·PayPal·UGREEN·candle_scraper 신규 연계 근거 부족 NO_CHANGE; 기존 UGREEN/Immich 관계 유지. 중앙 정본 kmong-productization HEAD 4a1a013a323a267fba80bccebdc330b2f19609ba, AGENTS/STATUS/정본 §0J·§0E 앞부분 읽기 전용 확인. 개별 제품 최신 소스 비교 미실행. 연계 원장 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md).
+
+### 제안 — 독립 상품 TOP3
+| 후보 | 원본·관찰일 | 고객 | 납품물 | 가격/기간/난이도 추정 | 라이선스/위험 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| 신규 연구 후보: 비측량용 영상→3D 공간 재현 | https://github.com/TiElixir/blender-anything · 2026-12-21 | 소형 인테리어/영상 제작자 | 편집 .blend·렌더 1~2장·측정/추정 오차표 | 기준 20~60만원 / 50% 10~30만원 / 3~7일 / 상 | MIT 고지·Blender/에셋·촬영 권리·프레임 외부 전송 금지 | 실측 기준 3개 합성 장면, 치수 오차·렌더/편집·고객 안내; 측량/설계 보증 아님 |
+| 신규 연구 후보: 자체 캐릭터·브랜드 PC 움직이는 배경 제작 | https://github.com/aliumutidiz/frame-rust · 2026-12-21 | 캐릭터 IP 보유자·소기업 | 권리 보유 GIF/MP4/웹 배경·적용 설명(엔진 재판매 아님) | 기준 6~20만원 / 50% 3~10만원 / 1~3일 / 중 | MIT/Apache-2.0, LGPL/Live2D SDK 및 Steam 자산 별도, 원본 권리 필수 | 자체 이미지 기반, Windows 1080p RAM/GPU/일시정지·삭제 검증 |
+| 기존 11/17 에이전트 승인·진행 UI 보강 | https://github.com/ag-ui-protocol/ag-ui · 2026-12-21 | AI 업무 자동화 운영팀 | 승인·진행·오류 UI 합성 데모, 이벤트 명세·테스트 | 기준 15~50만원 / 50% 7.5~25만원 / 2~4일 / 중상 | MIT 고지·SDK/모델 약관, 12/18 세션 마이그레이션 일방향 | 중복/재연결/거부/중단·권한/감사 로그, 실제 제품 미변경 |
+기존 30개 마스터 및 PRODUCT_IDEAS와 비교, 신규 연구 후보 2개(별도 SKU 미확정), 기존 11/17 후보 보강 1개. 실제 설치·판매·유료 API·고객 데이터·제품 코드·배포·CI·권한 변경 없음. 정확 생성일, B 비선정 원본, 종속 라이선스, 현장 검증 미완료. 신규 연구 색인 10개. 가격은 시장 검증 전 추정 및 기준가 50% 산술 예시. 상품화 게이트 UNASSESSED.
