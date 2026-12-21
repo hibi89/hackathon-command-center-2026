@@ -356,3 +356,19 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/gogoymh/ontology-anything | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD d5255b7519af83280973199a5bc387c42ec87e8b; GitHub 표시 1.3k/증가·생성일 미확인; v0.1.0 12/13 표시; 실행 NOT_RUN |
 | https://github.com/NVIDIA/NOCA | 2026-12-20 | README·LICENSE 일부 Apache-2.0·HEAD ccf20b80fa8633a611d3690a40a612aca763dc09; B #10 총845/Today+556/above+371, 4개월령; v0.0.1 12/16 표시; 실행 NOT_RUN |
 | https://github.com/Bndrwe/bob | 2026-12-20 | README·LICENSE 일부 MIT·HEAD 0d3b2c11114c93b06d7e8dbe5b3330d67846f4a5; B #1 총1156/Today+1152/above+1149, 1일령; v0.1.8 12/20 00:09 페이지 표시; 실행 NOT_RUN |
+
+
+## 2026-12-21 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/debpalash/VoiceStudio | 2026-12-21 | README·LICENSE 일부 (AGPL-3.0)·최근 commit 9a4bdeb85c02bdc60c7f1378c03da728a2177d3e; release v0.6.1 (12/12); 실행 NOT_RUN |
+| https://github.com/openhackai/OpenHack | 2026-12-21 | README·LICENSE 일부 (AGPL-3.0)·최근 commit 2789eadd8e41e8c15444a835f25f46a30a4cefe0; release 접근 실패; 실행 NOT_RUN |
+| https://github.com/google-research/harness2 | 2026-12-21 | README·LICENSE 일부 (Apache-2.0)·최근 commit 6868817518876de8fd170c6a8354daca273b6191; release 접근 실패; 실행 NOT_RUN |
+| https://github.com/SnailSploit/Claude-Red | 2026-12-21 | README·LICENSE 일부 (MIT)·최근 commit 6196ba7464662de34e8744d359f175d1a7bca530; release v0.3.0; 실행 NOT_RUN |
+| https://github.com/1jehuang/jcode | 2026-12-21 | README·LICENSE 일부 (MIT)·최근 commit 8bbcecc41f737e137d658e95a40678bb45be529e; release v1.11.7 (12/19); 실행 NOT_RUN |
+| https://github.com/ZigZagBoi1/V14.00-v14.23-Research | 2026-12-21 | README·LICENSE 일부 (CC BY-NC 4.0)·최근 commit 6f19ee97ba3e8bf1b6146c4e57381dc18f5f10b8; release marhen-v0.1; 실행 NOT_RUN |
+| https://github.com/TiElixir/blender-anything | 2026-12-21 | README·LICENSE 일부 (MIT)·최근 commit 8469b2a9404c86e91ce37c18ca13325ec6aaa247; release 릴리스 접근 실패; 실행 NOT_RUN |
+| https://github.com/aliumutidiz/frame-rust | 2026-12-21 | README·LICENSE 일부 (MIT OR Apache-2.0)·최근 commit 2367a03496f5e2f7be0f8fccc7ed12a06beae5a1; release v2.3.2 (12/20 페이지 표시); 실행 NOT_RUN |
+| https://github.com/stencil-hq/tern | 2026-12-21 | README·LICENSE 일부 (MIT)·최근 commit 5803524438263d8d76024bfbcf373c4b27eaf4f1; release 릴리스 접근 실패; 실행 NOT_RUN |
+| https://github.com/Sudhendra/pretrain-index | 2026-12-21 | README·LICENSE 일부 (CC0-1.0)·최근 commit eba0034d774ee3c9dbd188e24c0a42f762975a8e; release 릴리스 접근 실패; 실행 NOT_RUN |
