@@ -96,3 +96,17 @@ Run: `ARXIV-2026-12-15-RECOVERY-1211`; 5 recovered IDs.
 | [2612.25200](https://arxiv.org/abs/2612.25200) | 2026-12-18 | stable UI anchors | Abstract/v1 checked 2026-12-18; announced 2026-12-17 (official cs.DB new list); full text/local reproduction and commercial rights pending |
 
 Run: `ARXIV-2026-12-18-RECOVERY-1215`; five recovered candidates and four newly screened IDs.
+
+
+| [2612.29645](https://arxiv.org/abs/2612.29645) | 2026-12-22 | computer use | Official listing 2026-12-21; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.29455](https://arxiv.org/abs/2612.29455) | 2026-12-22 | dependency planning | Official listing 2026-12-21; v1 2026-12-16; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.30095](https://arxiv.org/abs/2612.30095) | 2026-12-22 | CPU memory retrieval | Official listing 2026-12-21; v1 2026-12-18; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.28376](https://arxiv.org/abs/2612.28376) | 2026-12-22 | local SQL | Official listing 2026-12-18; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2609.38269](https://arxiv.org/abs/2609.38269) | 2026-12-22 | hidden acceptance | Official listing 2026-12-21 (replacement/v4); v1 2026-09-29; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.30697](https://arxiv.org/abs/2612.30697) | 2026-12-22 | instruction compliance | Official listing 2026-12-21; v1 2026-12-18; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.29676](https://arxiv.org/abs/2612.29676) | 2026-12-22 | dependency security | Official listing 2026-12-21; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.29548](https://arxiv.org/abs/2612.29548) | 2026-12-22 | data lineage | Official listing 2026-12-21; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.30947](https://arxiv.org/abs/2612.30947) | 2026-12-22 | bounded editing | Official listing 2026-12-21; v1 2026-12-18; abstract/v1 checked; code rights per research report; commercial rights pending |
+| [2612.29567](https://arxiv.org/abs/2612.29567) | 2026-12-22 | inference speed | Official listing 2026-12-21; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
+
+Run: `ARXIV-2026-12-22-1130-KST`; 10 newly indexed IDs (one revised older paper).
