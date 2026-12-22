@@ -536,3 +536,93 @@ DBVORA·KIC·PayPal·UGREEN·candle_scraper 신규 연계 근거 부족 NO_CHANG
 | 신규 연구 후보: 자체 캐릭터·브랜드 PC 움직이는 배경 제작 | https://github.com/aliumutidiz/frame-rust · 2026-12-21 | 캐릭터 IP 보유자·소기업 | 권리 보유 GIF/MP4/웹 배경·적용 설명(엔진 재판매 아님) | 기준 6~20만원 / 50% 3~10만원 / 1~3일 / 중 | MIT/Apache-2.0, LGPL/Live2D SDK 및 Steam 자산 별도, 원본 권리 필수 | 자체 이미지 기반, Windows 1080p RAM/GPU/일시정지·삭제 검증 |
 | 기존 11/17 에이전트 승인·진행 UI 보강 | https://github.com/ag-ui-protocol/ag-ui · 2026-12-21 | AI 업무 자동화 운영팀 | 승인·진행·오류 UI 합성 데모, 이벤트 명세·테스트 | 기준 15~50만원 / 50% 7.5~25만원 / 2~4일 / 중상 | MIT 고지·SDK/모델 약관, 12/18 세션 마이그레이션 일방향 | 중복/재연결/거부/중단·권한/감사 로그, 실제 제품 미변경 |
 기존 30개 마스터 및 PRODUCT_IDEAS와 비교, 신규 연구 후보 2개(별도 SKU 미확정), 기존 11/17 후보 보강 1개. 실제 설치·판매·유료 API·고객 데이터·제품 코드·배포·CI·권한 변경 없음. 정확 생성일, B 비선정 원본, 종속 라이선스, 현장 검증 미완료. 신규 연구 색인 10개. 가격은 시장 검증 전 추정 및 기준가 50% 산술 예시. 상품화 게이트 UNASSESSED.
+
+
+## DAILY-2026-12-22 — 2026-12-22 KST 오전 10:01~10시대 조사
+
+### 사실 — 공식/대체 순위
+공식 https://github.com/trending?since=daily 최초 조회 Internal Error / URL inaccessible. 공식 1~20위 및 증가량 미확인, 원인 단정 금지. A https://trending.ddewhurst.com/ 12/22 00:00 UTC=09:00 KST, GitHub Trending/API 기반 stars today 내림차순 15개 합계 +11162; 공식 순위 아님. A 각 repo README 및 LICENSE 앞부분/최근 commit 15/15 개별 조회; latest release 13/15, GNM/3FS 404(없음 확정 아님). 관측시각 서로 다른 총 스타/증가 합치지 않음.
+
+| 외부 A 순위/URL | 총 스타 | today 증가 | 기능·활용 | LICENSE | 최근 commit | release latest |
+|---|---:|---:|---|---|---|---|
+| 1. https://github.com/Leonxlnx/cinetic | 8783 | +1926 | 코드 기반 모션 디자인·제품 영상 | MIT | 3f7836b6b7b49f09c4b9768d8930b1ca8004164b | v3.0.0 |
+| 2. https://github.com/google/GNM | 6569 | +1839 | 파라메트릭 인체/얼굴 모델·3D 연구 | Apache-2.0 | 69a73d4e70c0daacdb2af9e71cc8e52260868781 | 404 미확인 |
+| 3. https://github.com/debpalash/VoiceStudio | 133111 | +1640 | 로컬 음성 합성·전사·더빙 | AGPL-3.0 | 9a4bdeb85c02bdc60c7f1378c03da728a2177d3e | v0.6.1 |
+| 4. https://github.com/openhackai/OpenHack | 4053 | +1134 | 허가된 보안 평가용 에이전트 하네스 | AGPL-3.0 | 2789eadd8e41e8c15444a835f25f46a30a4cefe0 | v2.1.1 |
+| 5. https://github.com/fastrepl/anarlog | 12515 | +793 | 로컬 회의 기록·전사·메모 | MIT | a1fad5e7520bb09197a9099dd7a10092c20e9e9d | desktop_v2.0.20 |
+| 6. https://github.com/NVIDIA/garak | 11862 | +678 | LLM 취약성 평가·안전성 회귀 | Apache-2.0 | 2f6ce45b6f0a375a0274581ac44b8e018703ec5f | v0.18.0 |
+| 7. https://github.com/affaan-m/ECC | 326297 | +616 | 에이전트 하네스·스킬·메모리 | MIT | 2cf567c031dc11b42375b90924b6bbeed6bed43e | v2.2.3 |
+| 8. https://github.com/MengTo/Skills | 12411 | +505 | 디자인·랜딩페이지·게임 제작 스킬 | MIT | e822e1e038c94172ed35ecf986c81249795bb7a8 | bw |
+| 9. https://github.com/HiveForensics-AI/knolo-core | 1181 | +471 | 검증 가능한 지식 이미지 공유 | Apache-2.0 | 386962ea771253944ed2f33ac99b098270770d76 | v5.5.1 |
+| 10. https://github.com/1jehuang/jcode | 23421 | +442 | Rust 코딩 에이전트 하네스 | MIT | 7ff0c1e4295e8eea68b1d9203ce66a6ba0c633be | v1.11.7 |
+| 11. https://github.com/deepseek-ai/3FS | 11580 | +396 | 분산 파일시스템·AI 학습 데이터 I/O | MIT | a17ef08a098acd5427c9179dbed7c3d82335e3f7 | 404 미확인 |
+| 12. https://github.com/HKUDS/Vibe-Trading | 41679 | +311 | 금융 에이전트·백테스트 연구 | MIT | ec6b67afcb0d5fd0f18d05ad55aadd3632888b2c | v0.1.21 |
+| 13. https://github.com/HuskerMinion/techo5 | 1708 | +159 | Echo Show 5 로컬 홈 자동화 펌웨어 | MIT | 3e6e12d0c79c971c5623b72e4e202398cd678f7b | v1.6.85 |
+| 14. https://github.com/ZhuLinsen/daily_stock_analysis | 78120 | +137 | 다중 시장 데이터 분석·알림 | MIT | 374cca796740bf75b098c72f5caf2db373a041c6 | v3.37.0 |
+| 15. https://github.com/scenario-labs/skills | 5660 | +115 | 미디어 제작 모델 선택·비용 안내·MCP | MIT | 208936255772598e9e64f83a5f6873ea882c474f | skills-v0.64.0 |
+
+B https://trendrepo.dev/ 12/22 00:20 UTC=09:20 KST; US Pacific 자정 이후 부분일(현 KST 날짜와 다름), Above pace 정렬. Momentum 기준은 별도 UTC. 아래 상위 20개 표시 그대로; A/B 동일 원본 repo를 합산하지 않음. B 중 A 중복 및 별도 후보 spannercg, clipy, awesome-evals는 원본 확인. 그 외 B 표시명의 owner/README/LICENSE/commit/release NOT_RUN, 상품 선정 제외.
+
+| B 순위 | 표시명 | 총 스타 | Today | Above pace |
+|---:|---|---:|---:|---:|
+| 1 | GNM | 6573 | +1685 | +612 |
+| 2 | spannercg | 1343 | +855 | +588 |
+| 3 | ChipCell | 529 | +529 | +529 |
+| 4 | clipy | 4949 | +563 | +502 |
+| 5 | NOCA | 6282 | +2307 | +448 |
+| 6 | jillclimb | 435 | +435 | +435 |
+| 7 | RuView π | 108377 | +468 | +407 |
+| 8 | apksim | 778 | +504 | +361 |
+| 9 | skyphone | 359 | +358 | +357 |
+| 10 | Vibe-Trading | 41682 | +519 | +324 |
+| 11 | garak | 11864 | +730 | +313 |
+| 12 | PROOF-OF-NOTHING | 314 | +313 | +313 |
+| 13 | daily_stock_analysis | 78122 | +350 | +285 |
+| 14 | skills (Scenario) | 5665 | +337 | +268 |
+| 15 | Skills (MengTo) | 12416 | +573 | +258 |
+| 16 | awesome-evals | 1344 | +258 | +253 |
+| 17 | ViceExchange | 228 | +227 | +226 |
+| 18 | Deep-Live-Cam | 100099 | +289 | +202 |
+| 19 | destroylist | 2373 | +188 | +187 |
+| 20 | zerochrome | 310 | +236 | +186 |
+
+C 독립 스냅샷 https://zhuikan.com/b/daily/2026-12-21 : 12/21 날짜 보드, 하루 두 번 02:00/14:00 UTC(11:00/23:00 KST), 정확 사용 스냅샷 시각 미표시 및 warming-up 안내. 교차 표본 #1 the-shop/mitnc 16300/+11642, #2 anthropics/rattle 27324/+5002, #3 walidboulanouar/freefall 37122/+2559, #4 stablyai/orca 198519/+2215, #7 Leonxlnx/cinetic 7611/+1911, #9 debpalash/VoiceStudio 132103/+1831, #12 google/GNM 4966/+1658, #28 MengTo/Skills 11865/+717. 12/22 날짜 보드는 현재 오전 조사보다 11:00 KST 예정 스냅샷이 뒤이므로 귀속 불확실, 확정 제외. C 표본 원본은 A와 겹치는 것 외 개별 검증 NOT_RUN. B/C는 서로 다른 독립 수집 방식, A는 GitHub 원자료 기반이며 독립 증거로 중복 카운트하지 않음.
+
+### 별도 기술 발굴 (중요도 순)
+GitHub 공개 검색 created:2026-11-22..2026-12-22 stars:>30 각 4~5개: AI agent orchestration, MCP coding agent, reverse engineering code graph, code graph, app reconstruction, game development agent, workflow automation n8n, workflow automation, visual regression UI, UI screenshot comparison, testing security LLM, local LLM inference, data automation. 역공학 복합/앱 재현/n8n 복합/UI 검색 0, code graph 별도 쿼리 4개로 RemGraph/SpannerCG 확보; 나머지 무관/위험/기존 제외. 웹 별도 검색 병행. API 검색 응답 자체는 created/stars 없어서 후보별 repo metadata 조회, 증가량 별도 B 수치가 없으면 미확인. A 목록 밖이라는 뜻이며 공식 포함 여부 미확인. 조회 오전 10:01~10시대 KST. 7개 README·LICENSE 원문 일부 및 최근 commit 개별 확인(awesome-evals CC0 선언문, RemGraph LICENSE-MIT 대체), release 4/7. 전체 성능·비용·기기 실행 UNMEASURED/NOT_RUN.
+
+| 기술 URL | 생성일 (UTC) | 스타 관측 | LICENSE | 최근 commit | release | 기능·환경·검증 |
+|---|---|---|---|---|---|---|
+| https://github.com/HungNguyenThac/rem-graph | 2026-11-22 UTC | 48 API / 증가 미확인 | MIT (LICENSE-MIT; LICENSE 404) | 87684834812803d817fabc907f2a78a9c44d8031 | v1.1.0 12/18 KST | 로컬 Rust/SQLite 코드그래프, worktree 레이어, 호출·영향 범위. Windows PowerShell 5.1+ 표기, 선택적 32MB 임베딩. README 저자 52.6~61.2% 토큰 감소/12과제 주장 독립 미검증. 동일 공개 합성 코드 10개 과제에서 기존 grep/CodeGraph 대비 토큰·정답·시간·RAM·누락/오탐 측정; 설치/훅/외부전송 금지. 우선 비교. |
+| https://github.com/clipy-recorder/clipy | 2026-11-22 UTC | 4,950 API / B 4,949 +563 | Apache-2.0 | db7cee28f9c0f6b5bbc9b91addb76cf6bee46073 | v1.1.103 12/11 KST | 화면·음성→타임스탬프/스크린샷/전사 AREC. 로컬 CLI/desktop Windows, FFmpeg·전사 모델 필요, 온라인 공유는 별도. 5개 합성 버그에서 재현율·민감정보 마스킹·네트워크 차단·파일 크기 비교. 우선 비교, 공유 링크/유료 API 금지. |
+| https://github.com/benchflow-ai/awesome-evals | 2026-06-24 UTC | 1,348 API / B 1,344 +258 | CC0-1.0 목록/노트 (원문); 연결 자료 별도 권리 | bfd934c073b359858998bbc4965abfb01cf57078 | 404 미확인 | 평가 방법·패턴·자료 목록. 읽기만 하면 GPU 불필요, 예제 실행은 모델/비용 별도. 합성 평가 10건의 기준·정답·오탐·재현성 체크리스트 비교. 우선 문서 비교. |
+| https://github.com/cloudspannerecosystem/spannercg | 2026-11-30 UTC | 1,380 API / B 1,343 +855 | MIT | b4f30132ff1c80596efc96154861bfd3c344b17d | 404 미확인 | 공유 코드그래프, Node 22.16+, Cloud Spanner 또는 Docker Spanner Omni; 클라우드 비용/고객 코드 전송 금지·Docker 금지. RemGraph/CodeGraph와 설계만 비교 HOLD. |
+| https://github.com/ssesweb/local-mcp | 2026-12-03 UTC | 511 API / 증가 미확인 | Apache-2.0 | a8c8155ae35a440de073d99b46e53d6591eb35e8 | v0.3.0 12/19 KST | Windows 네이티브 로컬 MCP 브리지/파일·셸·화면·세션. 터널·비밀·권한 경계 검증 필요, 설치/원격 연결 HOLD. |
+| https://github.com/ndragun92/gamedev-craft | 2026-12-17 UTC | 296 API / 증가 미확인 | MIT | 81f8576c1e7e24d97fc2ea39621a369d3888f760 | 404 미확인 | 20 스킬/60 교훈 README 자체 집계, 게임 UX/출시 전 감사·테스트 명세. Markdown 읽기 적합, 실제 모델 비용 미검증; 기존 DEV-07 문서 보강. |
+| https://github.com/facebookresearch/agentbox | 2026-11-24 UTC | 37 API / 증가 미확인 | Apache-2.0 | 6bb42d8b43aeb9d45ba350c42ed18cdd6271635d | v0.0.0 11/25 KST | HPC Linux/Apptainer 격리·분산 작업자 Python 3.12+, Windows 미지원. 설치 HOLD; 격리/테스트 데이터 접근 통제 설계 참고. |
+
+출처: https://github.com/cloudspannerecosystem/spannercg ; https://github.com/clipy-recorder/clipy ; https://github.com/HungNguyenThac/rem-graph ; https://github.com/benchflow-ai/awesome-evals ; https://github.com/ssesweb/local-mcp ; https://github.com/facebookresearch/agentbox ; https://github.com/ndragun92/gamedev-craft . 상위 3개 최소 시험은 위 표. 핵심 새 발견 RemGraph 저자 비용 절감 수치는 자체 실험으로 우리 환경 보장 아님. A 변화: Cinetic +1926, 전일 보고 +1369 (서로 다른 일별 표시, 총수 차이와 동일하지 않음); Cinetic release 그대로. GNM HEAD 변경. n8n https://github.com/n8n-io/n8n/releases/ 2.50.17 12/21 실행 데이터 스트리밍/자격증명 UI 수정; REST latest 3.6.8(12/18), 별도 v2 계열. n8n HEAD 06f42f604412194d62c30789fa34f2bf9ebbb769; README, LICENSE.md/ LICENSE_EE.md 일부 확인, Sustainable Use License + Enterprise 제한, 무료 상업 호스팅 단정 금지. API 총 214885, 증가 미확인.
+
+### 분석 — 기존 프로젝트 연계
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·IAE_dev·SOVIA·MLA·EAI | https://github.com/HungNguyenThac/rem-graph | caller/callee·변경 영향 지도·분리 worktree 컨텍스트 | CodeGraph 대비 합성 비교; 훅·설치 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·HAE·SOVIA | https://github.com/clipy-recorder/clipy | UI 버그 재현 증거(시간·스크린샷·전사)와 수정 후 동일 재현 | 합성 영상 로컬 비교; 외부 공유 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·MLA·EAI·IAE_dev | https://github.com/benchflow-ai/awesome-evals | 평가 정답·실패 시나리오·재현성·판정자 편향 체크리스트 | 문서 비교; 예제 실행/모델 호출 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev·SOVIA | https://github.com/cloudspannerecosystem/spannercg | 공용 코드그래프 인덱스와 로컬 코드그래프 구조 비교 | Cloud/Docker 제약 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/ssesweb/local-mcp | 파일·셸·화면 연결 및 승인·거부·취소·로그 경계 연구 | 터널/설치/권한 변경 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·IAE_dev | https://github.com/ndragun92/gamedev-craft | 게임 UX·성능·출시 전 증거 중심 감사 스킬 | 문서 비교; 기존 DEV-07 보강 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/facebookresearch/agentbox | 작업자 격리·정답 데이터 접근 경계 | Linux/컨테이너 제한 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| SOVIA·MLA·EAI | https://github.com/NVIDIA/garak | 허가된 자체 합성 LLM 안전성·데이터 노출 회귀 기준 | 평가 설계만; 실제 공격·외부 호출 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/MengTo/Skills | 자체 레퍼런스의 타이포·모션·게임 UI 품질 기준 | 라이선스와 개별 자산 권리 확인 후 문서 비교 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| DBVORA·KIC·candle_scraper | https://github.com/ZhuLinsen/daily_stock_analysis | 다중 소스 데이터 신선도·결측·중복·알림 구조 비교 | 합성 금융 데이터만; API·주문 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/n8n-io/n8n | 12/21 v2.50.17 실행 데이터 스트리밍·자격증명 편집 보호 | 문서 비교; fair-code 상용 호스팅 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+PayPal·UGREEN 신규 유의미 근거 부족 NO_CHANGE (기존 연계 유지). 중앙 정본 kmong-productization HEAD 4a1a013a323a267fba80bccebdc330b2f19609ba, AGENTS/STATUS/정본 §0J·§0E 앞부분 읽기 전용 확인. 개별 제품 원본 최신 HEAD/코드 비교 NOT_RUN. 모든 연계는 가설, 제품 코드·권한·CI·배포 변경 없음. [연계 원장](../TECH_PROJECT_LINKAGE.md).
+
+### 제안 — 독립 상품 TOP3
+| 기존 후보 보강 | 원본·관찰일 | 고객 | 납품물 | 가격·기간·난이도 추정 | 권리·위험 | 차별화·필수 검증 |
+|---|---|---|---|---|---|---|
+| DEV-03 기존 코드/SQL 의존성 지도 보강 | https://github.com/HungNguyenThac/rem-graph · 2026-12-22 | 소형 개발팀·유지보수 담당 | 호출 관계 지도·변경 영향·온보딩 리포트, 원본 미수정 | 6만~18만원 (기준 추정 12만~36만원의 50%)/2~4일/중상 | MIT, 고지/종속물·임베딩 권리 및 고객 코드 접근 권리 | 동일 코드 합성 정답 기준 영향 경로 누락/오탐·토큰·RAM·외부전송 0 비교 |
+| WEB-01/DEV-06 기존 회귀·유지보수 감사 보강 | https://github.com/clipy-recorder/clipy · 2026-12-22 | 웹 제작사·SaaS QA | 타임스탬프·스크린샷·재현 절차·수정 후 비교 보고서 | 4만~12만원 (기준 추정 8만~24만원의 50%)/1~3일/중 | Apache-2.0, NOTICE 해당 여부·영상/음성·FFmpeg/모델 권리; 클라우드 업로드 제외 | 영상→재현 명세, 5개 합성 버그 검출/마스킹/네트워크 차단 |
+| DEV-02 기존 AI 개발환경 검수 보강 | https://github.com/benchflow-ai/awesome-evals · 2026-12-22 | AI 에이전트 개발팀·자동화 담당 | 10개 합성 평가 시나리오·채점표·실패 증거·개선 우선순위 | 5만~15만원 (기준 추정 10만~30만원의 50%)/2~4일/중상 | CC0 목록/주석; 연결 자료·코드·모델 라이선스 별도 | 단순 점수 대신 정답·오탐·평가자 편향·비용/재현성 기준, 실제 결과 미검증 |
+신규 SKU 0, 기존 후보 보강 3; 가격 및 기간 미실측, 50% 정책 적용 산술 제안, 상업권·시장성·수용조건 UNASSESSED. 기존 30개 마스터 보존, 69개 초기 원본 이력 보존 대상. 공개 원본 외 고객/비공개 코드 수집·공개 없음; 설치/유료 API 없음.

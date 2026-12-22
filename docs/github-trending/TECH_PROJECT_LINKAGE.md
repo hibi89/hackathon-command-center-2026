@@ -228,3 +228,22 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·IAE_dev | https://github.com/google-research/harness2 | 하네스 개선의 비용/작업 성공률 비교 설계 | 외부 모델/벤치 실행 금지, 문서 연구 | README·LICENSE 일부·최근 commit 확인; 제품 최신 소스/Windows 실행 NOT_RUN |
 
 연계 제안 8행; 제품 원본 비교/실행/도입/판매 NOT_RUN.
+
+
+## 2026-12-22
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·IAE_dev·SOVIA·MLA·EAI | https://github.com/HungNguyenThac/rem-graph | caller/callee·변경 영향 지도·분리 worktree 컨텍스트 | CodeGraph 대비 합성 비교; 훅·설치 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·HAE·SOVIA | https://github.com/clipy-recorder/clipy | UI 버그 재현 증거(시간·스크린샷·전사)와 수정 후 동일 재현 | 합성 영상 로컬 비교; 외부 공유 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·MLA·EAI·IAE_dev | https://github.com/benchflow-ai/awesome-evals | 평가 정답·실패 시나리오·재현성·판정자 편향 체크리스트 | 문서 비교; 예제 실행/모델 호출 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev·SOVIA | https://github.com/cloudspannerecosystem/spannercg | 공용 코드그래프 인덱스와 로컬 코드그래프 구조 비교 | Cloud/Docker 제약 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/ssesweb/local-mcp | 파일·셸·화면 연결 및 승인·거부·취소·로그 경계 연구 | 터널/설치/권한 변경 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·IAE_dev | https://github.com/ndragun92/gamedev-craft | 게임 UX·성능·출시 전 증거 중심 감사 스킬 | 문서 비교; 기존 DEV-07 보강 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/facebookresearch/agentbox | 작업자 격리·정답 데이터 접근 경계 | Linux/컨테이너 제한 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| SOVIA·MLA·EAI | https://github.com/NVIDIA/garak | 허가된 자체 합성 LLM 안전성·데이터 노출 회귀 기준 | 평가 설계만; 실제 공격·외부 호출 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/MengTo/Skills | 자체 레퍼런스의 타이포·모션·게임 UI 품질 기준 | 라이선스와 개별 자산 권리 확인 후 문서 비교 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| DBVORA·KIC·candle_scraper | https://github.com/ZhuLinsen/daily_stock_analysis | 다중 소스 데이터 신선도·결측·중복·알림 구조 비교 | 합성 금융 데이터만; API·주문 금지 | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/n8n-io/n8n | 12/21 v2.50.17 실행 데이터 스트리밍·자격증명 편집 보호 | 문서 비교; fair-code 상용 호스팅 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
+
+신규 연계 제안 11행; 제품 원본 비교/실행/도입/판매 NOT_RUN. PayPal·UGREEN NO_CHANGE.

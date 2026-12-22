@@ -372,3 +372,20 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/aliumutidiz/frame-rust | 2026-12-21 | README·LICENSE 일부 (MIT OR Apache-2.0)·최근 commit 2367a03496f5e2f7be0f8fccc7ed12a06beae5a1; release v2.3.2 (12/20 페이지 표시); 실행 NOT_RUN |
 | https://github.com/stencil-hq/tern | 2026-12-21 | README·LICENSE 일부 (MIT)·최근 commit 5803524438263d8d76024bfbcf373c4b27eaf4f1; release 릴리스 접근 실패; 실행 NOT_RUN |
 | https://github.com/Sudhendra/pretrain-index | 2026-12-21 | README·LICENSE 일부 (CC0-1.0)·최근 commit eba0034d774ee3c9dbd188e24c0a42f762975a8e; release 릴리스 접근 실패; 실행 NOT_RUN |
+
+
+## 2026-12-22 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/NVIDIA/garak | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit 2f6ce45b6f0a375a0274581ac44b8e018703ec5f 확인; release v0.18.0; 실행 NOT_RUN |
+| https://github.com/MengTo/Skills | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit e822e1e038c94172ed35ecf986c81249795bb7a8 확인; release bw; 실행 NOT_RUN |
+| https://github.com/deepseek-ai/3FS | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit a17ef08a098acd5427c9179dbed7c3d82335e3f7 확인; release 404 미확인; 실행 NOT_RUN |
+| https://github.com/HuskerMinion/techo5 | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit 3e6e12d0c79c971c5623b72e4e202398cd678f7b 확인; release v1.6.85; 실행 NOT_RUN |
+| https://github.com/HungNguyenThac/rem-graph | 2026-12-22 | README·LICENSE 원문 일부 (MIT (LICENSE-MIT; LICENSE 404))·최근 commit 87684834812803d817fabc907f2a78a9c44d8031 확인; release v1.1.0 12/18 KST; 실행 NOT_RUN |
+| https://github.com/clipy-recorder/clipy | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit db7cee28f9c0f6b5bbc9b91addb76cf6bee46073 확인; release v1.1.103 12/11 KST; 실행 NOT_RUN |
+| https://github.com/benchflow-ai/awesome-evals | 2026-12-22 | README·LICENSE 원문 일부 (CC0-1.0 목록/노트 (원문); 연결 자료 별도 권리)·최근 commit bfd934c073b359858998bbc4965abfb01cf57078 확인; release 404 미확인; 실행 NOT_RUN |
+| https://github.com/cloudspannerecosystem/spannercg | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit b4f30132ff1c80596efc96154861bfd3c344b17d 확인; release 404 미확인; 실행 NOT_RUN |
+| https://github.com/ssesweb/local-mcp | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit a8c8155ae35a440de073d99b46e53d6591eb35e8 확인; release v0.3.0 12/19 KST; 실행 NOT_RUN |
+| https://github.com/ndragun92/gamedev-craft | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit 81f8576c1e7e24d97fc2ea39621a369d3888f760 확인; release 404 미확인; 실행 NOT_RUN |
+| https://github.com/facebookresearch/agentbox | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit 6bb42d8b43aeb9d45ba350c42ed18cdd6271635d 확인; release v0.0.0 11/25 KST; 실행 NOT_RUN |
