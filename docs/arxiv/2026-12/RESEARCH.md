@@ -214,3 +214,76 @@ Start HEAD 16ad57b9d99f57544f063e7efead04a34bc02234. Prior five 12/04 IDs all pr
 - ARXIV-IDEA-SQL-MEM-01 / SVC-08 and SVC-01/02 adjacent EXTENSION: 2612.17791, 2612.17377, 2612.18116; DB operators and spreadsheet users; standalone read-only anomaly report, repair preview and SQL fixture pack; KRW 100k–300k / 2–5 days / medium-high; abstain on ambiguity and preserve originals.
 - ARXIV-RD-TREEMEM-01 / SVC-11,13 adjacent internal research: 2612.18963, 2612.15556, 2612.25259; automation operators; hypothetical standalone dependency/merge rollback and evidence fixture report; KRW 80k–250k / 2–5 days / medium-high; no new SKU. 2612.25152 and 2612.25200 remain research references for planning and UI anchors.
 - Compared all 19 ranked service IDs and packages in data/kmong_service_catalog_20261113.json, blob 93da57450d009039591fdd656fdf2477ab650384. Existing customer problems retained; zero new candidate IDs/SKUs. This dated catalog is not current listing evidence. Product source and final designs not independently audited; no implementation/registration. Estimates unmeasured. Customer-authorized local inputs only, no secrets, reversible changes, independent acceptance, commercial code/NOTICE/dependency/model/data rights required. NOT_BUILT / RELEASE HOLD.
+
+
+## ARXIV-2026-12-22
+
+run_id: ARXIV-2026-12-22-1130-KST
+
+Start HEAD 4a1a013a323a267fba80bccebdc330b2f19609ba. README and AUTOMATION_RUNBOOK read. Existing 58 unique indexed IDs and prior 12/04 five recovered IDs confirmed in research/index; previous 12/18 report has no explicit pending candidate IDs. Ten previously unindexed papers (nine first announcements, one revised older paper) selected from official 12/21 cs.AI/cs.SE/cs.CL/new, cs.DB/new and cs.DB/recent 12/18; cs.SE/recent also opened. Sources https://arxiv.org/list/cs.AI/new https://arxiv.org/list/cs.SE/new https://arxiv.org/list/cs.CL/new https://arxiv.org/list/cs.DB/recent . Lists partially screened, not exhaustive 12/15–21. Dates are arXiv list announcement vs UTC v1. Abstract/v1 evidence and selected HTML/repository sections, not full audit or local reproduction. Ranking based on local implementability, scope/security, completion cost and product relevance. MVP estimates for top five total 44–88h, CPU-first synthetic Python/SQLite/fixture design, not measured; actual integration and independent verification excluded. No new product code or external model calls. Catalog-based product mapping, not fresh product implementation audit.
+
+### NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use
+- https://arxiv.org/abs/2612.29645 — announced 2026-12-21; v1 2026-12-17 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: Author report: 90.8% mean partial score on 360 OSWorld 1.0 tasks; 83.0% partial and 44.4% full success on 108 OSWorld 2.1 tasks. Different suites and metrics; not proof of security or local performance. Separate model proposals from host authorization, observation-bound actions and reconciliation.
+- Proposed application: HAE/LA approval-execution, SOVIA retrospective audit, EAI: 12–24h synthetic state machine with fake GUI controller, stale observation, duplicate effect and unknown-outcome tests. Full OpenShell/container architecture incompatible with current no-VM/WSL/Docker constraint; do not install.
+- Code/rights: https://github.com/NVIDIA/NOCA — rendered README, root Apache-2.0 LICENSE original and NOTICE read, third-party notice selected section read; complete dependency/model/data rights not verified.
+
+### Dependencies Discovered During Work: Evidence from Public Jira Histories and a Replay of Declared, Readiness-Aware Development Paths
+- https://arxiv.org/abs/2612.29455 — announced 2026-12-21; v1 2026-12-16 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 16 repositories, 2.7M tickets, 71,292 links; discovered prerequisites associated with 78.5% of recorded blocked time. Replay of 150 graphs: readiness gate removes 25% of blocked work, early dependency declaration 44%; ranking 45% and estimated 5.5% lower mean lead time, but interval includes zero and gain disappears with past-only effort estimates. Observational/replay not causal proof for SWU.
+- Proposed application: CPAA/HAE: 8–16h dependency discovery log, DAG updates and historical replay; distinguish approval-blocked tasks, detect cycles and compare actual blocked hours with baseline.
+- Code/rights: Aggregate results DOI linked in abstract; author code URL, README/LICENSE/NOTICE/dependencies unverified.
+
+### IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory
+- https://arxiv.org/abs/2612.30095 — announced 2026-12-21; v1 2026-12-18 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: Rare-token weighted inverted index and online consolidation; no LLM indexing calls or GPU at query. LoCoMo (27 sessions), LongMemEval (500 sessions): up to +15.8 Recall@3 and +3.9 QA-F1 versus best prior memory system; benchmark-specific, not universal accuracy improvement.
+- Proposed application: MLA/EAI and SVC-06 local evidence retrieval: 6–12h SQLite FTS5/exact identifiers plus IDF scoring; evaluate rare ID, Korean aliases, semantic paraphrases, ACL and revoked memories; hybrid fallback only if validated.
+- Code/rights: Author code URL unverified after HTML link check; README/LICENSE/NOTICE/dependencies unverified.
+
+### AI-Powered Text-to-SQL System for Large Databases
+- https://arxiv.org/abs/2612.28376 — announced 2026-12-18; v1 2026-12-17 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 68 tables, 1,078 columns, 50 held-out questions; trained Qwen2.5-3B achieves 92% table selection and 98% business-rule compliance. Training used credits with reported USD 1–2 cost, not guaranteed free, not execution accuracy and not generalizable to arbitrary schemas.
+- Proposed application: DBVORA read-only schema diagnosis and DATA2WEB: 10–20h CPU-first hybrid schema retrieval, typed intent and deterministic SELECT compiler; no training, real DB or grants; reject ambiguous queries, writes, injection and missing tenant filter.
+- Code/rights: Code URL, README/LICENSE/NOTICE/dependencies unverified.
+
+### Zero2Repo: A Benchmark for Real-World Vibe Coding
+- https://arxiv.org/abs/2609.38269 — announced 2026-12-21 (replacement/v4); v1 2026-09-29 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: v4 revised 12-18 and listed as replacement 12-21. 43 tasks, 9 languages, 9,680 tests, 1,032 runs; best pass@1 35.7%, 24 tasks unsolved. Explicit requirement omissions common. README separately displays expanded 64-task/1,728-attempt benchmark, best 30.2%; different dataset, do not mix. Not a new first publication.
+- Proposed application: SVC-07/FFAX/REA_APP/REA_WEB/HAE P2: 8–16h independent hidden acceptance on small approved synthetic projects; no post-submission repair in evaluation; verify every REQ, clean offline fixture. No containers or paid model calls.
+- Code/rights: https://github.com/Gradient-Data/Zero2Repo — rendered README and Apache-2.0 metadata checked, original LICENSE access failed, NOTICE/dependencies/third-party tasks/trajectory rights unverified; full harness requires containers/credentials.
+
+### Canaries in the Harness: Investigating Instruction Compliance in Coding Agents
+- https://arxiv.org/abs/2612.30697 — announced 2026-12-21; v1 2026-12-18 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 311 completed GPT-4.1 mini runs, 42 tasks; omitted commit 85% with canary failure vs 39% otherwise; little separation on three judgment rules. Signal for triage, not independent audit.
+- Proposed application: HAE/SOVIA/SVC-07: deterministic rule checks and escalate judgment rules; no hidden instructions in customer repos without approval.
+- Code/rights: Author code URL unverified after HTML link check; README/LICENSE/NOTICE/dependencies unverified.
+
+### Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases
+- https://arxiv.org/abs/2612.29676 — announced 2026-12-21; v1 2026-12-17 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 25 releases across six model families, nine prior studies; new releases not consistently safer; 241 names later registered on PyPI, not proof that registrations were malicious. Use provenance and approved registry before installation.
+- Proposed application: FFAX/REA_APP/HAE: verify dependency identity/version against approved manifest, never auto-install unknown package; read-only report.
+- Code/rights: Author code URL unverified after HTML link check; README/LICENSE/NOTICE/dependencies unverified.
+
+### Differential Conformance Testing for Semantic Layer Resolution Across Data Catalogs (lookml-conformance)
+- https://arxiv.org/abs/2612.29548 — announced 2026-12-21; v1 2026-12-17 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 22 selected public LookML repositories; 41 multi-file cases across 8 categories; four tools pass 19–78% of applicable cases. LookML-specific benchmark, not general DB accuracy.
+- Proposed application: DBVORA/DATA2WEB/PREP: compare cross-file schema/lineage to reference, detect successful ingestion with incorrect mappings; synthetic fixtures only.
+- Code/rights: https://github.com/looker-open-source/lookml-conformance — rendered README and original Apache-2.0 LICENSE checked; NOTICE/dependency/model/data rights unverified.
+
+### Inspectable Control for Structure-Preserving Software Regeneration
+- https://arxiv.org/abs/2612.30947 — announced 2026-12-21; v1 2026-12-18 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: 2,000 preprocessed 64-token Python functions: top-level code locking raises parse rate 45.3% to 59.1%; parseability is not semantic correctness; learned VQ-VAE not reproduced.
+- Proposed application: FFAX/REA_APP: independently implement AST scope/invariant check rather than train latent model; preserve behavior outside scope.
+- Code/rights: Code URL, README/LICENSE/NOTICE/dependencies unverified.
+
+### TriAD: A Tri-Mode Autoregressive-Diffusion Language Model
+- https://arxiv.org/abs/2612.29567 — announced 2026-12-21; v1 2026-12-17 UTC; first ledger discovery 2026-12-22.
+- Evidence/limits: Qwen3-8B, seven decoding benchmarks, one H200 batch size 1: 5.47x mean decode-phase speedup vs greedy AR. Not end-to-end or GTX1050Ti result.
+- Proposed application: MLA/EAI: research watch only; no training or installation; compare total latency and memory if compatible release becomes available.
+- Code/rights: https://github.com/GATECH-EIC/TriAD — README says Coming soon; no LICENSE shown at root, original LICENSE/NOTICE/dependencies/model/data rights unverified.
+
+### Product review
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2609.38269, 2612.30697, 2612.29676, 2612.30947; outsourced software clients and small teams; standalone hidden acceptance matrix, package provenance and scope report; KRW 120k–350k / 2–5 days / medium-high; independent acceptance and manifest checks, no code modification.
+- ARXIV-IDEA-SQL-MEM-01 / SVC-08 and SVC-01/02 adjacent EXTENSION: 2612.28376, 2612.29548; DB operators; standalone read-only SQL intent/rule and lineage fixture report; KRW 100k–300k / 2–5 days / medium-high; deterministic compiler and reference comparisons, no real database without approval.
+- ARXIV-RD-HARNESS-01 / SVC-12 and 13 adjacent internal research: 2612.29645, 2612.29455, 2612.30095; automation operators; hypothetical standalone action approval/recovery and memory retrieval QA report; KRW 100k–300k / 3–6 days / medium-high; external acceptance, rare identifier recall; SVC-06/11 overlap also noted. Not a new listing.
+- All 19 ranked service IDs/packages and existing product ledger compared against dated catalog data/kmong_service_catalog_20261113.json blob 93da57450d009039591fdd656fdf2477ab650384. No new customer problem IDs or SKU. Prices/lead times estimates only, no market validation. Local authorized/synthetic inputs, originals unchanged, no secrets, separate commercial code/NOTICE/dependency/model/data rights review, explicit acceptance. No implementation, launch, registration. NOT_BUILT / RELEASE HOLD.
