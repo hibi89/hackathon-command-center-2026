@@ -1,4 +1,20 @@
-# Haechong Repository Provisioner — owner-only PUBLIC GitHub repository creation
+# Haechong Repository Provisioner
+
+## Private creation by explicit owner request · 2026-12-23 KST
+
+The owner authorized a separate private creation workflow. This exception supersedes the 2026-11-18 public-only rule only for explicit private requests. The public workflow and existing repository visibility remain unchanged.
+
+- Use one new file at `requests/private_repos/<request_id>.json` on `kmong-productization`. The central repository is public. The name and request metadata are public. Never include private documents, personal information, credentials or confidential names in this queue.
+- The request must contain exactly the fields below. Use a unique lowercase request ID matching the filename. The workflow requires an owner push, owner triggering actor, existing enable flag, offline tests and a dedicated App.
+- Existing targets, mixed private requests, visibility mismatches and ID mismatches stop processing. No overwrite, visibility change, automatic retry or public fallback. Confirm identity and private visibility independently before uploading content.
+- See [workflow](../../.github/workflows/haechong-private-repository.yml), [implementation](private_repo.py) and [tests](test_private_repo.py). Initial run [51315054546](https://github.com/hibi89/hackathon-command-center-2026/actions/runs/51315054546) succeeded.
+
+```json
+{"schema_version":1,"owner":"hibi89","name":"ExampleWorkspace","request_id":"example-01","visibility":"private","approval":"owner-requested-create-private-only"}
+```
+
+## Public workflow and historical notes (public queue only)
+
 
 **PUBLIC-only provisioning is operational on `kmong-productization` for the owner-attributed GitHub file-request path.** Actual synthetic E2E and same-request safe rerun PASS (2026-11-18 KST): [Actions #44140981604](https://github.com/hibi89/hackathon-command-center-2026/actions/runs/44140981604), [PUBLIC test repository](https://github.com/hibi89/haechong-provisioner-e2e-20261118-02), source/policy SHA `09bd637e1bce4441b56263f51a19b05c8de20548`, created repo `main` SHA `20639517ee6eaeaae74bfae0f41f1bc8dc4d714f`. Initial job result `CREATED`, rerun result `RESUMED`, both PASS. No existing main merge or Vercel/Production change. Implementation/verification % `UNASSESSED` (denominator not established).
 
