@@ -626,3 +626,136 @@ PayPal·UGREEN 신규 유의미 근거 부족 NO_CHANGE (기존 연계 유지). 
 | WEB-01/DEV-06 기존 회귀·유지보수 감사 보강 | https://github.com/clipy-recorder/clipy · 2026-12-22 | 웹 제작사·SaaS QA | 타임스탬프·스크린샷·재현 절차·수정 후 비교 보고서 | 4만~12만원 (기준 추정 8만~24만원의 50%)/1~3일/중 | Apache-2.0, NOTICE 해당 여부·영상/음성·FFmpeg/모델 권리; 클라우드 업로드 제외 | 영상→재현 명세, 5개 합성 버그 검출/마스킹/네트워크 차단 |
 | DEV-02 기존 AI 개발환경 검수 보강 | https://github.com/benchflow-ai/awesome-evals · 2026-12-22 | AI 에이전트 개발팀·자동화 담당 | 10개 합성 평가 시나리오·채점표·실패 증거·개선 우선순위 | 5만~15만원 (기준 추정 10만~30만원의 50%)/2~4일/중상 | CC0 목록/주석; 연결 자료·코드·모델 라이선스 별도 | 단순 점수 대신 정답·오탐·평가자 편향·비용/재현성 기준, 실제 결과 미검증 |
 신규 SKU 0, 기존 후보 보강 3; 가격 및 기간 미실측, 50% 정책 적용 산술 제안, 상업권·시장성·수용조건 UNASSESSED. 기존 30개 마스터 보존, 69개 초기 원본 이력 보존 대상. 공개 원본 외 고객/비공개 코드 수집·공개 없음; 설치/유료 API 없음.
+
+
+## DAILY-2026-12-23 — 일간 TOP20 (KST)
+
+- 조사 시작 09:56 KST. 공식 https://github.com/trending?since=daily 직접 열기 Internal Error (원인 미확인); 공식 기본 URL https://github.com/trending 에서 Spoken Language Any / Date range Today 20개 실제 순서·표시 증가 확인. 영어 필터 검색 결과는 전체 순위에서 제외. 공식 페이지 자체 집계 시각 미표시; 개별 조회 종료 분 단위 미기록. 일/주/월 중 이번은 Today만.
+- 사실: 아래 20개 각각 README 앞부분·LICENSE 원문 일부·최근 커밋을 GitHub에서 조회. latest 릴리스 12/20 확인; 나머지 URL 접근 실패(릴리스 없음 단정 금지). 최근 커밋 조회는 default branch 결과, 릴리스 태그와 구분. 종속 라이선스/실행 NOT_RUN.
+
+| 공식 순위 | 원본 | 총 스타 | 표시 증가 | 기능/사례 | LICENSE | 최근 커밋 | latest 릴리스 |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/NVIDIA/NOCA | 8689 | +2518 | 격리된 PC 에이전트; 승인·실행 증거 | Apache-2.0 | ae9ed5d148dfca28a785139aa37b3e50e23b9c1e | v0.0.1 |
+| 2 | https://github.com/google/GNM | 8190 | +2312 | 3D 인체·얼굴 모델; 디지털 휴먼 | Apache-2.0 | 69a73d4e70c0daacdb2af9e71cc8e52260868781 | 미확인 |
+| 3 | https://github.com/deepseek-ai/3FS | 12118 | +568 | 분산 저장소; AI 학습 데이터 I/O | MIT | a17ef08a098acd5427c9179dbed7c3d82335e3f7 | 미확인 |
+| 4 | https://github.com/kalil0321/reverse-api-engineer | 7772 | +324 | 허가된 웹 API 분석·타입 클라이언트 연구 | MIT | 22e4f2d0e3f2bda5fc52a9c4e9c81bbb6a859ee1 | 미확인 |
+| 5 | https://github.com/google/skills | 26713 | +117 | Google 기술용 에이전트 지침 | Apache-2.0 | 800a8dc94c0853ddf23b9efd788eb95390b3f8e6 | 미확인 |
+| 6 | https://github.com/HKUDS/Vibe-Trading | 42401 | +838 | 금융 연구·백테스트 | MIT | 5dc5c03acc4b36211cf2fcf1e65fe936c71a6ade | v0.1.21 |
+| 7 | https://github.com/NVIDIA/garak | 12508 | +1025 | 허가된 LLM 안전성 평가 | Apache-2.0 | c4f36935c6420af192cd3668bb9b785e8284653d | v0.18.0 |
+| 8 | https://github.com/google-research/harness2 | 32411 | +510 | 에이전트 하네스 최적화 연구 | Apache-2.0 | 6868817518876de8fd170c6a8354daca273b6191 | 미확인 |
+| 9 | https://github.com/alibaba/open-code-review | 59977 | +63 | 정적 규칙+LLM 코드 검수·근거 | Apache-2.0 | b4f617a60f22ba6f158e41b7a3884681cac18ce0 | v1.15.0 (12/22 페이지 표시) |
+| 10 | https://github.com/openhackai/OpenHack | 4968 | +1089 | 허가된 소스 보안 평가 | AGPL-3.0 | 2789eadd8e41e8c15444a835f25f46a30a4cefe0 | 미확인 |
+| 11 | https://github.com/MengTo/Skills | 13143 | +920 | UI·게임·영상 디자인 스킬 | MIT | e822e1e038c94172ed35ecf986c81249795bb7a8 | bw |
+| 12 | https://github.com/1jehuang/jcode | 23735 | +338 | 병렬 코딩 에이전트 하네스 | MIT | 7a003ee15d2e1321b86cf6d5a63081d3ea98ec60 | v1.11.7 |
+| 13 | https://github.com/twbs/bootstrap | 175383 | +22 | 반응형 웹 UI 프레임워크 | MIT | bdf3be469541fe72d20264b6b2fdff07a8e80959 | v5.3.9 |
+| 14 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 167299 | +432 | 디자인 검색·접근성·UI 지침 | MIT | dfb47a4fd6861a50da10e1591ea78d74fe583e1b | v2.15.0 (8/13 페이지 표시) |
+| 15 | https://github.com/fastrepl/anarlog | 13251 | +802 | 로컬 우선 회의 기록 | MIT | 923e112778c20b9592e0fcc29cfd797c45183c20 | desktop_v2.0.20 |
+| 16 | https://github.com/earendil-works/pi | 128518 | +321 | LLM API·에이전트 루프·CLI | MIT | 975c2f272714b7676eb634510e4646b7b18d2aa5 | v1.11.0 |
+| 17 | https://github.com/Jakubantalik/transitions.dev | 7445 | +127 | CSS 모션·인터랙션 구현 | 혼합: 도구 MIT/전환 라이브러리 경쟁 재배포 제한 | 8c8f245403616eea5196c07d62f91f67522d5efd | 미확인 |
+| 18 | https://github.com/vitejs/vite | 84778 | +42 | 웹 개발 서버·번들링 | MIT | 9bf54fbb0d5b51cafc6032c589d466df2a3f1021 | v8.4.5 |
+| 19 | https://github.com/Leonxlnx/cinetic | 10417 | +1949 | 코드 기반 홍보 영상 | MIT | 3f7836b6b7b49f09c4b9768d8930b1ca8004164b | v3.0.0 |
+| 20 | https://github.com/hacksider/Deep-Live-Cam | 100631 | +417 | 얼굴 합성 연구; 초상권·동의 필수 | AGPL-3.0 | b8ecb07079e4659ba186cd1a1b47b483b2081b94 | 미확인 |
+
+### 외부 출처 (공식과 분리)
+A https://trending.ddewhurst.com/ : 12/23 09:00 KST(00:00 UTC) 기준, GitHub Trending/API 표시 증가 내림차순, 20개 +14,734. 공식과 동일 원자료라 독립 교차증거 아님.
+| 외부 A | 원본 | 총 스타 | 표시 증가 |
+|---:|---|---:|---:|
+| 1 | https://github.com/NVIDIA/NOCA | 8677 | +2518 |
+| 2 | https://github.com/google/GNM | 8187 | +2312 |
+| 3 | https://github.com/Leonxlnx/cinetic | 10414 | +1949 |
+| 4 | https://github.com/openhackai/OpenHack | 4964 | +1089 |
+| 5 | https://github.com/NVIDIA/garak | 12505 | +1025 |
+| 6 | https://github.com/MengTo/Skills | 13143 | +920 |
+| 7 | https://github.com/HKUDS/Vibe-Trading | 42397 | +838 |
+| 8 | https://github.com/fastrepl/anarlog | 13249 | +802 |
+| 9 | https://github.com/deepseek-ai/3FS | 12117 | +568 |
+| 10 | https://github.com/google-research/harness2 | 32405 | +510 |
+| 11 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 167298 | +432 |
+| 12 | https://github.com/hacksider/Deep-Live-Cam | 100630 | +417 |
+| 13 | https://github.com/1jehuang/jcode | 23735 | +338 |
+| 14 | https://github.com/kalil0321/reverse-api-engineer | 7767 | +324 |
+| 15 | https://github.com/earendil-works/pi | 128515 | +321 |
+| 16 | https://github.com/Jakubantalik/transitions.dev | 7444 | +127 |
+| 17 | https://github.com/google/skills | 26712 | +117 |
+| 18 | https://github.com/alibaba/open-code-review | 59976 | +63 |
+| 19 | https://github.com/vitejs/vite | 84777 | +42 |
+| 20 | https://github.com/twbs/bootstrap | 175383 | +22 |
+
+B https://trendrepo.dev/ : US Pacific 자정 이후 부분일 증가, Above pace 순; 최초 페이지 갱신 12/22 23:20 UTC=12/23 08:20 KST. 재조회 결과 순위·수치가 변했고 해당 재조회 갱신시각은 미확인; 아래는 재조회 발췌 단일 세트로 최초 수치와 합산하지 않음. 순위 22 transitions.dev 7445/+268, 24 zword 5249/+344, 27 open-code-review 59977/+204. B 비선정 원본 owner·개별 검증 NOT_RUN; 이름만 유지.
+| B 순위 | 이름 | 총 스타 | Today | Above pace |
+|---:|---|---:|---:|---:|
+| 1 | open-ui | 2682 | +2003 | +1541 |
+| 2 | blood | 3738 | +931 | +885 |
+| 3 | reverse-api-engineer | 7771 | +946 | +739 |
+| 4 | ps5-jailbreak | 723 | +723 | +723 |
+| 5 | Rxinns-video-museum | 882 | +720 | +644 |
+| 6 | crypto-notes | 578 | +578 | +578 |
+| 7 | wingsuit | 564 | +564 | +564 |
+| 8 | claude-lean | 507 | +494 | +494 |
+| 9 | Quasarr | 653 | +474 | +473 |
+| 10 | ui-ux-pro-max-skill | 167298 | +696 | +420 |
+| 11 | WinRust | 8864 | +849 | +409 |
+| 12 | dsh-uumit-remote | 919 | +370 | +369 |
+| 13 | GestaltX | 10440 | +347 | +321 |
+| 14 | webrouter | 249 | +1 | +298 |
+| 15 | AutoRAG | 6104 | +42 | +284 |
+| 16 | elnino | 287 | +280 | +278 |
+| 17 | Spiritual-Spell-Red-Teaming | 6091 | +268 | +250 |
+| 18 | skillblock | 250 | +243 | +242 |
+| 19 | winutil | 68818 | +303 | +234 |
+| 20 | ZDTaichu5.1-4B | 466 | +315 | +216 |
+
+C https://zhuikan.com/zh/ : 12/22 날짜 보드 요약, 독립 스냅샷 차분. 예정 02:00/14:00 UTC=11:00/23:00 KST, 실제 개별 시각 미표시. 12/22 직접 날짜 URL 접근 실패했으나 날짜별 요약 검색 결과 확인. 12/23 보드는 조사 시각과 스냅샷 귀속 불명확해 제외. 순위는 12/22 요약 표시 순서, 전체 상세 원본 검증 NOT_RUN.
+1. https://github.com/the-shop/mitnc +4321
+2. https://github.com/stablyai/orca +3355
+3. https://github.com/anthropics/rattle +3209
+4. https://github.com/google/GNM +2461
+5. https://github.com/walidboulanouar/freefall +2038
+6. https://github.com/Leonxlnx/cinetic +1977
+7. https://github.com/Ray-lea/Argus +1845
+8. https://github.com/jonathanmuller/NoModem +1684
+9. https://github.com/debpalash/VoiceStudio +1615
+10. https://github.com/twobirdsfly/Hentai-Park +1585
+추가 GitTrend https://gittrend.io/ 12/21 star velocity 보드(시각/타임존 미표시): #1 mitnc +6.8k, #2 open-skydive +3.8k, #3 NOCA +3.6k, #4 rattle +3.9k, #5 orca +3.1k; 과거 보드 참고만, 오늘 순위 아님.
+
+### 독립 발굴 — 7개 연구 후보 (공식 20 밖)
+GitHub 공개 repo 검색: created:>=2026-11-23 stars:>=100 sort:stars-desc 및 coding agent/MCP/code graph reverse engineering/n8n workflow/visual regression UI/testing security/local LLM/data automation 각각 최근30일 검색; 검색 결과 축약 메타데이터에는 생성일·스타수 미제공, 웹 검색 및 개별 README/라이선스/commit 병행. 최근 중요 릴리스는 공식 목록과 별도 분석. 분야별 웹 검색도 수행(게임 재구현 포함). 일부 후보 정확 생성일·증가량 미확인. 기간 증가 추정 금지. 확인 기준 12/23 오전 KST, 정확 후보별 분 시각 미기록. B 수치는 위 재조회 기준. 7개 모두 latest 릴리스 URL 접근 실패, GameFrame LICENSE 404. 나머지 LICENSE 원문 일부 확인. 설치/실행/비용/속도 UNMEASURED.
+| 중요도 | 원본 | 생성 정보 | 스타 총수/기간 증가 | LICENSE | 최근 커밋 | 기능·환경·최소 비교시험 |
+|---:|---|---|---|---|---|---|
+| 1 | https://github.com/sai2fast/zword | 15일령(B) | 5249 / B +344 (#24, 7d +2138) | Apache-2.0 | 9c1c018516588125ae42fa8869b19bb490ae880b | Rust CLI·MCP, Windows 지원 표기; 허가된 바이너리의 분석 증거·complete/partial 상태. REA_WEB과 비교; 실제 속도 저자 주장만. 자체 합성 바이너리 5개로 함수·참조·정확도/시간/RAM 비교. |
+| 2 | https://github.com/MorMar7/marrow-rea-studio | 정확 생성일 미확인; 최근30일 검색 반환 | 미확인 / 미확인 | MIT | cb16ff9e68af46de93a24e93e32e22a21a2aaa61 | REA 6.8.0 기반 GUI, 229 도구(README 주장), 자체 분석 엔진 아님. Windows 지원 표기, REA 별도 설치·권리 필요. REA_WEB 직접 경쟁/보완 비교; 독립 REA 엔진 권리 별도. 자체 예제 5개로 표시·오류·근거 비교. |
+| 3 | https://github.com/chen9965/skillblock | 5일령(B) | 250 / B +243 (#18) | MIT | 58bbed975d1fc50819ddf9be045de63ab7d68cdb | 스킬 숨은 광고·강제 추천·추천인 링크를 파일/행 단위로 찾는 에이전트 스킬. 별도 API 키 없음, 기존 모델 비용은 발생 가능. HAE·SOVIA·IAE_dev 공급망 검사 보완. 합성 스킬 10개에 광고/정상 인용/간접 참조를 섞어 오탐·미탐·원본불변 확인. |
+| 4 | https://github.com/JacobTheJacobs/claude-lean | 40일령(B), 기존 프로젝트 | 507 / B +494 (#8) | MIT | 7b0bc8b271009633d016505c821660b536a19b14 | Claude Code 전용 배경 요청·중복 메타데이터 절감; npm/Node 환경. 저자 자체 SWE-bench 33개 중 20개 성공 동일·비용 약20% 감소/시간24% 감소, 단일 예시 53% 토큰 감소. Codex에 직접 적용 불가, 설정 수정/외부 CLI/약관 검증 전 HOLD. 합성 동일 작업 10개 비교. |
+| 5 | https://github.com/openai/mcpfs | 2026-12-01 22:52 UTC (12/02 07:52 KST) | 4194 (GitHub API) / 미확인 | Apache-2.0 | 48b359f59fb58b7d679594d42dadaa205fd2e62c | Linux FUSE/virtio-fs, Rust·C compiler/OpenSSL. MCP 자원/스킬을 파일로 표현하고 도구를 명령 형태로 제공; read-only 마운트가 도구 실행의 무해함을 보장하지 않음. HAE·LA 설계만 비교, Windows/VM 금지로 설치 HOLD. |
+| 6 | https://github.com/Sir3x/zero-llm-n8n-workflows | 정확 생성일 미확인; 12/14 공개 소개 | 미확인 / 미확인 | MIT (템플릿) | 04d41de22299d10431eb48f980b454393bd2dbff | 결정론적 PDF·금액 대사·데이터 워크플로 9개 README 표시; Apify 유료 이벤트 엔진/상용 Docker 패키지 별도. 무료 로컬 구현 아이디어만 연구, 호출/설치 HOLD. 합성 청구서 20개로 금액·누락·중복 검증. |
+| 7 | https://github.com/tanepiper/game-frame | 생성일 미확인 | 미확인 / 미확인 | LICENSE 조회 404 미확인 | c30e3fc95c748a8ec44e3989faafc4220895cbab | 게임 원본과 비교하는 재구현 검증 프레임워크; Ghidra/REA/Unicorn/DOSBox-X/86Box 등 요구, Bash·VM 제약. 권리 보유 자체 게임만 설계 참고, 재배포/설치 HOLD. |
+
+### 중요 변화 및 분석
+- OpenCodeReview v1.15.0 (12/22): https://github.com/alibaba/open-code-review/releases/tag/v1.15.0 코드 검색 세 라운드 후 근거 재평가·CI 수정, Windows/Codex 지원 표기. 현재 P2 독립 감사 대체 아님. 기존 원장에 있던 원본이므로 새 repo로 중복 추가하지 않음.
+- UI UX Pro Max v2.15.0: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0 기존 8/13 표시 릴리스, 90개 검색 관련성 평가·출처/접근성 가이드(저자 자체 테스트). 오늘 신규 릴리스 아님. Transitions.dev README의 reduced-motion 및 무료/Pro 구분, LICENSE의 경쟁 재배포 제한 확인. 디자인 실기기 품질은 NOT_RUN.
+- Zword·Marrow·SkillBlock TOP3: 권리 보유 합성 파일 비교/GUI 근거 표시 비교/읽기 전용 공급망 스킬 시험 우선. Zword 벤치마크는 저자 주장, 검증 전 우열·절감 수치 미확정. Claude Lean은 Claude 전용; Codex 한도 절감으로 외삽 금지. 현재 Windows 11/16GB/4GB VRAM에서 문서·경량 분석은 비교 가능성 추정, Linux/VM/Docker 의존 후보 HOLD.
+
+### 기존 프로젝트 연계 (분석, 모두 도입 미승인)
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| REA_WEB·FFAX | https://github.com/Jakubantalik/transitions.dev | 전환·로딩·성공/오류 피드백·reduced-motion | 무료 허용 범위에서 자체 UI 비교, 경쟁 라이브러리 재배포 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·HAE | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 제품별 디자인 시스템·접근성·검색 기준 | 기존 레퍼런스 잠금/시각 회귀와 결합 연구 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/sai2fast/zword | 허가된 합성 바이너리 분석 결과와 원본 근거 대응 | 기존 REA와 비교시험; 재배포 권리·실행 검증 전 도입 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/MorMar7/marrow-rea-studio | REA GUI, 도구 선택·오류/근거 표시 UX 비교 | 직접 경쟁·보완 검토; 별도 REA 권리 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/chen9965/skillblock | 외부 스킬의 광고·간접 참조·공급망 지침 증거 감사 | 읽기 전용 합성 검사 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/alibaba/open-code-review | 12/22 v1.15.0 근거 재평가 및 규칙+LLM 검수 | 기존 P2·독립 감사 보완만; 외부 모델/CI 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/JacobTheJacobs/claude-lean | 불필요한 배경 요청·메타데이터 계측 방법 | Claude 전용, Codex 설정 적용 금지; 비용/약관 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/openai/mcpfs | MCP 자원·도구 표현 및 승인 경계 비교 | Linux/VM 제약 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| DBVORA·KIC·candle_scraper·PayPal | https://github.com/Sir3x/zero-llm-n8n-workflows | 결정론적 청구서 대사·데이터 검증 및 예외 라우팅 | 자체 합성 데이터 설계만; 유료 엔진·실거래 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/tanepiper/game-frame | 자체 게임 기능 동등성·코어/프레임 계약 연구 | 라이선스 미확인 및 VM 제약 HOLD | README·commit 확인; LICENSE 미확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/earendil-works/pi | 에이전트 루프·컨텍스트·CLI 확장 경계 | 기존 제품 직접 대체 아님; 문서 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | 자체 API 계약·타입 클라이언트 비교 | 허가된 자체 샘플만, 접근통제 우회·제3자 수집 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+UGREEN 신규 유의미 근거 부족 NO_CHANGE. 중앙 정본 HEAD 647c720a762d2f8b6f9cc933bd3e02fe9e6732a0 읽기 전용 확인, AGENTS/STATUS 앞부분, §0J/§0E 및 상품 마스터 읽기. 개별 제품 최신 HEAD/원본 코드 비교 NOT_RUN. [전체 연계 원장](../TECH_PROJECT_LINKAGE.md).
+
+### 독립 상품 TOP3 (제안, 기존 후보 보강)
+| 기존 후보 보강 | 원본·관찰일 | 고객 | 납품물 | 가격·기간·난이도 추정 | 권리·위험 | 차별화·필수 검증 |
+|---|---|---|---|---|---|---|
+| WEB-04 기존 UI 디자인 품질 감사 보강 | https://github.com/Jakubantalik/transitions.dev · 2026-12-23 | 소형 SaaS·웹 제작사 | 자체 UI 3~5개 인터랙션 수정안·전후 영상·접근성 검사 | 4만~15만원 / 1~3일 / 중 | 도구 MIT, 라이브러리 상용 제품 사용 가능 표기; 경쟁 라이브러리 재배포 제한·Pro 접근 별도 | reduced-motion·키보드·모바일·FPS/회귀, 자산 권리; 무료 범위만 |
+| DEV-02 기존 AI 개발 스킬 감사 보강 | https://github.com/chen9965/skillblock · 2026-12-23 | AI 개발팀·프리랜서 | 스킬 10개 읽기 전용 감사·파일/행 증거·수정 제안 | 2.5만~12.5만원 / 1~2일 / 중 | MIT, 원본 스킬 권리·모델 비용/구독 약관 별도 | 광고와 정상 인용 구별, 간접 참조·오탐·미탐·원본 불변 |
+| DEV-01/DEV-03 기존 코드 감사·구조 지도 보강 | https://github.com/sai2fast/zword · 2026-12-23 | 자체 소프트웨어 유지보수팀 | 허가된 자체 바이너리 기능/의존성 지도·불확실성 및 근거 보고서 | 5만~20만원 / 2~4일 / 상 | Apache-2.0, NOTICE 해당 여부·분석 대상 권리·영업비밀·계약 조건; 제3자 무단 분석 제외 | 정답 있는 자체 바이너리 5개로 함수/참조/근거 정확도·RAM, 미확인 부분 표기 |
+가격은 추정 기준 범위에 50% 정책 적용, 시장·기간·실행·상업권 미검증. 기존 후보 3개 기능 보강, 신규 SKU 0. 상품화 게이트 UNASSESSED. 기존 마스터/조사 이력 유지. 설치·실행·유료 API·제품 코드·CI·권한·배포 변경·고객 원본 전송 없음. 신규 원본 URL 14개 색인 후보. 저장 여부는 실제 commit 및 readback에서 확인.
