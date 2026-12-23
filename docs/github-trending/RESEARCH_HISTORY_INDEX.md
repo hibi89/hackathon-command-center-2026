@@ -389,3 +389,23 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/ssesweb/local-mcp | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit a8c8155ae35a440de073d99b46e53d6591eb35e8 확인; release v0.3.0 12/19 KST; 실행 NOT_RUN |
 | https://github.com/ndragun92/gamedev-craft | 2026-12-22 | README·LICENSE 원문 일부 (MIT)·최근 commit 81f8576c1e7e24d97fc2ea39621a369d3888f760 확인; release 404 미확인; 실행 NOT_RUN |
 | https://github.com/facebookresearch/agentbox | 2026-12-22 | README·LICENSE 원문 일부 (Apache-2.0)·최근 commit 6bb42d8b43aeb9d45ba350c42ed18cdd6271635d 확인; release v0.0.0 11/25 KST; 실행 NOT_RUN |
+
+
+## 2026-12-23 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/kalil0321/reverse-api-engineer | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit 22e4f2d0e3f2bda5fc52a9c4e9c81bbb6a859ee1; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/twbs/bootstrap | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit bdf3be469541fe72d20264b6b2fdff07a8e80959; latest 릴리스 v5.3.9; 실행 NOT_RUN |
+| https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit dfb47a4fd6861a50da10e1591ea78d74fe583e1b; latest 릴리스 v2.15.0 (8/13 페이지 표시); 실행 NOT_RUN |
+| https://github.com/earendil-works/pi | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit 975c2f272714b7676eb634510e4646b7b18d2aa5; latest 릴리스 v1.11.0; 실행 NOT_RUN |
+| https://github.com/Jakubantalik/transitions.dev | 2026-12-23 | README 일부·LICENSE 원문 일부 혼합: 도구 MIT/전환 라이브러리 경쟁 재배포 제한·최근 commit 8c8f245403616eea5196c07d62f91f67522d5efd; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/vitejs/vite | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit 9bf54fbb0d5b51cafc6032c589d466df2a3f1021; latest 릴리스 v8.4.5; 실행 NOT_RUN |
+| https://github.com/hacksider/Deep-Live-Cam | 2026-12-23 | README 일부·LICENSE 원문 일부 AGPL-3.0·최근 commit b8ecb07079e4659ba186cd1a1b47b483b2081b94; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/sai2fast/zword | 2026-12-23 | README 일부·LICENSE 원문 일부 Apache-2.0·최근 commit 9c1c018516588125ae42fa8869b19bb490ae880b; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/MorMar7/marrow-rea-studio | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit cb16ff9e68af46de93a24e93e32e22a21a2aaa61; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/chen9965/skillblock | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit 58bbed975d1fc50819ddf9be045de63ab7d68cdb; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/JacobTheJacobs/claude-lean | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT·최근 commit 7b0bc8b271009633d016505c821660b536a19b14; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/openai/mcpfs | 2026-12-23 | README 일부·LICENSE 원문 일부 Apache-2.0·최근 commit 48b359f59fb58b7d679594d42dadaa205fd2e62c; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/Sir3x/zero-llm-n8n-workflows | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT (템플릿)·최근 commit 04d41de22299d10431eb48f980b454393bd2dbff; latest 릴리스 미확인; 실행 NOT_RUN |
+| https://github.com/tanepiper/game-frame | 2026-12-23 | README 일부·LICENSE 404 미확인·최근 commit c30e3fc95c748a8ec44e3989faafc4220895cbab; latest 릴리스 미확인; 실행 NOT_RUN |
