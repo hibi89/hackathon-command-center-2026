@@ -247,3 +247,23 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·IAE_dev | https://github.com/n8n-io/n8n | 12/21 v2.50.17 실행 데이터 스트리밍·자격증명 편집 보호 | 문서 비교; fair-code 상용 호스팅 HOLD | README·LICENSE 원문 일부·최근 commit 확인; 제품 최신 코드/Windows 실행 NOT_RUN |
 
 신규 연계 제안 11행; 제품 원본 비교/실행/도입/판매 NOT_RUN. PayPal·UGREEN NO_CHANGE.
+
+
+## 2026-12-23
+
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| REA_WEB·FFAX | https://github.com/Jakubantalik/transitions.dev | 전환·로딩·성공/오류 피드백·reduced-motion | 무료 허용 범위에서 자체 UI 비교, 경쟁 라이브러리 재배포 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX·HAE | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 제품별 디자인 시스템·접근성·검색 기준 | 기존 레퍼런스 잠금/시각 회귀와 결합 연구 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/sai2fast/zword | 허가된 합성 바이너리 분석 결과와 원본 근거 대응 | 기존 REA와 비교시험; 재배포 권리·실행 검증 전 도입 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/MorMar7/marrow-rea-studio | REA GUI, 도구 선택·오류/근거 표시 UX 비교 | 직접 경쟁·보완 검토; 별도 REA 권리 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/chen9965/skillblock | 외부 스킬의 광고·간접 참조·공급망 지침 증거 감사 | 읽기 전용 합성 검사 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/alibaba/open-code-review | 12/22 v1.15.0 근거 재평가 및 규칙+LLM 검수 | 기존 P2·독립 감사 보완만; 외부 모델/CI 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/JacobTheJacobs/claude-lean | 불필요한 배경 요청·메타데이터 계측 방법 | Claude 전용, Codex 설정 적용 금지; 비용/약관 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/openai/mcpfs | MCP 자원·도구 표현 및 승인 경계 비교 | Linux/VM 제약 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| DBVORA·KIC·candle_scraper·PayPal | https://github.com/Sir3x/zero-llm-n8n-workflows | 결정론적 청구서 대사·데이터 검증 및 예외 라우팅 | 자체 합성 데이터 설계만; 유료 엔진·실거래 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·IAE_dev | https://github.com/tanepiper/game-frame | 자체 게임 기능 동등성·코어/프레임 계약 연구 | 라이선스 미확인 및 VM 제약 HOLD | README·commit 확인; LICENSE 미확인; 제품 코드/Windows 실행 NOT_RUN |
+| HAE·IAE_dev | https://github.com/earendil-works/pi | 에이전트 루프·컨텍스트·CLI 확장 경계 | 기존 제품 직접 대체 아님; 문서 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+| REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | 자체 API 계약·타입 클라이언트 비교 | 허가된 자체 샘플만, 접근통제 우회·제3자 수집 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
+
+신규 연계 제안 12행; UGREEN NO_CHANGE. 제품 실행·도입·판매 NOT_RUN.
