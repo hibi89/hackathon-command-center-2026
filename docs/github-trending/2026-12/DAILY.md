@@ -759,3 +759,145 @@ UGREEN 신규 유의미 근거 부족 NO_CHANGE. 중앙 정본 HEAD 647c720a762d
 | DEV-02 기존 AI 개발 스킬 감사 보강 | https://github.com/chen9965/skillblock · 2026-12-23 | AI 개발팀·프리랜서 | 스킬 10개 읽기 전용 감사·파일/행 증거·수정 제안 | 2.5만~12.5만원 / 1~2일 / 중 | MIT, 원본 스킬 권리·모델 비용/구독 약관 별도 | 광고와 정상 인용 구별, 간접 참조·오탐·미탐·원본 불변 |
 | DEV-01/DEV-03 기존 코드 감사·구조 지도 보강 | https://github.com/sai2fast/zword · 2026-12-23 | 자체 소프트웨어 유지보수팀 | 허가된 자체 바이너리 기능/의존성 지도·불확실성 및 근거 보고서 | 5만~20만원 / 2~4일 / 상 | Apache-2.0, NOTICE 해당 여부·분석 대상 권리·영업비밀·계약 조건; 제3자 무단 분석 제외 | 정답 있는 자체 바이너리 5개로 함수/참조/근거 정확도·RAM, 미확인 부분 표기 |
 가격은 추정 기준 범위에 50% 정책 적용, 시장·기간·실행·상업권 미검증. 기존 후보 3개 기능 보강, 신규 SKU 0. 상품화 게이트 UNASSESSED. 기존 마스터/조사 이력 유지. 설치·실행·유료 API·제품 코드·CI·권한·배포 변경·고객 원본 전송 없음. 신규 원본 URL 14개 색인 후보. 저장 여부는 실제 commit 및 readback에서 확인.
+
+
+## 2026-12-24 — DAILY-2026-12-24 (10:04 KST 시작)
+
+### 사실: 공식 TOP20
+공식 https://github.com/trending Today/Spoken Language Any 열람 성공, 표시 순서 유지. 갱신시각 미표시; 열람은 10시대 KST, 별도 24h 증가 재계산 아님. 전일과 동일 20개 이름/순서, 표시 수치 변동. 20개 README·LICENSE 앞부분·기본 브랜치 최신 commit 개별 조회. release/latest 성공 13/20, 7개 접근 실패(릴리스 부재로 단정 금지).
+
+| 순위 | 원본 | 총 스타 | Today 표시 | 핵심/사례 | LICENSE 일부 | HEAD | latest release |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/NVIDIA/NOCA | 11013 | +2976 | 격리 PC 에이전트/승인형 업무 | Apache-2.0 | 0807956d52a0da2664259973ceb5d1e9122dd00f | v0.0.2 |
+| 2 | https://github.com/google/GNM | 8927 | +1059 | 3D 인체 모델/디지털 휴먼 | Apache-2.0 | 69a73d4e70c0daacdb2af9e71cc8e52260868781 | 미확인 |
+| 3 | https://github.com/deepseek-ai/3FS | 12520 | +494 | 분산 파일시스템/학습 저장 | MIT | 721c286b1c0ae99b7d2540bf40e2f954514ea707 | 미확인 |
+| 4 | https://github.com/kalil0321/reverse-api-engineer | 8473 | +851 | 허가된 자체 API 계약 분석 | MIT | 2fdabfae9fa7bd3ac85d8f502f8a91ac22ffc639 | v0.19.0 |
+| 5 | https://github.com/google/skills | 27130 | +430 | Google 개발 스킬/업무 가이드 | Apache-2.0 | 1b23be6297ecd234c1c6844b7222c5c2239a0c98 | 미확인 |
+| 6 | https://github.com/HKUDS/Vibe-Trading | 43099 | +744 | 금융 연구/합성 백테스트 | MIT | 3177e156e4914069669779e0734396a993195b30 | v0.1.21 |
+| 7 | https://github.com/NVIDIA/garak | 12889 | +508 | LLM 안전성 회귀 평가 | Apache-2.0 | c4f36935c6420af192cd3668bb9b785e8284653d | v0.18.0 |
+| 8 | https://github.com/google-research/harness2 | 33013 | +839 | 에이전트 하네스 최적화 연구 | Apache-2.0 | 6868817518876de8fd170c6a8354daca273b6191 | 미확인 |
+| 9 | https://github.com/alibaba/open-code-review | 60322 | +419 | 정적 규칙+AI 코드 리뷰 | Apache-2.0 | a5f10efa1469f3e59fde8b6326e674a8eafb448c | v1.15.1 |
+| 10 | https://github.com/openhackai/OpenHack | 5713 | +821 | 허가된 보안 평가 | AGPL-3.0 | b969e92ef10d85e7d09cd8c68bdb72fb4bdd1176 | 미확인 |
+| 11 | https://github.com/MengTo/Skills | 13642 | +571 | UI·영상·게임 디자인 스킬 | MIT | e822e1e038c94172ed35ecf986c81249795bb7a8 | bw |
+| 12 | https://github.com/1jehuang/jcode | 23948 | +269 | Rust 코딩 에이전트 작업 관리 | MIT | bc4569032bb730eb4f8263c5a40954bb4c1a8233 | v1.11.7 |
+| 13 | https://github.com/twbs/bootstrap | 175640 | +310 | 반응형 웹 UI | MIT | 47b59d6a50f7a8623a2c7abf479cd343f52bf99c | v5.3.9 |
+| 14 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 168430 | +1255 | 디자인 시스템·접근성 가이드 | MIT | 96cb393334889490f551333ebbc0257852df712e | v2.15.0 |
+| 15 | https://github.com/fastrepl/anarlog | 13777 | +648 | 로컬 회의록·전사 | MIT | 9bbb7ab19c379b246b253877747171ed287dec34 | desktop_v2.0.21 |
+| 16 | https://github.com/earendil-works/pi | 128932 | +534 | 에이전트 SDK/CLI | MIT | a6f957f279b5ae6285b0e72070719d962ba17c20 | v1.11.0 |
+| 17 | https://github.com/Jakubantalik/transitions.dev | 7874 | +495 | CSS UI 모션 | 혼합: 도구 MIT, 경쟁 라이브러리 재배포 제한 | b5a62e101c4dab56a63be5fd7839378131ebbeb7 | 미확인 |
+| 18 | https://github.com/vitejs/vite | 85020 | +291 | 웹 개발·빌드 | MIT | 46e06b19a2c4052e51b7a40f60644c0a1e2eccda | v8.4.5 |
+| 19 | https://github.com/Leonxlnx/cinetic | 11506 | +1287 | 제품 홍보 영상 제작 | MIT | 3f7836b6b7b49f09c4b9768d8930b1ca8004164b | v3.0.0 |
+| 20 | https://github.com/hacksider/Deep-Live-Cam | 101456 | +858 | 동의 기반 얼굴 합성 연구 | AGPL-3.0 | b8ecb07079e4659ba186cd1a1b47b483b2081b94 | 미확인 |
+
+### 외부 출처 분리
+A https://trending.ddewhurst.com/ 12/24 09:00 KST, 표시 증가순 23개; 사이트 헤더 +7233, 합산 재계산하지 않음. GitHub Trending/API 원자료라 독립 증거 아님. 공식 페이지와 다른 표본/시각.
+| 외부 순위 | 원본 | Today |
+| --- | --- | --- |
+| 1 | https://github.com/NVIDIA/NOCA | +2957 |
+| 2 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1249 |
+| 3 | https://github.com/kalil0321/reverse-api-engineer | +851 |
+| 4 | https://github.com/ruvnet/RuView | +649 |
+| 5 | https://github.com/earendil-works/pi | +526 |
+| 6 | https://github.com/alibaba/open-code-review | +414 |
+| 7 | https://github.com/mrdoob/three.js | +150 |
+| 8 | https://github.com/n8n-io/n8n | +139 |
+| 9 | https://github.com/vllm-project/vllm | +55 |
+| 10 | https://github.com/golang/go | +45 |
+| 11 | https://github.com/pydantic/pydantic | +34 |
+| 12 | https://github.com/appwrite/appwrite | +34 |
+| 13 | https://github.com/sveltejs/svelte | +24 |
+| 14 | https://github.com/keycloak/keycloak | +23 |
+| 15 | https://github.com/apache/kafka | +17 |
+| 16 | https://github.com/electron/electron | +17 |
+| 17 | https://github.com/mlflow/mlflow | +14 |
+| 18 | https://github.com/gohugoio/hugo | +14 |
+| 19 | https://github.com/mongodb/mongo | +7 |
+| 20 | https://github.com/dmlc/xgboost | +5 |
+| 21 | https://github.com/eslint/eslint | +4 |
+| 22 | https://github.com/evanw/esbuild | +4 |
+| 23 | https://github.com/solidjs/solid | +1 |
+
+B https://trendrepo.dev/ 12/24 09:20 KST, 미국 Pacific 자정 이후 부분일, Above pace 정렬. 이름만 확인한 후보 원본/권리는 NOT_RUN, 동명이인 URL 임의 지정 금지.
+| 외부 순위 | 표시명 | 총 스타 | Today | Above pace |
+| --- | --- | --- | --- | --- |
+| 1 | elio | 1603 | +1485 | +1485 |
+| 2 | skyfall | 1853 | +1400 | +1186 |
+| 3 | WinRust | 11450 | +2019 | +1055 |
+| 4 | blood | 7342 | +2439 | +1013 |
+| 5 | tailremote | 15095 | +1347 | +949 |
+| 6 | lossless-scaling | 672 | +672 | +672 |
+| 7 | forge-neo-remi | 4672 | +656 | +659 |
+| 8 | Harmonic-Reasoning | 437 | +434 | +432 |
+| 9 | usb-rea | 1405 | +549 | +382 |
+| 10 | Rustyrar | 493 | +420 | +381 |
+| 11 | Last-Drop | 383 | +382 | +381 |
+| 12 | inferrax | 338 | +337 | +336 |
+| 13 | sandbox-runtime | 7989 | +339 | +327 |
+| 14 | open-remote | 881 | +545 | +316 |
+| 15 | open-intelligent-ui | 1149 | +329 | +303 |
+| 16 | slopsans | 417 | +335 | +279 |
+| 17 | aidlc-workflows | 7058 | +286 | +221 |
+| 18 | hacker-news-undocumented | 4119 | +233 | +217 |
+| 19 | imsg | 215 | +215 | +215 |
+| 20 | demolab | 8607 | +264 | +206 |
+
+C https://zhuikan.com/b/daily/2026-12-23 독립 일간 스냅샷 차분, 예정 UTC 02/14 (KST 11/23시), 정확 보드 적용 시각 미표시. 아래 확인한 19개; 12/24 보드는 시각 귀속 불확실 제외. 서로 다른 지표 합산 금지.
+| 외부 순위 | 원본 | 표시 증가 |
+| --- | --- | --- |
+| 1 | https://github.com/stablyai/orca | +4403 |
+| 2 | https://github.com/NVIDIA/NOCA | +2876 |
+| 3 | https://github.com/the-shop/mitnc | +2034 |
+| 4 | https://github.com/ruvnet/RuView | +1812 |
+| 5 | https://github.com/Ray-lea/Argus | +1642 |
+| 6 | https://github.com/walidboulanouar/freefall | +1640 |
+| 7 | https://github.com/ccch1mneyyy/dsh-Go | +1524 |
+| 8 | https://github.com/HuhDept/WinRust | +1444 |
+| 9 | https://github.com/anthropics/rattle | +1326 |
+| 10 | https://github.com/Leonxlnx/cinetic | +1322 |
+| 11 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1304 |
+| 12 | https://github.com/Koimsurai/Arke | +1169 |
+| 13 | https://github.com/google/GNM | +1144 |
+| 14 | https://github.com/gelenmedya/rustyfiles | +1139 |
+| 15 | https://github.com/BaaRai/ARTEX | +1054 |
+| 16 | https://github.com/morluto/rea | +1035 |
+| 17 | https://github.com/pingdotgg/t3code | +989 |
+| 18 | https://github.com/PopostAI/popost | +935 |
+| 19 | https://github.com/hacksider/Deep-Live-Cam | +932 |
+
+### 독립 기술 발굴 (공식 TOP20 밖)
+최근 30일 생성 GitHub 검색: AI coding agent, MCP agent, reverse engineering code graph, n8n workflow, visual regression UI, test automation security, local LLM, data automation; 추가 codegraph, visual regression, agent evals, MCP, workflow automation, UI design, local inference. 복합 코드그래프/UI 회귀/테스트 보안 검색 일부 0건; 별도 web 키워드 및 n8n release 검색 수행, 불완전한 검색 결과는 성장/생성 확정 아님. 10시대 KST 조회(후보별 분 미기록), 모든 실제 실행/절감 UNMEASURED/NOT_RUN.
+| 우선 | 원본 | 스타/증가 출처 | 생성/릴리스 | HEAD | LICENSE | 기능/환경/최소 비교 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/PostHog/tastelab | 776 (GitHub 표시), 증가 미확인 | 정확 생성일 미확인; 최근 30일 검색 결과; v0.2.1 (12/21 페이지 표시) | 5a83a91710c380f80beda410a48583f079bc51c1 | LICENSE/MD/TXT 404 | 로컬 MCP 브라우저에서 UI 선택·문구 수정·주석·스케치, Windows x64 표기; 승인 단계 보완. 권리 미확인 설치/재배포 HOLD; 자체 시안 3→2 및 피드백 회수 시험 설계 |
+| 2 | https://github.com/future-agi/omega | 2985 (GitHub API), 증가 미확인 | 12/10 16:24 KST 생성; latest 접근 실패 | 7a8d395b9aba9d19bbd08053443070005428153a | Apache-2.0 원문 일부 | Node 22.18+, TS/Python client; 장기 작업, 승인, 테스트/평가, 체크포인트. 기존 개발 검수 보완; 유료 모델/컨테이너 제외; 합성 작업 5개 도구 순서·중단·재개·실패 비교 |
+| 3 | https://github.com/21ar/open-ui | 약 3600 (GitHub), 증가 미확인 | 정확 생성일 미확인; 최근 30일 검색 결과; latest 접근 실패 | e12565d59c7d980fa5bb6c4682a8d550dbc22db5 | LICENSE/MD 404 | README 2400+ 인터랙션/500+ 앱 주장; DESIGN.md 참조; 문서 열람 GPU 불필요. 원본 영상/브랜드/자산 재사용 금지; 자체 UI 3개 터치·키보드·reduced-motion 시험 |
+| 4 | https://github.com/PopostAI/popost | 약 9900 (GitHub), 12/23 Rank Radar +935 (그 시점 총 9269) | 생성일 미확인; readme-media-20261214 (미디어 자료 릴리스) | a5118600c3602be5c5a59d7e421425f27c8c60f1 | Apache-2.0 기반 추가 제한 원문 확인 | Node ^20.19 또는 >=22.12; 자체 미디어·편집/출력, 모델/서비스 유료 가능; 자체 조직 내 유료 고객 작업 및 결과물 판매 허용, 소프트웨어 판매/외부 호스팅/상업 파생 배포는 별도 서면 허가; 타사 콘텐츠 복제 금지. 자체 영상 3개 편집·출력 비교, 외부 서비스 HOLD |
+
+근거: 각 원본 README/LICENSE/commit, https://api.github.com/repos/future-agi/omega ; https://github.com/PostHog/tastelab/releases/tag/v0.2.1 ; https://github.com/PopostAI/popost/releases/tag/readme-media-20261214 . Popost은 호스팅·소프트웨어 판매 제한, 결과물 권리와 분리. 설치 및 자산 복제 금지.
+### 변경된 릴리스
+- https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2 : SBOM/Windows 추출·스크린샷 좌표 개선, Codex 샌드박스 Docker 로컬 이미지 필요.
+- https://github.com/alibaba/open-code-review/releases/tag/v1.15.1 : 도구 호출 상한 수정·설정 오류 세션 해제·OTEL metrics none 존중·근거 수집 이후 불필요 탐색 감소. 실제 정보유출/토큰 절감 미검증.
+- https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.21 : 12/23 새 릴리스, 상세 변경 미확인.
+- https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.19.0 : 격리 실행/API 계약 연구, 제3자 무단 접근 금지.
+- https://github.com/n8n-io/n8n/releases : 12/23 stable 3.7.5, v2.50.19, 3.8.1 pre-release 분리; 하위 워크플로 실행 데이터/자격증명 수정. fair-code/Enterprise 제한.
+### 분석: 기존 프로젝트 연계
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| REA_WEB·FFAX | https://github.com/PostHog/tastelab | 사용자 선택 및 문구·주석 피드백을 구현 전 수집 | 승인 잠금 보완 연구; 권리 HOLD | README·commit 확인, LICENSE 미확인; 제품/Windows NOT_RUN |
+| HAE·SOVIA·IAE_dev·MLA·EAI | https://github.com/future-agi/omega | 장기 작업 체크포인트·승인·평가·실패 재개 | 기존 검수 절차와 비교; 설치/유료 호출 금지 | README·LICENSE 일부·commit 확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX | https://github.com/21ar/open-ui | 실제 인터랙션의 일반 패턴과 DESIGN.md 비교 | 자체 UI 구현만; 자산 재사용 권리 HOLD | README·commit 확인, LICENSE 미확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX | https://github.com/PopostAI/popost | 권리 보유 영상·이미지의 편집 가능한 제작 흐름 | Cinetic 비교, 엔진 판매/호스팅 HOLD | README·LICENSE·commit 확인; 제품/Windows NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/NVIDIA/NOCA | v0.0.2 SBOM 및 스크린샷/좌표·격리 개선 | 문서 비교, Docker/VM 제약 HOLD | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/alibaba/open-code-review | v1.15.1 도구 호출 상한·세션 해제·텔레메트리 설정 | 검수 보완, 독립 감사 대체 금지 | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·IAE_dev·DBVORA·PayPal | https://github.com/n8n-io/n8n | 12/23 v3.7.5/2.50.19 하위 워크플로 실행 데이터 및 자격증명 처리 | 합성 데이터 문서 비교; 상용 호스팅·실거래 HOLD | README·LICENSE.md 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | v0.19.0 격리 실행과 API 계약 경계 연구 | 자체 허가된 테스트만 | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+
+KIC·UGREEN·candle_scraper 신규 직접 근거 부족 NO_CHANGE. 중앙 정본 HEAD f80b36e21b079e7993ab5d995ee7a87a26658a5f, AGENTS/STATUS 앞부분·§0J/§0E 및 30개 상품 마스터 확인. 개별 제품 최신 코드 비교 NOT_RUN. [전체 연계 원장](../TECH_PROJECT_LINKAGE.md).
+### 제안: 독립 상품 TOP3
+| 기존 후보 | 원본·관찰일 | 고객 | 납품물 | 가격·기간·난이도 추정 | 권리·위험 | 차별화·검증 |
+| --- | --- | --- | --- | --- | --- | --- |
+| WEB-04 보강 | https://github.com/PostHog/tastelab · 2026-12-24 | 소형 SaaS·웹 제작사 | 자체 UI 시안 3→2, 선택/피드백 기록, 접근성 명세 | 4만~15만원 / 1~3일 / 중 | LICENSE 미확인, 도구 재배포 금지; 자체 산출물만 별도 검토 | 구현 전 승인 기준 잠금; 주석 보존·권리·실기기 검증 |
+| DEV-02 보강 | https://github.com/future-agi/omega · 2026-12-24 | 소규모 AI 개발팀 | 합성 작업 5개 평가 시나리오·도구 순서·실패/재개 보고 | 5만~15만원 / 2~4일 / 중상 | Apache-2.0 고지/NOTICE 및 모델·종속물 별도 | 출력뿐 아니라 승인·중단·재현성 평가, 비용·Windows 확인 |
+| MEDIA-03 보강 | https://github.com/PopostAI/popost · 2026-12-24 | 소형 SaaS·셀러 | 권리 보유 영상 15~30초 MP4·편집 명세 | 5만~10만원 / 1~3일 / 중 | 추가제한 라이선스: 내부 고객 제작 및 콘텐츠 판매 허용, 소프트웨어 판매·외부 호스팅 별도 허가 | 자체 소재만, 텍스트/타임라인 수정·폰트·음원·모델·출력 검증 |
+
+기존 후보 보강 3개, 신규 SKU 0. 가격/기간은 추정(기존 50% 정책 수준), 시장·실행·권리 게이트 UNASSESSED. 신규 인덱스 25개(외부 목록만 확인 항목은 구분), 기존 69개 초기 이력 및 30개 마스터 보존. 코드/CI/권한/배포/설치/유료 호출/고객 원본 전송 없음. 원격 저장은 별도 검증 결과에 따름.
