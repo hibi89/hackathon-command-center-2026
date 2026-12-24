@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request_id": "ax-hackathons-20261224-01",
+  "owner": "hibi89",
+  "names": [
+    "Nebius-AI-Builder-2027",
+    "Machine-Age-2027"
+  ],
+  "project": "AX Hackathons 2027",
+  "approval": "owner-requested-create-and-bootstrap-only",
+  "visibility": "public"
+}
