@@ -409,3 +409,35 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/openai/mcpfs | 2026-12-23 | README 일부·LICENSE 원문 일부 Apache-2.0·최근 commit 48b359f59fb58b7d679594d42dadaa205fd2e62c; latest 릴리스 미확인; 실행 NOT_RUN |
 | https://github.com/Sir3x/zero-llm-n8n-workflows | 2026-12-23 | README 일부·LICENSE 원문 일부 MIT (템플릿)·최근 commit 04d41de22299d10431eb48f980b454393bd2dbff; latest 릴리스 미확인; 실행 NOT_RUN |
 | https://github.com/tanepiper/game-frame | 2026-12-23 | README 일부·LICENSE 404 미확인·최근 commit c30e3fc95c748a8ec44e3989faafc4220895cbab; latest 릴리스 미확인; 실행 NOT_RUN |
+
+
+## 2026-12-24 — 신규 원본 색인
+
+| 원본 URL | 조사일 | 검증 수준 |
+| --- | --- | --- |
+| https://github.com/mrdoob/three.js | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/golang/go | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/pydantic/pydantic | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/keycloak/keycloak | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/apache/kafka | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/electron/electron | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/mlflow/mlflow | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/gohugoio/hugo | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/mongodb/mongo | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/dmlc/xgboost | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/eslint/eslint | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/evanw/esbuild | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/the-shop/mitnc | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/Ray-lea/Argus | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/ccch1mneyyy/dsh-Go | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/HuhDept/WinRust | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/anthropics/rattle | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/Koimsurai/Arke | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/gelenmedya/rustyfiles | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/BaaRai/ARTEX | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/morluto/rea | 2026-12-24 | 외부 목록 URL/스타 표시만; README/LICENSE/commit/release 개별 NOT_RUN |
+| https://github.com/PopostAI/popost | 2026-12-24 | README·commit a5118600c3602be5c5a59d7e421425f27c8c60f1; Apache-2.0 기반 추가 제한 원문 확인; 생성일 미확인; readme-media-20261214 (미디어 자료 릴리스); 실행 NOT_RUN |
+| https://github.com/PostHog/tastelab | 2026-12-24 | README·commit 5a83a91710c380f80beda410a48583f079bc51c1; LICENSE/MD/TXT 404; 정확 생성일 미확인; 최근 30일 검색 결과; v0.2.1 (12/21 페이지 표시); 실행 NOT_RUN |
+| https://github.com/future-agi/omega | 2026-12-24 | README·commit 7a8d395b9aba9d19bbd08053443070005428153a; Apache-2.0 원문 일부; 12/10 16:24 KST 생성; latest 접근 실패; 실행 NOT_RUN |
+| https://github.com/21ar/open-ui | 2026-12-24 | README·commit e12565d59c7d980fa5bb6c4682a8d550dbc22db5; LICENSE/MD 404; 정확 생성일 미확인; 최근 30일 검색 결과; latest 접근 실패; 실행 NOT_RUN |
+
