@@ -267,3 +267,19 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | 자체 API 계약·타입 클라이언트 비교 | 허가된 자체 샘플만, 접근통제 우회·제3자 수집 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows 실행 NOT_RUN |
 
 신규 연계 제안 12행; UGREEN NO_CHANGE. 제품 실행·도입·판매 NOT_RUN.
+
+
+## 2026-12-24
+
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| REA_WEB·FFAX | https://github.com/PostHog/tastelab | 사용자 선택 및 문구·주석 피드백을 구현 전 수집 | 승인 잠금 보완 연구; 권리 HOLD | README·commit 확인, LICENSE 미확인; 제품/Windows NOT_RUN |
+| HAE·SOVIA·IAE_dev·MLA·EAI | https://github.com/future-agi/omega | 장기 작업 체크포인트·승인·평가·실패 재개 | 기존 검수 절차와 비교; 설치/유료 호출 금지 | README·LICENSE 일부·commit 확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX | https://github.com/21ar/open-ui | 실제 인터랙션의 일반 패턴과 DESIGN.md 비교 | 자체 UI 구현만; 자산 재사용 권리 HOLD | README·commit 확인, LICENSE 미확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX | https://github.com/PopostAI/popost | 권리 보유 영상·이미지의 편집 가능한 제작 흐름 | Cinetic 비교, 엔진 판매/호스팅 HOLD | README·LICENSE·commit 확인; 제품/Windows NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/NVIDIA/NOCA | v0.0.2 SBOM 및 스크린샷/좌표·격리 개선 | 문서 비교, Docker/VM 제약 HOLD | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/alibaba/open-code-review | v1.15.1 도구 호출 상한·세션 해제·텔레메트리 설정 | 검수 보완, 독립 감사 대체 금지 | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·IAE_dev·DBVORA·PayPal | https://github.com/n8n-io/n8n | 12/23 v3.7.5/2.50.19 하위 워크플로 실행 데이터 및 자격증명 처리 | 합성 데이터 문서 비교; 상용 호스팅·실거래 HOLD | README·LICENSE.md 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | v0.19.0 격리 실행과 API 계약 경계 연구 | 자체 허가된 테스트만 | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+
+신규/변화 연계 8행. KIC·UGREEN·candle_scraper NO_CHANGE. 실제 제품 비교·실행·도입·판매 NOT_RUN.
