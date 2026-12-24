@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "il-labs-sovia-20261224",
+  "owner": "hibi89",
+  "names": [
+    "IL-LABS-SOVIA"
+  ],
+  "project": "SOVIA | AX platform design for AI agent operations and data access control",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
