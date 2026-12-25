@@ -901,3 +901,152 @@ KIC·UGREEN·candle_scraper 신규 직접 근거 부족 NO_CHANGE. 중앙 정본
 | MEDIA-03 보강 | https://github.com/PopostAI/popost · 2026-12-24 | 소형 SaaS·셀러 | 권리 보유 영상 15~30초 MP4·편집 명세 | 5만~10만원 / 1~3일 / 중 | 추가제한 라이선스: 내부 고객 제작 및 콘텐츠 판매 허용, 소프트웨어 판매·외부 호스팅 별도 허가 | 자체 소재만, 텍스트/타임라인 수정·폰트·음원·모델·출력 검증 |
 
 기존 후보 보강 3개, 신규 SKU 0. 가격/기간은 추정(기존 50% 정책 수준), 시장·실행·권리 게이트 UNASSESSED. 신규 인덱스 25개(외부 목록만 확인 항목은 구분), 기존 69개 초기 이력 및 30개 마스터 보존. 코드/CI/권한/배포/설치/유료 호출/고객 원본 전송 없음. 원격 저장은 별도 검증 결과에 따름.
+
+
+## DAILY-2026-12-25
+
+- 조사 시작 09:57 KST; 후보별 정확 조회 분 미기록. 공식 https://github.com/trending (Today/Any), 18개 실제 표시; 19~20 미표시. 갱신 시각 미표시. 공식 순위 재정렬 금지. 이전 12/24 20개와 비교, Orca·DemoLab·Monty·Sandbox Runtime 등 재등장/신규 원본 확인. 공식 순위의 총 스타와 Today 증가량은 다른 출처 수치와 합산하지 않음.
+- 중앙 정본 kmong-productization@abefa31a40c191b6f5665a7d9c314126f55947e9의 AGENTS/STATUS/정책·상품 마스터 조회. SOVIA 공개 README상 설계 단계/게이트웨이 미구현; ORBIT 연구 README 참고. 제품 실제 최신 코드와의 비교 NOT_RUN. 공개 설계 이상 비공개 정보 기록하지 않음.
+
+### 사실 — 공식 Today
+| 공식 순위 | 원본 URL | 총 스타 | Today 표시 증가 | 기능/사례 | LICENSE 확인 | README | 최근 commit | latest release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 170029 | +1251 | UI 설계·접근성 가이드 | MIT | 확인 | 26c1ca9b3fe6dd9fc50f51f924ee179800bd9444 | v2.15.0 |
+| 2 | https://github.com/google-gemini/demolab | 9391 | +560 | Gemini 데모·웹 디자인·연구 스킬 | Apache-2.0 | 확인 | 19edd061dae1c4d792928177b7b8a16f0de8e7b6 | 404 미확인 |
+| 3 | https://github.com/google/skills | 27447 | +267 | Google 제품 개발 가이드 | Apache-2.0 | 확인 | 89b3b354b947a4a19d5f729591f52c4542526eb4 | 404 미확인 |
+| 4 | https://github.com/NVIDIA/NOCA | 12304 | +1669 | 격리 PC 에이전트·승인 흐름 | Apache-2.0 | 확인 | 0807956d52a0da2664259973ceb5d1e9122dd00f | v0.0.2 |
+| 5 | https://github.com/earendil-works/pi | 129397 | +422 | 코딩 에이전트 루프·CLI | MIT | 확인 | 011a543e56dd40396cb22bc291880a418d9a971c | v1.11.0 |
+| 6 | https://github.com/stablyai/orca | 210787 | +3035 | 다중 CLI 에이전트 운영·원격 UX | MIT | 확인 | c1c70ed7ddd3f2bf6620bac274aadd6d0a824624 | v1.4.322 (12/25 00:06 KST) |
+| 7 | https://github.com/kalil0321/reverse-api-engineer | 10000 | +986 | 허가된 자체 웹 API 계약 연구 | MIT | 확인 | 3a4443a404ac90fe197e6cfadc04840a462d7c4c | v0.19.0 |
+| 8 | https://github.com/f/prompts.chat | 181117 | +127 | 프롬프트 보관·공유 | MIT 코드/CC0 데이터 선언 | 확인 | 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468 | 404 미확인 |
+| 9 | https://github.com/hacksider/Deep-Live-Cam | 101901 | +450 | 동의 기반 얼굴 합성 연구 | AGPL-3.0 | 확인 | b8ecb07079e4659ba186cd1a1b47b483b2081b94 | 2.9 |
+| 10 | https://github.com/alibaba/open-code-review | 60848 | +444 | 정적 분석·LLM 코드 검수 | Apache-2.0 | 확인 | c11be7a982bf241a14957c265e4fdeb242b280e6 | v1.15.1 |
+| 11 | https://github.com/BerriAI/litellm | 65774 | +75 | 다중 모델 게이트웨이·비용/로그 | MIT 일반부/Enterprise 별도 | 확인 | 1c7ce1d04507aa6d60f06a329e21102c176d749c | v1.115.0 |
+| 12 | https://github.com/fastrepl/anarlog | 14174 | +373 | 로컬 우선 회의 기록 | MIT | 확인 | ac057865f2b4f72950134904b3cc442b0648bcac | desktop_v2.0.21 |
+| 13 | https://github.com/anthropics/skills | 211888 | +414 | 에이전트 업무별 스킬 | 루트 404; docx·skill-creator Apache-2.0 원문 일부, 나머지 개별 미확인 | 확인 | 719bc4d770751e89b8937629f83a2f87bcdef070 | 404 미확인 |
+| 14 | https://github.com/pingdotgg/t3code | 111014 | +1051 | 다중 코딩 CLI·모바일 상태 관리 | MIT | 확인 | d0fb04dff072d23cc97ae5bf90d03aa2d6521cd1 | v0.1.17 |
+| 15 | https://github.com/anthropics/sandbox-runtime | 8363 | +435 | OS 수준 파일·네트워크 접근 제한 | Apache-2.0 | 확인 | 47408b1994099a3c42dbb849e95d225dbfabaf2b | v0.0.84 |
+| 16 | https://github.com/pydantic/monty | 9859 | +118 | Rust 기반 제한된 Python 실행기 | MIT | 확인 | 96f3a8edaf3fe794255a9a24c73f5b63a19c9e2a | v1.7.0 |
+| 17 | https://github.com/Thysrael/Horizon | 16933 | +361 | 뉴스 집계·AI 브리핑 | MIT | 확인 | 4791f6bf46553cd46e2aef6ed8e6c0275745c208 | v2.0.0 (12/24 16:45 KST) |
+| 18 | https://github.com/x119/OpenIHU | 228 | +37 | 차량 인포테인먼트 SDK 연구; 안전·권리 HOLD | 루트 LICENSE 404; 미확인 | 확인 | c66f53067735426f26921a8feee35b5ea079269f | 404 미확인 |
+
+README 18/18 일부 확인, LICENSE 루트 16/18 및 anthropics/skills 개별 2개 원문 확인; OpenIHU 루트 미확인. commit 18/18; latest 13/18 성공 (404 5건은 미확인). 종속물 전체 감사/실행 NOT_RUN. 출처: 각 원본 GitHub API/README/LICENSE, https://github.com/trending.
+
+### 외부 A (GitHub 원자료, 독립 증거 아님)
+https://trending.ddewhurst.com/ 12/25 09:00 KST, Today 표시 스타 증가순. 사이트 합계 12474 표시, 행 수치 별도 보존.
+| 외부 순위 | repo | 표시 증가 |
+| --- | --- | --- |
+| 1 | https://github.com/stablyai/orca | +3015 |
+| 2 | https://github.com/NVIDIA/NOCA | +1654 |
+| 3 | https://github.com/kalil0321/reverse-api-engineer | +1391 |
+| 4 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1267 |
+| 5 | https://github.com/pingdotgg/t3code | +1050 |
+| 6 | https://github.com/google-gemini/demolab | +550 |
+| 7 | https://github.com/hacksider/Deep-Live-Cam | +447 |
+| 8 | https://github.com/alibaba/open-code-review | +440 |
+| 9 | https://github.com/anthropics/sandbox-runtime | +429 |
+| 10 | https://github.com/earendil-works/pi | +424 |
+| 11 | https://github.com/anthropics/skills | +417 |
+| 12 | https://github.com/fastrepl/anarlog | +378 |
+| 13 | https://github.com/Thysrael/Horizon | +360 |
+| 14 | https://github.com/google/skills | +265 |
+| 15 | https://github.com/f/prompts.chat | +146 |
+| 16 | https://github.com/pydantic/monty | +124 |
+| 17 | https://github.com/BerriAI/litellm | +80 |
+| 18 | https://github.com/x119/OpenIHU | +37 |
+
+### 외부 B (독립 스타 이력)
+https://trendrepo.dev/ 12/25 09:20 KST; 미국 태평양 자정부터 부분일, Above pace 순; 음수/이상치는 사이트 그대로, 원인 미검증. 이름만 보이는 비선정 repo 개별 검증 NOT_RUN.
+| 순위 | 표시명 | 총 스타 | Today | Above pace |
+| --- | --- | --- | --- | --- |
+| 1 | Luna-Translator | 6967 | 543 | 2098 |
+| 2 | Edge0 | 9721 | 167 | 1571 |
+| 3 | dsh-desktop | 19030 | 59 | 1478 |
+| 4 | omega | 4602 | 1447 | 1256 |
+| 5 | paywall-expert | 1078 | 1075 | 1073 |
+| 6 | moss | 1113 | 963 | 963 |
+| 7 | alma | 934 | 934 | 934 |
+| 8 | ExecOrchestra | 2403 | 169 | 828 |
+| 9 | PC-PORT-GTA-VI | 773 | 773 | 773 |
+| 10 | Orkas | 5438 | 11 | 728 |
+| 11 | autoharness | 7788 | 32 | 713 |
+| 12 | future-agi | 4759 | 727 | 593 |
+| 13 | sandstorm | 5361 | 44 | 575 |
+| 14 | utopia | 7160 | 2 | 540 |
+| 15 | monid | 5456 | 20 | 465 |
+| 16 | Deepgraph | 2424 | -3 | 454 |
+| 17 | jiuwenswarm | 6470 | 9 | 449 |
+| 18 | andee | 3666 | 0 | 444 |
+| 19 | InWorld | 980 | 0 | 428 |
+| 20 | heard | 1703 | -1 | 385 |
+
+### 외부 C (독립 스냅샷 차분)
+https://zhuikan.com/b/daily/2026-12-24 ; 02:00/14:00 UTC (11:00/23:00 KST) 예정 수집; 실제 스냅샷 기준시각 미표시. 최초 직접 열기 Internal Error, 검색 색인 경유 원본 조회 성공. 12/25 보드는 조사 시작 시점 이후 수집 가능성으로 제외. WinRust 다중 owner 동일/유사 데이터는 독립 성장으로 합산 금지.
+| 순위 | 표시 원본 | 증가 |
+| --- | --- | --- |
+| 1 | https://github.com/anomalyco/blood | +3112 |
+| 2 | https://github.com/ccch1mneyyy/dsh-Go | +2722 |
+| 3 | https://github.com/HuhDept/WinRust | +2640 |
+| 4 | https://github.com/Lemxy/WinRust | +2527 |
+| 5 | https://github.com/The-Rustceeans/WinRust | +2526 |
+| 6 | https://github.com/LewisOrton/tailremote | +1814 |
+| 7 | https://github.com/NVIDIA/NOCA | +1805 |
+| 8 | https://github.com/Ray-lea/Argus | +1751 |
+| 9 | https://github.com/kalil0321/reverse-api-engineer | +1528 |
+| 10 | https://github.com/stablyai/orca | +1264 |
+| 11 | https://github.com/walidboulanouar/freefall | +1251 |
+| 12 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1234 |
+| 13 | https://github.com/alphaXiv/OpenResearch | +1184 |
+| 14 | https://github.com/the-shop/mitnc | +1094 |
+| 15 | https://github.com/morluto/rea | +1055 |
+| 16 | https://github.com/Koimsurai/Arke | +1053 |
+| 17 | https://github.com/pingdotgg/t3code | +1042 |
+| 18 | https://github.com/Leonxlnx/cinetic | +1012 |
+| 19 | https://github.com/PopostAI/popost | +979 |
+
+20위 이하 원문 개별 검증 미완료; B/C 별도 독립 방식, A는 공식 원자료와 중복. 모든 출처의 관측 시각/기간 혼합 금지.
+
+### 독립 발굴 사실 및 분석 (공식 밖)
+GitHub 검색 created:>=2026-11-25 stars:>100 및 agent automation, MCP coding, reverse engineering code graph, n8n workflow, visual regression UI, agent evaluation sandbox, local LLM, data automation 각각 조회; 웹 검색 병행. 검색 결과 일부 별/생성 메타 미제공 → 선정 원본 API 개별 조회. 7개 전부 README·LICENSE 원문 일부 및 commit 확인, latest 3개 성공 나머지 404. 저스타 후보는 기술적 중요성 선정, 급성장 입증 아님. 원본 실행·설치·유료 호출 NOT_RUN. 비용/속도/품질/Windows UNMEASURED.
+| 중요도 | 원본 URL | 생성일 | API 총 스타 | 기간 증가 출처 | LICENSE | commit | latest | 분석/비교시험 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/abdelrahmanwesamgad/agentaudit | 12/22 03:30 KST | 246 | B 41위 +246 (09:20) | MIT+Commons Clause; 기능 의존 유료 서비스·판매 금지 | 9b55a26f88e37795949a69a847ec8acd6f3345e9 | v0.1.28 (12/25 06:11 KST) | 읽기 전용 설정·자동실행·MCP 감사, Rust·무의존·Windows 표기; 내부 설계 비교, 배포/유료 사용 HOLD. 정상/위험 합성 설정 20개, 오탐·미탐·비밀 미출력 검증. |
+| 2 | https://github.com/Harrypatria/ui-medic-skill | 12/24 00:50 KST | 4 | 미확인 | MIT 원문 (API NOASSERTION) | 7786d57f3a518f8eb3345497d7d5e412407d1fc1 | v1.1.2 (12/24 05:37 KST) | 25개 UI 감사 스킬·증거 등급·Playwright, Python 3.11 표기. 합성 UI 10개 오류, 수정 전후·모바일·키보드·오탐 비교. 최신 신규 저스타 후보, 급성장 입증 아님. |
+| 3 | https://github.com/breviary/eutropius | 12/24 22:06 KST | 1 | 미확인 | MIT | 7d580730fc0b6b38f827e36870d33db51a9b8068 | 404 미확인 | 로컬 호출/상속/변경 영향 그래프; Python >=3.11, Docker/API키 불필요 표기. 12개 Django 자체 평가 67458→33822 토큰, 92→100% 관계 (독립 미검증). RemGraph·grep 대비 동일 10개 과제. |
+| 4 | https://github.com/mirabase/mirabase | 12/07 18:34 KST | 1476 | 미확인 | Apache-2.0 | 81960ffab1ccd4da52d463aadd13f6a0a06cff8e | v0.11.8 (12/19) | 버전 자료·메모리에서 토큰 예산과 근거를 포함한 context pack; MCP/REST, Compose 또는 클라우드 경로. 자체 LoCoMo 82% 입력 감소/96% 전체 문맥 대비 정확도 유지 주장; 환경 HOLD, 비공개 자료 반출 금지. |
+| 5 | https://github.com/adaptyteam/paywall-expert | 12/24 10:17 KST | 1087 | B 5위 +1075 (09:20) | MIT | 403a53cadb6864f423a3c2ad2cb1c5bf7 | 404 미확인 | 구독 가격/전환율/순매출/표본 불확실성 판단, Python 3.8+ 무패키지 계산기. 합성 데이터로 산식·신뢰구간·수수료 검증, 실제 결제 금지. |
+| 6 | https://github.com/yetone/alma | 12/24 21:09 KST | 1160 | B 7위 +934 (09:20) | MIT | ffd0e5582181b2c25b0d8188d705ff0a19fac1bd | 404 미확인 | herdr GUI, 다중 Codex/Claude/pi, SQLite·Go·Node22+/pnpm10·암호화 릴레이 주장. Orca/T3Code/ORBIT 설계 비교, 외부 연결·권한 HOLD. |
+| 7 | https://github.com/Miftahul87/deterministic-agent-eval-harness | 11/29 22:22 KST | 2 | 미확인 | MIT | 8ae08c6f952c28934c9c24031a26c4f0aa13792e | 404 미확인 | 숨은 테스트·테스트 변조 차단·시간/메모리 제한·결정론적 판정. 컨테이너 요구로 환경 HOLD; 자체 검수 독립 정답·원본 불변 연구. |
+
+별도 핵심 확인: https://github.com/pydantic/monty README 제한 Python 3.15 언어 구현, 호스트 패키지 pyproject requires-python >=3.11 (Windows 휠 미확인); 파일/네트워크/환경 직접 접근 차단 주장, 허용 호스트 함수·mount가 경계. https://github.com/anthropics/sandbox-runtime README Windows 전용 사용자/Windows Filtering Platform/제한 토큰 명시, 실제 권한 변경 금지. https://github.com/google-gemini/demolab 의 frontend skill Apache-2.0·시각 확인 지침; Gemini 자체 평가를 GPT 성능으로 전용 금지. https://github.com/BerriAI/litellm 일반부 MIT/Enterprise 별도, 유료 모델과 개인정보 로그 제외. n8n 공식 문서 https://github.com/n8n-io/n8n-docs/blob/main/docs/changelog/README.md 확인: 12/08 Assistant self-host Business/Enterprise; 모델·sandbox 외부 데이터 경계. 신규 릴리스 전수 미확인. 로컬 LLM Windows Gufo port https://github.com/jaacMusic/gufo-win 은 AMD Strix Halo 전용, 현 GTX 1050 Ti 부적합; 개별 LICENSE/commit 미확인. 게임 재구현 조사 https://github.com/maluramichael/awesome-reverse-engineer-anything 및 decompilation topic 참고, 타사 게임 IP 재사용/판매 제외. 다른 분야 신규 중요 후보 미선정은 부재 증명 아님.
+
+### 보안 주요 변화
+https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/ (12/22, JFrog 12/21 연구 인용): 악성 AI 스킬 대규모 유통 및 Windows 정보탈취 보고. 사용자 장치 감염 여부 미확인. 외부 스킬 인기/안전 배지 신뢰 금지, 정확 SHA 고정·원문 및 실행 파일 검사 우선; 설치 금지. agentaudit 최신 원문 Commons Clause는 유료 컨설팅/호스팅 등 기능 의존 판매도 제한, 독립 구현 설계 연구만. https://github.com/abdelrahmanwesamgad/agentaudit/blob/main/LICENSE.
+
+### 기존 프로젝트 연계 (제안)
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| SOVIA·HAE·IAE_dev | https://github.com/abdelrahmanwesamgad/agentaudit | 외부 repo 열기 전 자동실행·스킬·MCP 위험 검출, 비밀값 미노출 | 내부 설계 비교; Commons Clause 유료 사용 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/Harrypatria/ui-medic-skill | UI 감사 결과의 관측/추론 구분, 반응형·접근성·회귀 | 우선 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·SOVIA·IAE_dev·DBVORA | https://github.com/breviary/eutropius | 변경 영향 및 호출/상속 관계 근거와 토큰 절감 | RemGraph/grep 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| MLA·EAI·HAE·SOVIA | https://github.com/mirabase/mirabase | 버전·출처·권한을 포함한 공통 context pack | Docker/Cloud HOLD; 로컬 설계 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| PayPal·KIC | https://github.com/adaptyteam/paywall-expert | 합성 가격/수수료/순매출 및 표본 불확실성 검증 | 계산기 설계만; 실제 거래 금지 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev·ORBIT | https://github.com/yetone/alma | 작업자 상태·사용자 개입·릴레이 권한 UX | 원격 연결 HOLD; 설계 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·IAE_dev·HAE | https://github.com/Miftahul87/deterministic-agent-eval-harness | 숨은 테스트·후보 변조 방지·자원 제한 | 컨테이너 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/google-gemini/demolab | 목적 기반 디자인 명세·시각 검증; 모델별 우열은 미측정 | 스킬 원문 비교; 유료 이미지 호출 금지 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·HAE·LA | https://github.com/anthropics/sandbox-runtime | OS 수준 파일/네트워크 차단, Windows 전용 사용자/WFP 경계 | 권한 변경 금지; Windows 실행 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·DBVORA·MLA·EAI | https://github.com/pydantic/monty | 허용 함수 기반 제한 Python 실행 및 반출 차단 연구 | 일반 Python 호환/호스트 콜백 검증 전 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·HAE·MLA·EAI | https://github.com/BerriAI/litellm | 모델별 비용·라우팅·로그·데이터 경계 | Enterprise 분리·비밀/유료 호출 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/stablyai/orca | v1.4.322 신규 버전, 다중 개발 작업 모니터링 | 릴리스 존재 확인, 변경 상세/원격 연결 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·IAE_dev | https://github.com/Thysrael/Horizon | v2.0.0 뉴스 수집·일간 보고 구조 | 별도 소스·시간·중복 검증 설계 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+
+UGREEN·candle_scraper NO_CHANGE; 신규/변화 연계 13행. [전체 연계 원장](../TECH_PROJECT_LINKAGE.md). 공개 SOVIA/ORBIT 설계 비교, 원본 제품 코드/실기기 미검증. 제품 도입/출시 아님.
+
+### 독립 상품 TOP3 (제안)
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 가격·기간·난이도 추정 | 권리·위험 | 차별화·검증 |
+| --- | --- | --- | --- | --- | --- | --- |
+| WEB-04/WEB-01 보강 | https://github.com/Harrypatria/ui-medic-skill · 2026-12-25 | 웹 제작사·SaaS | 화면 3개 감사, 재현 증거·우선순위·수정안 | 4만~15만원 / 1~3일 / 중 | MIT 고지·도구/고객 소스 권리 | Observed/Inference 분리, 합성 오류 10개·오탐·모바일/접근성 |
+| DEV-03 보강 | https://github.com/breviary/eutropius · 2026-12-25 | 유지보수 팀 | 함수 관계·변경 영향 지도·근거·인수인계 | 6만~18만원 / 2~4일 / 중상 | MIT 고지·종속물·분석 권리 | 정답 10개·누락·RAM·원본 불변 |
+| DATA-01 기존 CSV 분석 보강(구독 가격 실험 옵션, 신규 SKU 미확정) | https://github.com/adaptyteam/paywall-expert · 2026-12-25 | 구독형 앱·SaaS 운영자 | 비식별 집계 CSV 분석·순매출/표본/수수료 시뮬레이션 리포트 | 5만~15만원 / 1~3일 / 중 | MIT 고지·통계 가정·고객 데이터 권리; 실제 결제/가격 변경 제외 | 전환율과 순수익 분리, 산식·신뢰구간·표본검증 |
+
+기존 ID 유지, 신규 SKU 0. 가격·기간 추정, 독립 재현/권리/시장 검증 전 판매 HOLD. agentaudit를 기반으로 유료 감사 판매하지 않음. 원본·코드·배포·권한·CI·고객 정보 변경/공개 및 유료 API 호출 없음. 저장은 원격 커밋/readback으로 별도 검증.

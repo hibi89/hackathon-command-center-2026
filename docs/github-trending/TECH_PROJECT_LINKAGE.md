@@ -283,3 +283,24 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | REA_WEB·DBVORA | https://github.com/kalil0321/reverse-api-engineer | v0.19.0 격리 실행과 API 계약 경계 연구 | 자체 허가된 테스트만 | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
 
 신규/변화 연계 8행. KIC·UGREEN·candle_scraper NO_CHANGE. 실제 제품 비교·실행·도입·판매 NOT_RUN.
+
+
+## 2026-12-25
+
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| SOVIA·HAE·IAE_dev | https://github.com/abdelrahmanwesamgad/agentaudit | 외부 repo 열기 전 자동실행·스킬·MCP 위험 검출, 비밀값 미노출 | 내부 설계 비교; Commons Clause 유료 사용 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/Harrypatria/ui-medic-skill | UI 감사 결과의 관측/추론 구분, 반응형·접근성·회귀 | 우선 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·SOVIA·IAE_dev·DBVORA | https://github.com/breviary/eutropius | 변경 영향 및 호출/상속 관계 근거와 토큰 절감 | RemGraph/grep 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| MLA·EAI·HAE·SOVIA | https://github.com/mirabase/mirabase | 버전·출처·권한을 포함한 공통 context pack | Docker/Cloud HOLD; 로컬 설계 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| PayPal·KIC | https://github.com/adaptyteam/paywall-expert | 합성 가격/수수료/순매출 및 표본 불확실성 검증 | 계산기 설계만; 실제 거래 금지 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev·ORBIT | https://github.com/yetone/alma | 작업자 상태·사용자 개입·릴레이 권한 UX | 원격 연결 HOLD; 설계 비교 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·IAE_dev·HAE | https://github.com/Miftahul87/deterministic-agent-eval-harness | 숨은 테스트·후보 변조 방지·자원 제한 | 컨테이너 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/google-gemini/demolab | 목적 기반 디자인 명세·시각 검증; 모델별 우열은 미측정 | 스킬 원문 비교; 유료 이미지 호출 금지 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·HAE·LA | https://github.com/anthropics/sandbox-runtime | OS 수준 파일/네트워크 차단, Windows 전용 사용자/WFP 경계 | 권한 변경 금지; Windows 실행 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·DBVORA·MLA·EAI | https://github.com/pydantic/monty | 허용 함수 기반 제한 Python 실행 및 반출 차단 연구 | 일반 Python 호환/호스트 콜백 검증 전 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| SOVIA·HAE·MLA·EAI | https://github.com/BerriAI/litellm | 모델별 비용·라우팅·로그·데이터 경계 | Enterprise 분리·비밀/유료 호출 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·SOVIA·IAE_dev | https://github.com/stablyai/orca | v1.4.322 신규 버전, 다중 개발 작업 모니터링 | 릴리스 존재 확인, 변경 상세/원격 연결 HOLD | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+| HAE·IAE_dev | https://github.com/Thysrael/Horizon | v2.0.0 뉴스 수집·일간 보고 구조 | 별도 소스·시간·중복 검증 설계 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
+
+13행 신규/변화 연구 제안; UGREEN·candle_scraper NO_CHANGE. 제품 코드·Windows 실행 NOT_RUN.

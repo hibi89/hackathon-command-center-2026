@@ -441,3 +441,30 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/future-agi/omega | 2026-12-24 | README·commit 7a8d395b9aba9d19bbd08053443070005428153a; Apache-2.0 원문 일부; 12/10 16:24 KST 생성; latest 접근 실패; 실행 NOT_RUN |
 | https://github.com/21ar/open-ui | 2026-12-24 | README·commit e12565d59c7d980fa5bb6c4682a8d550dbc22db5; LICENSE/MD 404; 정확 생성일 미확인; 최근 30일 검색 결과; latest 접근 실패; 실행 NOT_RUN |
 
+
+
+## 2026-12-25 — 신규 원본 조사 이력
+
+| 원본 URL | 조사일 | 검증 수준 |
+| --- | --- | --- |
+| https://github.com/google-gemini/demolab | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 Apache-2.0·commit 19edd061dae1c4d792928177b7b8a16f0de8e7b6·release 404 미확인; 실행 NOT_RUN |
+| https://github.com/f/prompts.chat | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 MIT 코드/CC0 데이터 선언·commit 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468·release 404 미확인; 실행 NOT_RUN |
+| https://github.com/BerriAI/litellm | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 MIT 일반부/Enterprise 별도·commit 1c7ce1d04507aa6d60f06a329e21102c176d749c·release v1.115.0; 실행 NOT_RUN |
+| https://github.com/anthropics/sandbox-runtime | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 Apache-2.0·commit 47408b1994099a3c42dbb849e95d225dbfabaf2b·release v0.0.84; 실행 NOT_RUN |
+| https://github.com/pydantic/monty | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 MIT·commit 96f3a8edaf3fe794255a9a24c73f5b63a19c9e2a·release v1.7.0; 실행 NOT_RUN |
+| https://github.com/Thysrael/Horizon | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 MIT·commit 4791f6bf46553cd46e2aef6ed8e6c0275745c208·release v2.0.0 (12/24 16:45 KST); 실행 NOT_RUN |
+| https://github.com/x119/OpenIHU | 2026-12-25 | 공식 Today·README·LICENSE 확인 범위 루트 LICENSE 404; 미확인·commit c66f53067735426f26921a8feee35b5ea079269f·release 404 미확인; 실행 NOT_RUN |
+| https://github.com/abdelrahmanwesamgad/agentaudit | 2026-12-25 | README·LICENSE MIT+Commons Clause; 기능 의존 유료 서비스·판매 금지·commit 9b55a26f88e37795949a69a847ec8acd6f3345e9·release v0.1.28 (12/25 06:11 KST)·API 총 스타 246; 실행 NOT_RUN |
+| https://github.com/Harrypatria/ui-medic-skill | 2026-12-25 | README·LICENSE MIT 원문 (API NOASSERTION)·commit 7786d57f3a518f8eb3345497d7d5e412407d1fc1·release v1.1.2 (12/24 05:37 KST)·API 총 스타 4; 실행 NOT_RUN |
+| https://github.com/breviary/eutropius | 2026-12-25 | README·LICENSE MIT·commit 7d580730fc0b6b38f827e36870d33db51a9b8068·release 404 미확인·API 총 스타 1; 실행 NOT_RUN |
+| https://github.com/mirabase/mirabase | 2026-12-25 | README·LICENSE Apache-2.0·commit 81960ffab1ccd4da52d463aadd13f6a0a06cff8e·release v0.11.8 (12/19)·API 총 스타 1476; 실행 NOT_RUN |
+| https://github.com/adaptyteam/paywall-expert | 2026-12-25 | README·LICENSE MIT·commit 403a53cadb6864f423a3c2ad2cb1c5bf7·release 404 미확인·API 총 스타 1087; 실행 NOT_RUN |
+| https://github.com/yetone/alma | 2026-12-25 | README·LICENSE MIT·commit ffd0e5582181b2c25b0d8188d705ff0a19fac1bd·release 404 미확인·API 총 스타 1160; 실행 NOT_RUN |
+| https://github.com/Miftahul87/deterministic-agent-eval-harness | 2026-12-25 | README·LICENSE MIT·commit 8ae08c6f952c28934c9c24031a26c4f0aa13792e·release 404 미확인·API 총 스타 2; 실행 NOT_RUN |
+| https://github.com/anomalyco/blood | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
+| https://github.com/Lemxy/WinRust | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
+| https://github.com/The-Rustceeans/WinRust | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
+| https://github.com/LewisOrton/tailremote | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
+| https://github.com/alphaXiv/OpenResearch | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
+| https://github.com/jaacMusic/gufo-win | 2026-12-25 | 웹 README 일부; LICENSE/commit/실행 NOT_RUN |
+| https://github.com/maluramichael/awesome-reverse-engineer-anything | 2026-12-25 | 웹 목록 일부; LICENSE/commit/실행 NOT_RUN |
