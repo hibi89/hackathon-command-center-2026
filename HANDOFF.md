@@ -1,3 +1,5 @@
+**2026-12-25 · [SOVIA 해커톤 7개 확정 구성](projects/SOVIA.md)** · 작품별 설계, ML 적용 범위와 다음 검증을 정리했다. [기준 커밋 목록](data/sovia-portfolio.json)
+
 ## [2026-11-14 14:08+ KST] KMONG_BOT_HISTORY_FAIL_CLOSED_FIX — 운영 장애 정정 및 실 CI (필수 10항)
 
 1. **목표·확정 요구·기술:** 해총 35 repo/80 tracked ref/29 product 무료 GitHub App 읽기전용 수집기 유지하면서 신규 14:03 KST bot 실패 원인 교정. 보존 우선, API core reserve 450회, 모르는 실행이력은 scan 금지.

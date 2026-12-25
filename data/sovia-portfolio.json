@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-25",
+  "scope": "design_only",
+  "platform_revision": "89ddf356f3d30a60b5a32e5b4de55dce62ad318d",
+  "projects": [
+    {
+      "project": "Sentry · TRACEBACK",
+      "repository": "SOVIA-TRACEBACK",
+      "revision": "da9fe4a8fb80eca0372c8af0b3d7c01568958fe4",
+      "design": "docs/BLUEPRINT.md",
+      "focus": "중복 주문이 발생한 재시도 추적",
+      "ml": "조건부 조사 순위",
+      "next_check": "실제 Sentry 화면과 공급사 영수증 대조"
+    },
+    {
+      "project": "Fly.io · TWIN",
+      "repository": "SOVIA-TWIN",
+      "revision": "a66b68ef96b3afa9f805e2ff25361bdc47230ca5",
+      "design": "docs/BLUEPRINT.md",
+      "focus": "원본과 수정본의 부분 환불 비교",
+      "ml": "조건부 추가 시험 순위",
+      "next_check": "개막 확인 후 격리·재시작·정리 시험"
+    },
+    {
+      "project": "Cognizant · Count Once",
+      "repository": "Cognizant-Open-Agentic-Web-2027",
+      "revision": "1d98c5dc33cc0141bc0174c93106339d2e4a5ce3",
+      "design": "docs/BLUEPRINT.md",
+      "focus": "수량이 같아도 공급사 변경 탐지",
+      "ml": "추가 없음",
+      "next_check": "서명 오류 구별과 정정 업무 비교"
+    },
+    {
+      "project": "Twilio · Second Count",
+      "repository": "Twilio-Voice-AI-Hackathon-2027",
+      "revision": "0fd41e7d47a1d6079b610bbbb064f9a5ea78e290",
+      "design": "docs/BLUEPRINT.md",
+      "focus": "통화 중 정정과 지연 동의 분리",
+      "ml": "추가 없음",
+      "next_check": "실통화와 재연결 후 단일 저장 확인"
+    },
+    {
+      "project": "Arbitrum · Order Gate",
+      "repository": "Arbitrum-Robinhood-Buildathon-2027",
+      "revision": "60c157637c97c1333d3abb36e111c623e9342e05",
+      "design": "docs/BLUEPRINT.md",
+      "focus": "동일 총액의 지급 대상 변경 통제",
+      "ml": "추가 없음",
+      "next_check": "지정 테스트넷 영수증 검증"
+    },
+    {
+      "project": "Nebius · RuleLens",
+      "repository": "Nebius-AI-Builder-2027",
+      "revision": "2141415229df72c35b89aa609682b19d8953797a",
+      "design": "README.md",
+      "focus": "규정 변경 전 검토 업무량 비교",
+      "ml": "검토 시간 예측",
+      "next_check": "조항 추출과 검토 시간 오차 비교"
+    },
+    {
+      "project": "MACHINE AGE · SOVIA BOA",
+      "repository": "Machine-Age-2027",
+      "revision": "beba20def67bbf09e0ee7a102f03a6f3025550d8",
+      "design": "REQUIREMENTS.md",
+      "focus": "업무 통제와 승인 지연 경보",
+      "ml": "승인 지연 예측",
+      "next_check": "관제 단절 복구와 경보 실익 비교"
+    }
+  ]
+}
