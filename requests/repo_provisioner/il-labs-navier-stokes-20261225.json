@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "il-labs-navier-stokes-20261225",
+  "owner": "hibi89",
+  "names": [
+    "IL-LABS-Navier-Stokes"
+  ],
+  "project": "Navier-Stokes | Fluid dynamics research and AX application ideas",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
