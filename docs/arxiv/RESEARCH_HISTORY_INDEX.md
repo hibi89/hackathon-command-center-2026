@@ -110,3 +110,15 @@ Run: `ARXIV-2026-12-18-RECOVERY-1215`; five recovered candidates and four newly 
 | [2612.29567](https://arxiv.org/abs/2612.29567) | 2026-12-22 | inference speed | Official listing 2026-12-21; v1 2026-12-17; abstract/v1 checked; code rights per research report; commercial rights pending |
 
 Run: `ARXIV-2026-12-22-1130-KST`; 10 newly indexed IDs (one revised older paper).
+
+
+| [2612.37838](https://arxiv.org/abs/2612.37838) | 2026-12-25 | post-release acceptance | Official listing 2026-12-24; v1 2026-12-22; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.38209](https://arxiv.org/abs/2612.38209) | 2026-12-25 | SQL intent verification | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.39690](https://arxiv.org/abs/2612.39690) | 2026-12-25 | persistent coding coordination | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.39766](https://arxiv.org/abs/2612.39766) | 2026-12-25 | web workflow acceptance | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.37761](https://arxiv.org/abs/2612.37761) | 2026-12-25 | independent error detection | Official listing 2026-12-24; v1 2026-12-22; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.39739](https://arxiv.org/abs/2612.39739) | 2026-12-25 | bounded skills and action guard | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.39754](https://arxiv.org/abs/2612.39754) | 2026-12-25 | operator policy compliance | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+| [2612.38777](https://arxiv.org/abs/2612.38777) | 2026-12-25 | causal fault generation | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
+
+Run: `ARXIV-2026-12-25-1130-KST`; 8 new IDs, prior 5 recovery IDs retained (2612.04234 direct body recheck pending; no duplicate rows).
