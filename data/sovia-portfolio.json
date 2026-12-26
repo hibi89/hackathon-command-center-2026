@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "scope": "design_only",
-  "platform_revision": "89ddf356f3d30a60b5a32e5b4de55dce62ad318d",
+  "platform_revision": "27e7b0bad394b4347184959547bc6faad8e3637a",
   "projects": [
     {
       "project": "Sentry · TRACEBACK",
@@ -15,56 +15,84 @@
     {
       "project": "Fly.io · TWIN",
       "repository": "SOVIA-TWIN",
-      "revision": "a66b68ef96b3afa9f805e2ff25361bdc47230ca5",
+      "revision": "3f7bc2387e1e545cd4827a2dfe3a48b2837efe2a",
       "design": "docs/BLUEPRINT.md",
       "focus": "원본과 수정본의 부분 환불 비교",
-      "ml": "조건부 추가 시험 순위",
+      "ml": "제외",
       "next_check": "개막 확인 후 격리·재시작·정리 시험"
     },
     {
       "project": "Cognizant · Count Once",
       "repository": "Cognizant-Open-Agentic-Web-2027",
-      "revision": "1d98c5dc33cc0141bc0174c93106339d2e4a5ce3",
+      "revision": "6e8c16657afaa663615e8f5d5cbfb8897e89caf2",
       "design": "docs/BLUEPRINT.md",
       "focus": "수량이 같아도 공급사 변경 탐지",
-      "ml": "추가 없음",
+      "ml": "제외",
       "next_check": "서명 오류 구별과 정정 업무 비교"
     },
     {
       "project": "Twilio · Second Count",
       "repository": "Twilio-Voice-AI-Hackathon-2027",
-      "revision": "0fd41e7d47a1d6079b610bbbb064f9a5ea78e290",
+      "revision": "d28b0b5af83077e17249aa6942e273cde66639d7",
       "design": "docs/BLUEPRINT.md",
       "focus": "통화 중 정정과 지연 동의 분리",
-      "ml": "추가 없음",
+      "ml": "제외",
       "next_check": "실통화와 재연결 후 단일 저장 확인"
     },
     {
       "project": "Arbitrum · Order Gate",
       "repository": "Arbitrum-Robinhood-Buildathon-2027",
-      "revision": "60c157637c97c1333d3abb36e111c623e9342e05",
+      "revision": "8d9f66576c7aa8a784eb725f2d77f18ef280c247",
       "design": "docs/BLUEPRINT.md",
       "focus": "동일 총액의 지급 대상 변경 통제",
-      "ml": "추가 없음",
+      "ml": "제외",
       "next_check": "지정 테스트넷 영수증 검증"
     },
     {
       "project": "Nebius · RuleLens",
       "repository": "Nebius-AI-Builder-2027",
-      "revision": "2141415229df72c35b89aa609682b19d8953797a",
+      "revision": "3652c515ad10d6db5806f5685fef2f717128d4c6",
       "design": "README.md",
       "focus": "규정 변경 전 검토 업무량 비교",
-      "ml": "검토 시간 예측",
-      "next_check": "조항 추출과 검토 시간 오차 비교"
+      "ml": "제외",
+      "next_check": "추가·제외 건수와 시간 가정 검산"
     },
     {
       "project": "MACHINE AGE · SOVIA BOA",
       "repository": "Machine-Age-2027",
-      "revision": "beba20def67bbf09e0ee7a102f03a6f3025550d8",
+      "revision": "7be963b41c1be7a3a47075efbf86013eccd135c6",
       "design": "REQUIREMENTS.md",
       "focus": "업무 통제와 승인 지연 경보",
-      "ml": "승인 지연 예측",
-      "next_check": "관제 단절 복구와 경보 실익 비교"
+      "ml": "제외",
+      "next_check": "관제 단절과 기한 경계 확인, 학생 자격 미충족 시 출품 제외"
+    },
+    {
+      "project": "Cloud9",
+      "repository": "Cloud9-x-JetBrains-Skys-The-Limit-Hackathon-2026",
+      "revision": "c4ea6dd8abbea5b6d096557577c6dca0cd254ede",
+      "design": "DESIGN.md",
+      "focus": "중복 없는 5인 배치 탐색",
+      "next_check": "동일 밴과 변경 밴을 구분",
+      "ml": "제외"
+    },
+    {
+      "project": "AWS",
+      "repository": "AWS-Amplify-Your-Ideas-2026-2027",
+      "revision": "82f8d54305680e2daf33e1c4789718409ee4e8a0",
+      "design": "DESIGN.md",
+      "focus": "사업 약속을 회귀 조건으로 변환",
+      "next_check": "약속 위반 사례 재현",
+      "ml": "제외"
+    },
+    {
+      "project": "Kaggle",
+      "repository": "Kaggle-GovTech-Match-AI-Hackathon-2026-2027",
+      "revision": "dfdd64aee83eaf5613019f5e205d45dd6a72b5b3",
+      "design": "DESIGN.md",
+      "focus": "필수 조건과 인용 근거 대조",
+      "next_check": "도시 조건 변화 검산",
+      "ml": "제외"
     }
-  ]
+  ],
+  "standalone_ml": "excluded for unsubmitted and future projects"
 }

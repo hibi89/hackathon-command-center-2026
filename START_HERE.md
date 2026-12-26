@@ -1,6 +1,7 @@
+> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML 제외, 기제출본 유지.
+
 > **2026-12-26** · [해커톤 영상 제작 기준](docs/VIDEO_PRODUCTION_STANDARD.md) · 영문 더빙, 제목, 설명, 공개 검수
 
-**2026-12-25 · [SOVIA 해커톤 7개 확정 구성](projects/SOVIA.md)** · 작품별 설계, ML 적용 범위와 다음 검증을 정리했다. [기준 커밋 목록](data/sovia-portfolio.json)
 
 > **2026-10-28 사용자 확정 · 전 레포 공통 개발 3/5/7일 표준:** [설계 → 1~2일 실제 MVP → 설계 대비 기능 구현·보안/정확성/안정성 검증 → 최종 프론트/완성](docs/strategy/20261028_OWNER_UNIVERSAL_REPO_DELIVERY_STANDARD_3_5_7.md). **3일 BEST · 4~5일 STANDARD · 7일 초과는 지시/범위 재평가(자동 연장 금지)**. 기존 대회 공식 필수 규정·제출·사용자 승인 게이트 유지. 이 상황실의 공시이며 개별 리드 저장소 자동 반영/자동 작업 실행은 아님.
 

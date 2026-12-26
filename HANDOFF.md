@@ -1,4 +1,5 @@
-**2026-12-25 · [SOVIA 해커톤 7개 확정 구성](projects/SOVIA.md)** · 작품별 설계, ML 적용 범위와 다음 검증을 정리했다. [기준 커밋 목록](data/sovia-portfolio.json)
+> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML 제외, 기제출본 유지.
+
 
 ## [2026-11-14 14:08+ KST] KMONG_BOT_HISTORY_FAIL_CLOSED_FIX — 운영 장애 정정 및 실 CI (필수 10항)
 
