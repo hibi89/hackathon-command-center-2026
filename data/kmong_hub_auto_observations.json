@@ -2588,25 +2588,25 @@
     {
       "canonical": {
         "expected_git_blob_sha": "c50e8f998971e3938b880bdde95f725a958fdffa",
-        "head_sha": "153b9e217840fd200c0f781a4b71c4ebf16001d2",
+        "head_sha": "578692ec3b57075406f58e87451efbc07e0f15a6",
         "mode": "observe",
-        "observed_git_blob_sha": "c50e8f998971e3938b880bdde95f725a958fdffa",
+        "observed_git_blob_sha": "03ff5826a157858355b914bf5a0dcbb77d7d3032",
         "owner_approval_verified": false,
         "path": "REQUIREMENTS.md",
         "ref": "main",
-        "status": "MATCHED"
+        "status": "DRIFT_REVIEW_REQUIRED"
       },
       "main": {
         "branch": "main",
         "gate": {
           "conclusion": "success",
-          "head_sha": "153b9e217840fd200c0f781a4b71c4ebf16001d2",
+          "head_sha": "578692ec3b57075406f58e87451efbc07e0f15a6",
           "matches_current_head": true,
-          "run_id": 43809996962,
+          "run_id": 51933496328,
           "status": "LATEST_RUN",
           "workflow_status": "completed"
         },
-        "head_sha": "153b9e217840fd200c0f781a4b71c4ebf16001d2",
+        "head_sha": "578692ec3b57075406f58e87451efbc07e0f15a6",
         "status": "PRESENT"
       },
       "repository": "hibi89/AX_MART",
@@ -3916,7 +3916,7 @@
   "scope": "Read-only refs, workflow metadata, canonical digests and approved pinned-scorecard CI replay",
   "summary": {
     "blocking_fingerprint_issues": 0,
-    "canonical_matched": 30,
+    "canonical_matched": 29,
     "canonical_not_configured": 4,
     "historical_worker_reports": 16,
     "pinned_rubrics_current_head_verified": 0,
