@@ -1,4 +1,4 @@
-> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML 제외, 기제출본 유지.
+> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML·QE 제외, 기제출본 유지.
 
 > **2026-12-26** · [해커톤 영상 제작 기준](docs/VIDEO_PRODUCTION_STANDARD.md) · 영문 더빙, 제목, 설명, 공개 검수
 

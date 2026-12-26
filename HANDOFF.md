@@ -1,4 +1,4 @@
-> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML 제외, 기제출본 유지.
+> 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML·QE 제외, 기제출본 유지.
 
 
 ## [2026-11-14 14:08+ KST] KMONG_BOT_HISTORY_FAIL_CLOSED_FIX — 운영 장애 정정 및 실 CI (필수 10항)
