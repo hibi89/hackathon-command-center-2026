@@ -304,3 +304,27 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·IAE_dev | https://github.com/Thysrael/Horizon | v2.0.0 뉴스 수집·일간 보고 구조 | 별도 소스·시간·중복 검증 설계 | README·LICENSE 일부·commit 확인; 제품 소스/Windows/비용 NOT_RUN |
 
 13행 신규/변화 연구 제안; UGREEN·candle_scraper NO_CHANGE. 제품 코드·Windows 실행 NOT_RUN.
+
+
+## 2026-12-26
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| DBVORA·candle_scraper | https://github.com/Abomination81/magic-scraper | 필드별 출처·체크섬·결측·재개 | 합성 저장 파일만 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·SOVIA/QE | https://github.com/VerDevWeb/autoQA | DOM·콘솔·네트워크 기반 기능 회귀 및 관측/추론 분리 | 우선 비교 설계 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/nexu-io/opentv | 영상 장면 DAG와 FFmpeg 출력·수정 원본 | 유료 모델 금지, 권리/환경 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·HAE | https://github.com/notinferred/keypaste | 비밀값 요청 단위 승인·로컬 감사 로그 | AGPL·보안 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/anomalyco/bloodshot | 프레임 독립 렌더·결정론적 QA | Windows 환경 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| AXI·MLA·EAI | https://github.com/Symbolia-Assurance/hybrid-cls-v2 | 긴 컨텍스트의 메모리 계층별 비교 및 실패 경계 | GPU·MITNC 권리 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/rammcodes/rust-studio | 제품 시연 녹화의 클릭 줌·커서 보정 | 미서명·LICENSE HOLD | README/commit 확인, LICENSE·실행 NOT_RUN/미확인; 제품 코드 비교 NOT_RUN |
+| HAE·IAE_dev·SOVIA/QE | https://github.com/sidwebworks/nit | PR 리뷰 시 변경 위치·정의 탐색 | AGPL·유료 기능·Windows HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| ORBIT·HAE·LA | https://github.com/fursonek/smooth | 사용량 및 승인 대기 표시 UX | 셸/클립보드 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·SOVIA | https://github.com/pingdotgg/t3os | 전용 작업 환경의 권한·디스크·복구 위험 반면교사 | 설치 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/thesysdev/openui | 등록 컴포넌트 기반 생성 UI 및 이벤트 경계 | 합성 UI 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | 2D 캐릭터·게임 자산 일관성 및 투명 배경 | 자체 자산·모델 권리 검증 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev·ORBIT | https://github.com/ccch1mneyyy/dsh-Go | 모바일 승인·세션 상태 UX | AGPL·원격 연결 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·SOVIA/QE·IAE_dev | https://github.com/alibaba/open-code-review | v1.15.2 작업 대기 후 토큰 예산 재확인·종료 PR 작업 취소 | 기존 검수와 문서 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·MLA·EAI | https://github.com/BerriAI/litellm | v1.115.1 선택적 spend-log sidecar DB 비밀번호 요구 변경 | 실행·환경변수 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·IAE_dev·DBVORA·PayPal | https://github.com/n8n-io/n8n | 12/24 v2.50.20 S3 삭제 요청 무결성 및 v3.7.6 승격 오류 수정 | 합성 회귀·실거래 금지 | 공개 릴리스 확인; 이번 README/LICENSE/HEAD 및 제품/Windows NOT_RUN |
+
+16행 연구 제안; KIC·UGREEN NO_CHANGE. 제품 직접 비교·실행·비용 UNMEASURED/NOT_RUN.
