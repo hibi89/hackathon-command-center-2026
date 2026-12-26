@@ -1050,3 +1050,131 @@ UGREEN·candle_scraper NO_CHANGE; 신규/변화 연계 13행. [전체 연계 원
 | DATA-01 기존 CSV 분석 보강(구독 가격 실험 옵션, 신규 SKU 미확정) | https://github.com/adaptyteam/paywall-expert · 2026-12-25 | 구독형 앱·SaaS 운영자 | 비식별 집계 CSV 분석·순매출/표본/수수료 시뮬레이션 리포트 | 5만~15만원 / 1~3일 / 중 | MIT 고지·통계 가정·고객 데이터 권리; 실제 결제/가격 변경 제외 | 전환율과 순수익 분리, 산식·신뢰구간·표본검증 |
 
 기존 ID 유지, 신규 SKU 0. 가격·기간 추정, 독립 재현/권리/시장 검증 전 판매 HOLD. agentaudit를 기반으로 유료 감사 판매하지 않음. 원본·코드·배포·권한·CI·고객 정보 변경/공개 및 유료 API 호출 없음. 저장은 원격 커밋/readback으로 별도 검증.
+
+
+## 2026-12-26 — DAILY-2026-12-26 (09:57 KST 조사 시작)
+
+### 사실: 공식 Today 및 외부 스냅샷
+- https://github.com/trending?since=daily : Internal Error (원인 미확인). https://github.com/trending : Today, Language Any, 14개 행 직접 관측. 직접 표시 첫 행 dsh-Go, Horizon 없음; 외부 RepoWatch/Mackeabit은 Horizon 1위 포함 15개. 공식 순위의 원래 1~20 위치를 복원하지 않고 직접 관측 순서만 보존. 15~20번째 직접 행 미확인; 원래 순위 귀속 차이 미해결. 공식 갱신시각 미표시.
+| 직접 관측 순서(공식 페이지) | 원본 URL | 표시 Today | 총 스타 | 기능·사례 | LICENSE 일부 | 최근 HEAD | latest release |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/ccch1mneyyy/dsh-Go | +2386 | 77433 | 모바일 코딩 에이전트 세션·승인 | AGPL-3.0 | 9a2c6fe1f1323c2e1cf013cd44e453a0ef8190f2 | v2.3.3 |
+| 2 | https://github.com/google-gemini/demolab | +882 | 10073 | 디자인·연구 데모 스킬 | Apache-2.0 | 19edd061dae1c4d792928177b7b8a16f0de8e7b6 | 미확인 |
+| 3 | https://github.com/alibaba/open-code-review | +455 | 61205 | 정적 분석+AI 코드 감사 | Apache-2.0 | 428089487c36fb6a6212076958ef53b389d25ff9 | v1.15.2 |
+| 4 | https://github.com/mlflow/mlflow | +95 | 30252 | AI 실험·추적·평가 | Apache-2.0 (LICENSE.txt) | 5e65ab3835eda66004a3d3f37d0c6cc7f532ecde | v3.19.0 |
+| 5 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1963 | 171543 | UI 디자인 가이드 | MIT | 91feba57786a35c2b397ce060ed9075f0179b447 | v2.15.0 |
+| 6 | https://github.com/kalil0321/reverse-api-engineer | +1522 | 11297 | 허가된 API 계약 분석 | MIT | 3a4443a404ac90fe197e6cfadc04840a462d7c4c | v0.19.0 |
+| 7 | https://github.com/Gamer92000/echo-dot-assist | +293 | 3679 | 기존 Echo 기기의 로컬 음성 단말 연구 | MIT | 98bcdb39d0be4020129456b51714a06644d8589c | 미확인 |
+| 8 | https://github.com/ccch1mneyyy/dsh-TUI | +55 | 9613 | 코딩 에이전트 터미널 UI | MIT | e6502f69d8f4fcccd2775c00c8f7ad07b76313e8 | v0.21.4 |
+| 9 | https://github.com/pydantic/monty | +281 | 10151 | 제한 Python 실행 | MIT | 39a02a1feb657ce151dd52afa4f00441f44164ac | v1.7.0 |
+| 10 | https://github.com/armanlife/arman-vpn-client | +396 | 2400 | 비공식 VPN 클라이언트 | GPL-3.0 | dd90ff99e4e2aa3006154ef12a37e58cc0629689 | v1.0.24 |
+| 11 | https://github.com/thesysdev/openui | +301 | 25833 | 스트리밍 생성형 UI | MIT | 10e7c709c56425341a3282514c44bc8997c6b161 | @openuidev/vue-lang@1.3.2 |
+| 12 | https://github.com/BerriAI/litellm | +267 | 66008 | 모델 게이트웨이·비용 기록 | MIT 일반부/Enterprise 별도 | b7f912aebb8055b1af85eee0813e2afe7a0875be | v1.115.1 |
+| 13 | https://github.com/0x0funky/agent-sprite-forge | +127 | 7335 | 2D 게임 스프라이트 제작 | MIT | 7dc3d1edf07ee29392ae300a20a165f428e40b0d | v1.0.1 |
+| 14 | https://github.com/pingdotgg/t3code | +1283 | 112033 | 다중 코딩 에이전트 원격 UI | MIT | 18edef415d017be68be748e15703ff83f5ec7830 | v0.1.17 |
+
+14개 README·LICENSE(MLflow LICENSE.txt) 원문 일부 및 HEAD 개별 확인, release 12/14 확인(두 latest 페이지 접근 실패). 실행·종속물 전수 감사 NOT_RUN.
+- 외부 RepoWatch https://repowatch.top/en/daily/2026-12-26 : 08:04 KST(07:04 Shanghai), 15개, 총 +11332; Horizon 1위 +1026/17968, 이어 위 14개와 동일 순서, 외부 캡처이며 공식 직접 순위에 삽입 금지. Horizon 개별 README·MIT·HEAD 0f93905bba27881965b0672abb78ea6ebc736c2f·v2.0.0 확인. https://www.mackeabit.co.kr/trending/ 06:11 KST 15개 표시, 동일 원자료의 별도 스냅샷.
+- A https://trending.ddewhurst.com/ : 09:00 KST, GitHub Trending/API 기반 증가량순 15개, +11245 표시; 독립 증거로 중복 계산 금지.
+| A 순위 | 저장소 | Today |
+| --- | --- | --- |
+| 1 | dsh-Go | +2375 |
+| 2 | UI UX Pro Max | +1962 |
+| 3 | Reverse API Engineer | +1504 |
+| 4 | T3 Code | +1281 |
+| 5 | Horizon | +950 |
+| 6 | DemoLab | +870 |
+| 7 | OpenCodeReview | +469 |
+| 8 | OpenUI | +354 |
+| 9 | Arman VPN | +340 |
+| 10 | Monty | +294 |
+| 11 | echo-dot-assist | +281 |
+| 12 | LiteLLM | +271 |
+| 13 | Agent Sprite Forge | +142 |
+| 14 | dsh-TUI | +83 |
+| 15 | MLflow | +69 |
+
+- B https://trendrepo.dev/ : 09:20 KST 갱신, 미국 태평양 자정 이후 부분일, Above pace 정렬. 재조회 수치 변동 가능; 합산 금지. 아래 관측 상위 20개 및 후보에 해당하는 #24/#29/#40는 별도 기술표 참고.
+| B 순위 | 저장소 | 총 스타 | Today | Above pace |
+| --- | --- | --- | --- | --- |
+| 1 | smooth | 2693 | +2547 | +2448 |
+| 2 | hybrid-cls-v2 | 909 | +908 | +907 |
+| 3 | t3os | 648 | +648 | +648 |
+| 4 | openui | 25989 | +601 | +406 |
+| 5 | Luna-Translator | 7766 | +777 | +392 |
+| 6 | bloodshot | 347 | +347 | +347 |
+| 7 | ARTEX | 52818 | +891 | +314 |
+| 8 | android-reels-blocker-benchmarks | 288 | +288 | +288 |
+| 9 | talktofit-3d-exercises | 676 | +332 | +252 |
+| 10 | claude-code-action | 10800 | +305 | +251 |
+| 11 | zapret-discord-youtube | 38258 | +24 | +223 |
+| 12 | obscura | 44346 | +654 | +220 |
+| 13 | nit | 227 | +218 | +217 |
+| 14 | gitignore | 176882 | +207 | +206 |
+| 15 | Hello-World | 4384 | +206 | +204 |
+| 16 | cat-cursor | 337 | +250 | +191 |
+| 17 | Horizon | 18021 | +727 | +190 |
+| 18 | hyperbox | 1975 | +265 | +174 |
+| 19 | dyno | 174 | +173 | +172 |
+| 20 | dsh-TUI | 9657 | +205 | +170 |
+
+- C https://ghtrends.dev/daily/ : 12/26 게시판이나 실제 집계 12/24 UTC 전체(12/24 09:00~12/25 09:00 KST), GitHub star history 기반 별도 수집; 정확한 게시 시각 미표시. Rank Radar https://zhuikan.com/b/daily/2026-12-25 는 Internal Error로 C 대체. 외부 B·C 비선정 원본의 개별 검사 NOT_RUN.
+| C 순위 | 저장소 | 12/24 UTC 별 수 |
+| --- | --- | --- |
+| 1 | stablyai/orca | +2978 |
+| 2 | yetone/alma | +2898 |
+| 3 | ccch1mneyyy/dsh-Go | +2534 |
+| 4 | 성인 콘텐츠 생성기 링크 모음 (연구 제외) | +2222 |
+| 5 | anomalyco/blood | +2128 |
+| 6 | RxinnotRstar/Rxinns-video-museum | +1830 |
+| 7 | future-agi/omega | +1799 |
+| 8 | nextlevelbuilder/ui-ux-pro-max-skill | +1777 |
+| 9 | HuhDept/WinRust | +1653 |
+| 10 | Ray-lea/Argus | +1371 |
+
+### 별도 핵심 기술 (연구 우선순위, 공식 순위 아님)
+| 순위·원본 | 총 스타 / 기간 증가 출처 | 생성일/나이 | 릴리스 | LICENSE 일부 | HEAD | 기능/환경 | 연계 및 최소 시험 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. https://github.com/Abomination81/magic-scraper | B #24: 508 / +300 | 12/24 (외부 OSS Radar) | v3.0.0a69 pre-release | MIT | 8206d57c63ef3b7e45a15d1e35d990f7049a76a2 | Python 3.11+, 저장된 HTML 오프라인 예제; 필드 근거·체크섬·재개 | DBVORA/candle_scraper; 합성 자료만, 접근 통제 우회/유료 호출 제외; 20개 정답·결측·중복·재개 검증 |
+| 2. https://github.com/VerDevWeb/autoQA | 미확인 / 미확인 | 미확인 | 미확인 | Apache-2.0 | 8cb0988ddbf78916eb97c5461263b9a428f42967 | Node.js/Playwright/LangGraph, DOM 압축, 콘솔·네트워크 관측, 로컬 Ollama 표기 | QE/REA_WEB; 10개 합성 웹 결함·오탐·실제 재현·모델 판단 오류; 외부 메일/업로드 금지 |
+| 3. https://github.com/nexu-io/opentv | API 2547 / 미확인 | 12/15 01:35 KST | v0.1.13 | Apache-2.0 | 0ea7284d858d50765fa2b21e411ae31f056a8939 | Node.js 22.19+, Electron, 편집 가능한 영상 DAG·FFmpeg; 유료 모델·구독 존재 | FFAX; 자체 영상 15초 3종 비교, 생성 모델/템플릿 권리·렌더 시간·비용 별도 |
+| 4. https://github.com/notinferred/keypaste | B #40: 2167 / +113 | 09/06 08:53 KST (API) | latest 접근 실패; README 1.0 | AGPL-3.0 | 7e8166a800a6820b34b57f322d904012251bef24 | Windows 지원 표기, KDBX 기반 승인·비밀 전달; 실제 비밀값 사용 금지 | BOA/HAE; 값 없는 합성 정책의 허용/거부·로그·자식 프로세스 누출 검사 설계; 권리·실비밀 HOLD |
+| 5. https://github.com/anomalyco/bloodshot | B #6: 347 / +347 | B new today, 정확일 미확인 | GitHub latest 접근 실패; README 0.1.0 | MIT | 315e473b39a70b3fcb76b9de99bc66f5edcbb30b | Blood 0.0.23, macOS arm64/Linux CLI, Windows 실험적 소스 빌드; 코드 기반 3D·프레임 QA | FFAX; 결정론적 렌더 검증 방식 연구, Windows 직접 실행 HOLD |
+| 6. https://github.com/Symbolia-Assurance/hybrid-cls-v2 | B #2: 909 / +908 | 12/25 (GitDiscover, B new today) | latest 접근 실패 | MITNC-1.0, Anthropic 제외 | 78d19da6ecf10075975d2916eb6814da847ef89a | Python 3.10+ PyTorch 2.2+; 개발자 실험 48GB L40S, cold 27.19 MiB != 전체 VRAM, peak 34.46–35.53 GiB | AXI/MLA/EAI; 메모리·정확도 비교 설계만, 4GB 직접 실행 부적합, 라이선스 HOLD |
+| 7. https://github.com/rammcodes/rust-studio | B #29: 136 / +136 | B new today, 정확일 미확인 | 미확인 | LICENSE 접근 실패 | 54e9b4e120c6a036ac932b91f64139f82905510c | Windows 스크린 녹화·클릭 확대·커서 보정·MP4/GIF; 미서명 바이너리 | FFAX; 설치·재배포 HOLD; 자체 녹화의 품질·FPS·메모리 비교 설계 |
+| 8. https://github.com/sidwebworks/nit | B #13: 227 / +218 | B 41일령, 정확일 미확인 | v1.19.1 | AGPL-3.0; 브랜드 제외 | 5babd7f885ae576abc506ef8ce6faca7a953167e | Rust/Bun/mise; 공식 AI 기능 키 필요, Windows 미확인 | QE/HAE; PR 탐색·근거 리뷰 UX 비교, 직접 도입 HOLD |
+| 9. https://github.com/fursonek/smooth | B #1: 2693 / +2547 | B 1일령, 정확일 미확인 | v0.4.1; README 0.5 early | GPL-3.0 | 54532c464760170e32c128003fa35e560bff170e | Windows 11 Rust 셸, 에이전트 상태와 로컬 사용량 표시, 클립보드 | ORBIT; UX 참고만, 셸 변경·계정 자료·클립보드 접근 HOLD |
+| 10. https://github.com/pingdotgg/t3os | B #3: 648 / +648 | B 4일령, 정확일 미확인 | v0.0.4 alpha | MIT | 64f8339fbc3339f6f07db2ece8818860bf2983a2 | Ubuntu 26.04 기반 전용 PC; 디스크 삭제, 에이전트 전체 권한·암호 없는 sudo, 디스크 미암호화 | HAE/SOVIA; 권한 경계의 반면교사; 설치 금지, 환경/보안 HOLD |
+
+10개 README 및 HEAD 확인; LICENSE 9/10 일부 확인, rust-studio 미확인. 실제 실행·설치·비용/품질/시간 절감 UNMEASURED/NOT_RUN. 정확한 후보별 분 단위 조회시각 미기록(이번 오전 조사). 외부 B 숫자는 관측값; 생성일과 증가량 미확인 항목을 추정하지 않음. OpenTV API https://api.github.com/repos/nexu-io/opentv; keypaste API https://api.github.com/repos/notinferred/keypaste (생성일만, 과거 캐시). Magic Scraper 생성일 https://ossradar.net/repo/Abomination81/magic-scraper; 프리릴리스 https://github.com/Abomination81/magic-scraper/releases. UI 검수 https://github.com/VerDevWeb/autoQA. OpenTV의 비용 1/10 주장은 미검증. Hybrid CLS의 캐시 크기와 전체 VRAM은 구별. 상업권 보류 대상 코드 재사용 금지.
+- GitHub 검색 created:>=2026-11-26 sort:stars-desc 8개 분야 각각 수행: agent automation / coding agent MCP / reverse engineering code graph / n8n workflow / visual regression UI / agent test security / local LLM / data automation. 각 5개 반환, 역공학 3개. 웹 키워드 추가 검색 병행. 최근 생성 검색은 순증가 측정 아님; 검색 반환에 날짜/별 수 없는 경우 별도 출처 확인; 전수 조사 아님.
+- 중요 기존 릴리스: OpenCodeReview v1.15.2(12/25) 작업 대기 이후 토큰 예산 재확인·PR 종료 취소·SDK retry 설정 https://github.com/alibaba/open-code-review/releases/tag/v1.15.2 ; LiteLLM v1.115.1(12/25) 선택적 spend-log collector/PgBouncer 구성에서 DB 비밀번호 요구 https://github.com/BerriAI/litellm/releases/tag/v1.115.1 ; n8n 12/24 stable v3.7.6·v2.50.20, beta 3.8.2 별도 https://github.com/n8n-io/n8n/releases?expanded=true . 기존 버전 대비 확인된 문서 변화; n8n 이번 README/LICENSE/HEAD NOT_RUN. n8n 상업 호스팅 제한 별도 검토.
+### 분석: 기존 프로젝트 연계 (전체 표)
+| 적용 프로젝트 | 기술 원본 URL | 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- |
+| DBVORA·candle_scraper | https://github.com/Abomination81/magic-scraper | 필드별 출처·체크섬·결측·재개 | 합성 저장 파일만 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·SOVIA/QE | https://github.com/VerDevWeb/autoQA | DOM·콘솔·네트워크 기반 기능 회귀 및 관측/추론 분리 | 우선 비교 설계 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/nexu-io/opentv | 영상 장면 DAG와 FFmpeg 출력·수정 원본 | 유료 모델 금지, 권리/환경 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·HAE | https://github.com/notinferred/keypaste | 비밀값 요청 단위 승인·로컬 감사 로그 | AGPL·보안 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/anomalyco/bloodshot | 프레임 독립 렌더·결정론적 QA | Windows 환경 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| AXI·MLA·EAI | https://github.com/Symbolia-Assurance/hybrid-cls-v2 | 긴 컨텍스트의 메모리 계층별 비교 및 실패 경계 | GPU·MITNC 권리 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX | https://github.com/rammcodes/rust-studio | 제품 시연 녹화의 클릭 줌·커서 보정 | 미서명·LICENSE HOLD | README/commit 확인, LICENSE·실행 NOT_RUN/미확인; 제품 코드 비교 NOT_RUN |
+| HAE·IAE_dev·SOVIA/QE | https://github.com/sidwebworks/nit | PR 리뷰 시 변경 위치·정의 탐색 | AGPL·유료 기능·Windows HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| ORBIT·HAE·LA | https://github.com/fursonek/smooth | 사용량 및 승인 대기 표시 UX | 셸/클립보드 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·SOVIA | https://github.com/pingdotgg/t3os | 전용 작업 환경의 권한·디스크·복구 위험 반면교사 | 설치 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/thesysdev/openui | 등록 컴포넌트 기반 생성 UI 및 이벤트 경계 | 합성 UI 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | 2D 캐릭터·게임 자산 일관성 및 투명 배경 | 자체 자산·모델 권리 검증 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev·ORBIT | https://github.com/ccch1mneyyy/dsh-Go | 모바일 승인·세션 상태 UX | AGPL·원격 연결 HOLD | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·SOVIA/QE·IAE_dev | https://github.com/alibaba/open-code-review | v1.15.2 작업 대기 후 토큰 예산 재확인·종료 PR 작업 취소 | 기존 검수와 문서 비교 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·MLA·EAI | https://github.com/BerriAI/litellm | v1.115.1 선택적 spend-log sidecar DB 비밀번호 요구 변경 | 실행·환경변수 변경 금지 | README·LICENSE 원문 일부·commit 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·IAE_dev·DBVORA·PayPal | https://github.com/n8n-io/n8n | 12/24 v2.50.20 S3 삭제 요청 무결성 및 v3.7.6 승격 오류 수정 | 합성 회귀·실거래 금지 | 공개 릴리스 확인; 이번 README/LICENSE/HEAD 및 제품/Windows NOT_RUN |
+
+KIC·UGREEN: 신규 근거 부족 NO_CHANGE. 전체 16행. [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md) 참조. 공개 SOVIA README 12/26의 ML·QE 역할 분리 및 BOA/ORBIT 업무 경계 비교; AXI 공개 연구 README의 추론 경량화 목적과 비교. 중앙 정책 branch HEAD c4a574aed897088e49475ad3f4dd3886b77629cc/AGENTS·STATUS·정본 일부 확인(읽기 전용). 제품별 최신 원본 코드 직접 비교 NOT_RUN.
+### 제안: 독립 상품 TOP3 (기존 후보 보강, 신규 SKU 0)
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 추정 가격·기간·난이도 | 권리·위험 | 차별화·검증 |
+| --- | --- | --- | --- | --- | --- | --- |
+| WEB-02 보강 | https://github.com/Abomination81/magic-scraper · 2026-12-26 | 소형 판매자·데이터 담당 | 권리 보유 HTML/CSV 필드 20종 정제·근거·오류/재개 보고 | 5만~17.5만원 / 1~2일 / 중 | MIT 고지·종속물; 접근 권리·개인정보·유료 기능 제외 | 필드 출처 및 체크섬; 정답·결측·중복·재개 확인 |
+| WEB-01 보강 | https://github.com/VerDevWeb/autoQA · 2026-12-26 | 웹 제작사·SaaS | 화면 3개·시나리오 10개·재현 근거·수정 우선순위 | 4만~15만원 / 1~3일 / 중상 | Apache-2.0 고지/NOTICE·모델 약관·사이트 허가; 외부 전송 금지 | 콘솔/네트워크와 화면 동작 연결; 오탐·실제 재현·부작용 확인 |
+| MEDIA-03 보강 | https://github.com/nexu-io/opentv · 2026-12-26 | 온라인 판매자·소형 SaaS | 자체 권리 소재 15~30초 MP4·장면 명세·수정본 | 5만~12만원 / 1~3일 / 중상 | Apache-2.0 코드; 템플릿·폰트·음원·모델 별도, 유료 호출 금지 | 동일 대본 3종 렌더 및 한글 자막·권리 검증 |
+
+가격·기간 추정, 출시/실행/고객 자료 처리 NOT_RUN. 기존 30개 후보 및 69개 초기 조사 기록 보존, 신규 후보 중복 확인. 모든 기술 설치·유료 API·제품 코드·권한·CI·배포 변경 금지 준수. 저장 검증은 별도 커밋/readback.
