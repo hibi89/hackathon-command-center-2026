@@ -1,5 +1,7 @@
 # 해커톤 시연 영상 제작 기준 · 2026-12-26
 
+[프론트엔드 공통 디자인 기준](FRONTEND_DESIGN_STANDARD.md) · 신규·개선 화면은 편집 전 실제 조작으로 변화·이유·다음 행동을 검증한다.
+
 신규 해커톤 영상과 개정판에 적용한다. 승인된 기준작은 [Diagrid Advent of Workflow 2026 | AFTERIMAGE – Did We Ship It Twice?](https://youtu.be/IAN-Ew-bhVc)다. 대회별 언어, 길이, 필수 시연, 금지 사항과 공개 가능 시점을 먼저 확인한다. 예외는 해당 프로젝트에 근거와 함께 기록한다.
 
 ## 기획과 편집

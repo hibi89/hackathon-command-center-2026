@@ -1,3 +1,5 @@
+> [프론트엔드 공통 디자인 기준](docs/FRONTEND_DESIGN_STANDARD.md) · 신규·개선 화면은 편집 전 실제 조작으로 변화·이유·다음 행동을 검증한다.
+
 > 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML·QE 제외, 기제출본 유지.
 
 
