@@ -468,3 +468,24 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/alphaXiv/OpenResearch | 2026-12-25 | 외부 12/24 보드 표시 원본만; 개별 원본 검사 NOT_RUN |
 | https://github.com/jaacMusic/gufo-win | 2026-12-25 | 웹 README 일부; LICENSE/commit/실행 NOT_RUN |
 | https://github.com/maluramichael/awesome-reverse-engineer-anything | 2026-12-25 | 웹 목록 일부; LICENSE/commit/실행 NOT_RUN |
+
+
+## 2026-12-26 — 신규 원본 조사 이력
+
+| 원본 URL | 조사일 | 검증 수준 |
+| --- | --- | --- |
+| https://github.com/Gamer92000/echo-dot-assist | 2026-12-26 | 공식 Today 직접 표시; README·LICENSE 일부 MIT·HEAD 98bcdb39d0be4020129456b51714a06644d8589c·release 미확인; 실행 NOT_RUN |
+| https://github.com/ccch1mneyyy/dsh-TUI | 2026-12-26 | 공식 Today 직접 표시; README·LICENSE 일부 MIT·HEAD e6502f69d8f4fcccd2775c00c8f7ad07b76313e8·release v0.21.4; 실행 NOT_RUN |
+| https://github.com/armanlife/arman-vpn-client | 2026-12-26 | 공식 Today 직접 표시; README·LICENSE 일부 GPL-3.0·HEAD dd90ff99e4e2aa3006154ef12a37e58cc0629689·release v1.0.24; 실행 NOT_RUN |
+| https://github.com/thesysdev/openui | 2026-12-26 | 공식 Today 직접 표시; README·LICENSE 일부 MIT·HEAD 10e7c709c56425341a3282514c44bc8997c6b161·release @openuidev/vue-lang@1.3.2; 실행 NOT_RUN |
+| https://github.com/0x0funky/agent-sprite-forge | 2026-12-26 | 공식 Today 직접 표시; README·LICENSE 일부 MIT·HEAD 7dc3d1edf07ee29392ae300a20a165f428e40b0d·release v1.0.1; 실행 NOT_RUN |
+| https://github.com/Abomination81/magic-scraper | 2026-12-26 | 별도 발굴; B #24: 508 / +300; README·LICENSE MIT·HEAD 8206d57c63ef3b7e45a15d1e35d990f7049a76a2·release v3.0.0a69 pre-release; 실행 NOT_RUN |
+| https://github.com/VerDevWeb/autoQA | 2026-12-26 | 별도 발굴; 미확인 / 미확인; README·LICENSE Apache-2.0·HEAD 8cb0988ddbf78916eb97c5461263b9a428f42967·release 미확인; 실행 NOT_RUN |
+| https://github.com/nexu-io/opentv | 2026-12-26 | 별도 발굴; API 2547 / 미확인; README·LICENSE Apache-2.0·HEAD 0ea7284d858d50765fa2b21e411ae31f056a8939·release v0.1.13; 실행 NOT_RUN |
+| https://github.com/notinferred/keypaste | 2026-12-26 | 별도 발굴; B #40: 2167 / +113; README·LICENSE AGPL-3.0·HEAD 7e8166a800a6820b34b57f322d904012251bef24·release latest 접근 실패; README 1.0; 실행 NOT_RUN |
+| https://github.com/anomalyco/bloodshot | 2026-12-26 | 별도 발굴; B #6: 347 / +347; README·LICENSE MIT·HEAD 315e473b39a70b3fcb76b9de99bc66f5edcbb30b·release GitHub latest 접근 실패; README 0.1.0; 실행 NOT_RUN |
+| https://github.com/Symbolia-Assurance/hybrid-cls-v2 | 2026-12-26 | 별도 발굴; B #2: 909 / +908; README·LICENSE MITNC-1.0, Anthropic 제외·HEAD 78d19da6ecf10075975d2916eb6814da847ef89a·release latest 접근 실패; 실행 NOT_RUN |
+| https://github.com/rammcodes/rust-studio | 2026-12-26 | 별도 발굴; B #29: 136 / +136; README·LICENSE LICENSE 접근 실패·HEAD 54e9b4e120c6a036ac932b91f64139f82905510c·release 미확인; 실행 NOT_RUN |
+| https://github.com/sidwebworks/nit | 2026-12-26 | 별도 발굴; B #13: 227 / +218; README·LICENSE AGPL-3.0; 브랜드 제외·HEAD 5babd7f885ae576abc506ef8ce6faca7a953167e·release v1.19.1; 실행 NOT_RUN |
+| https://github.com/fursonek/smooth | 2026-12-26 | 별도 발굴; B #1: 2693 / +2547; README·LICENSE GPL-3.0·HEAD 54532c464760170e32c128003fa35e560bff170e·release v0.4.1; README 0.5 early; 실행 NOT_RUN |
+| https://github.com/pingdotgg/t3os | 2026-12-26 | 별도 발굴; B #3: 648 / +648; README·LICENSE MIT·HEAD 64f8339fbc3339f6f07db2ece8818860bf2983a2·release v0.0.4 alpha; 실행 NOT_RUN |
