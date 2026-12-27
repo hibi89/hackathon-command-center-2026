@@ -328,3 +328,19 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·IAE_dev·DBVORA·PayPal | https://github.com/n8n-io/n8n | 12/24 v2.50.20 S3 삭제 요청 무결성 및 v3.7.6 승격 오류 수정 | 합성 회귀·실거래 금지 | 공개 릴리스 확인; 이번 README/LICENSE/HEAD 및 제품/Windows NOT_RUN |
 
 16행 연구 제안; KIC·UGREEN NO_CHANGE. 제품 직접 비교·실행·비용 UNMEASURED/NOT_RUN.
+
+
+## 2026-12-27
+
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- | --- |
+| DBVORA·HAE | https://github.com/google/or-tools | 합성 일정·자원 배정의 제약 만족 및 최적화 | 우선 비교시험 설계 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/QE·AXI·MLA·EAI | https://github.com/future-agi/future-agi | 에이전트 도구 호출·실패 추적 및 독립 평가 원장 | 무료 로컬 구조 비교, 설치/유료 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·AXI | https://github.com/NVlabs/nanolize | 동일 결과 보존을 전제로 코드 간소화·영상 렌더 비교 | 소형 CPU 후보, 전체 GPU harness HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/meta/astryx | 토큰·컴포넌트 표준과 접근성 비교 | React beta 호환성 검토 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/agegr/pi-web | 기존 세션 재개 및 로컬 상태 표시 | 세션 접근·원격 노출 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/QE·HAE | https://github.com/anthropics/claude-code-action | 이슈/PR 자동응답과 승인형 작업 분리 | CI/권한 변경 금지, 문서 비교 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| DBVORA·SOVIA/QE | https://github.com/opendatalab/MinerU | 복잡한 표·문서 구조 추출과 페이지 근거 | 추가 상업 조건·4GB 환경 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.0.2 iPhone 검은 건물 렌더 결함 회귀 | 모바일 합성 자산 비교 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+
+8행 연구 제안; KIC·PayPal·UGREEN·candle_scraper NO_CHANGE. 제품 직접 비교·실행·비용 NOT_RUN/UNMEASURED.
