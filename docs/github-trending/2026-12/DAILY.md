@@ -1178,3 +1178,67 @@ KIC·UGREEN: 신규 근거 부족 NO_CHANGE. 전체 16행. [TECH_PROJECT_LINKAGE
 | MEDIA-03 보강 | https://github.com/nexu-io/opentv · 2026-12-26 | 온라인 판매자·소형 SaaS | 자체 권리 소재 15~30초 MP4·장면 명세·수정본 | 5만~12만원 / 1~3일 / 중상 | Apache-2.0 코드; 템플릿·폰트·음원·모델 별도, 유료 호출 금지 | 동일 대본 3종 렌더 및 한글 자막·권리 검증 |
 
 가격·기간 추정, 출시/실행/고객 자료 처리 NOT_RUN. 기존 30개 후보 및 69개 초기 조사 기록 보존, 신규 후보 중복 확인. 모든 기술 설치·유료 API·제품 코드·권한·CI·배포 변경 금지 준수. 저장 검증은 별도 커밋/readback.
+
+
+## DAILY-2026-12-27 (09:57 KST 조사 시작)
+
+### 사실 — 공식 Today
+- https://github.com/trending?since=daily 는 Internal Error, 원인 미확인. https://github.com/trending 직접 열람 성공, Today 표시 15행의 순서와 수치를 기록. 16~20위 미표시/미확인. 공식 페이지 자체의 갱신 시각은 미표시; 첫 검색 스냅샷과 직접 조회 총 스타 수가 달라 직접 조회 값만 사용. 주간·월간은 이번 일간 범위 아님.
+| 순서 | 원본 URL | Today 증가 | 총 스타 | 핵심 기능·사례 | LICENSE 확인 범위 | HEAD | latest release |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | https://github.com/Thysrael/Horizon | +1295 | 19545 | 뉴스 수집·요약 / 일간 보고 | MIT | e7d54dbc20b2b299c36a5d2f7d66a3f8e5e1daac | v2.0.0 |
+| 2 | https://github.com/0x0funky/agent-sprite-forge | +519 | 8007 | 게임 스프라이트·맵 제작 | MIT | dfdb45086a2a660443215f5780d73c1b0bae401a | v1.0.2 |
+| 3 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | +1280 | 172944 | 디자인 가이드·UI 검수 | MIT | 6ee57c6a2942d0ab868b022229f5a20c306e9f9a | v2.15.0 |
+| 4 | https://github.com/google/or-tools | +247 | 15283 | 제약 최적화 / 일정·배차 | Apache-2.0 | 017b6e219a35be26bc8ae6ce5b23218e8f606549 | v9.15 |
+| 5 | https://github.com/kalil0321/reverse-api-engineer | +1377 | 12828 | 허가된 웹 API 계약 분석 | MIT | 523fa9809818e04a296859d47a7f111666c966fb | latest 접근 오류 |
+| 6 | https://github.com/anthropics/claude-code-action | +251 | 11004 | PR·이슈 지원 코딩 에이전트 | MIT | a1c1ca95b1c7d4bc259239f197fef687e3c00ebf | v1 |
+| 7 | https://github.com/thesysdev/openui | +910 | 26760 | 생성 UI 컴포넌트·스트리밍 | MIT | 10e7c709c56425341a3282514c44bc8997c6b161 | @openuidev/vue-lang@1.3.2 |
+| 8 | https://github.com/alibaba/open-code-review | +437 | 61864 | 정적 규칙+AI 코드 검수 | Apache-2.0 | 428089487c36fb6a6212076958ef53b389d25ff9 | v1.15.2 |
+| 9 | https://github.com/google-gemini/demolab | +736 | 10761 | 창작·프론트엔드 데모 스킬 | Apache-2.0 | 19edd061dae1c4d792928177b7b8a16f0de8e7b6 | latest 접근 오류 |
+| 10 | https://github.com/future-agi/future-agi | +698 | 6458 | 에이전트 추적·평가·시뮬레이션·가드레일 | Apache-2.0 | 25d536f1cbdffec86c213887eab3d59cf124d08a | v1.68.2 |
+| 11 | https://github.com/sergebulaev/linkedin-skills | +214 | 7246 | LinkedIn 글 작성·콘텐츠 기획 | MIT | 690673a8f3a35af334ce5b816dce40d533bad9fe | v1.1.33 |
+| 12 | https://github.com/meta/astryx | +230 | 37818 | React 19+ 디자인 시스템 / 컴포넌트 표준화 | MIT | 4b448dfac8d11c6d63106f70193194f2e4032494 | v0.7.36 |
+| 13 | https://github.com/RxinnotRstar/Rxinns-video-museum | +851 | 6305 | 영상 아카이브 / 권리 확인 전 재사용 금지 | 미확인 | 4d094f8504fe800d8bde184338d5abd1c3b939df | latest 접근 오류 |
+| 14 | https://github.com/opendatalab/MinerU | +51 | 86272 | PDF·Office 구조 추출 / 문서 검색 | Apache-2.0+추가 조건(LICENSE.md) | a59839375e15e946fe62fa9bf2e28b2e17b63f60 | 4.5.5 |
+| 15 | https://github.com/agegr/pi-web | +126 | 9293 | 로컬 코딩 에이전트 브라우저 UI | MIT | 7e668475b98810b91d8ef0e86b1136018d30f837 | v0.25.0 |
+
+README 15/15, LICENSE 원문 일부 14/15(MinerU LICENSE.md 별도 확인), HEAD 15/15, latest release 12/15 확인(3건 접근 오류). HEAD 날짜 자체와 전체 종속물·실행은 미검증. MIT 고지 보존; Apache-2.0 고지/NOTICE·특허 조항 확인 필요. MinerU는 표준 Apache만이 아님: 월간 활성 이용자 1억 초과 또는 월매출 2천만 USD 초과 시 별도 상업 라이선스, 제3자 온라인 서비스에는 사용 표시 의무. https://github.com/opendatalab/MinerU/blob/master/LICENSE.md . 영상 박물관 저작권·LICENSE 미확인으로 재사용 HOLD. 전일 대비 직접 행 순서 변화: Horizon 이번 1번째, sprite-forge 13→2, UI UX 5→3, OR-Tools·Future AGI 등 등장. 소스 시각 다름에 따른 변화이며 순증가 추정 아님.
+
+### 외부 트렌딩 (공식과 분리)
+- https://trending.ddewhurst.com/ : 12/26 20:00 UTC = 12/27 05:00 KST, Today 증가량 정렬, 15개. 공식 원자료를 재정렬한 복제이므로 독립 근거 아님. #1 reverse-api-engineer +1377, #2 Horizon +1295, #3 UI UX Pro Max +1280, #4 openui +910, #5 Rxinns-video-museum +851, #6 demolab +736, #7 future-agi +698, #8 agent-sprite-forge +519, #9 open-code-review +437, #10 claude-code-action +251, #11 or-tools +247, #12 astryx +230, #13 linkedin-skills +214, #14 pi-web +126, #15 MinerU +51.
+- https://trendrepo.dev/ : Today 미국 Pacific 자정(12월 PST, KST 17시) 이후 부분일, Above pace 정렬, 정확 갱신 시각 미표시. #1 bloodshot 총 2900/+1936, #2 Agent-Reach 125114/+1392, #3 everything 12338/+909, #4 blood-browser 2055/+1276, #7 MinerU 86300/+564, #19 nanolize 3679/+521. Above pace와 실제 Today는 구별. 원본 URL 미해결 항목은 후보로 추천하지 않음.
+- 독립 교차: https://gittrend.io/ : 12/25 날짜 표시, star velocity 정렬(기준 시각/타임존 미표시). #1 yetone/alma +3.4k, #2 stablyai/orca +2.5k, #3 ccch1mneyyy/dsh-Go +2.3k, #4 anomalyco/blood +2.0k, #6 reverse-api-engineer +1.5k. 전일 이전 스냅샷이므로 오늘 숫자로 합산하지 않음. https://github.com/patrick-creates/rising-repos-tracker : 12/25 스냅샷 30일 일평균 #1 orca 2501.3/day, #2 dsh-Go 1489.1/day. 순증가/오늘 값 아님. 독립 기간/수집 차이로 동일 시각 교차 검증 PARTIAL.
+
+### 순위 밖 핵심 기술 (별도 연구, 최대 10 중 4개)
+| 원본 URL | 별·생성 정보 | LICENSE | HEAD | 최신 릴리스 | 실제 조건·판단 |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/NVlabs/nanolize | trendrepo #19, 총 3679 / Today +521 / 7d +2148, 22일령 | Apache-2.0 | 940679f08ea7666a84a7cdf4b09557a5a0502dd7 | latest/API 접근 오류, 정확 생성일 미확인 | 코드 축소와 렌더 결과 보존; 전체 영상 harness는 Linux Slurm/4 CUDA GPU/유료 모델 세션 필요. 소형 CPU 실험만 후보. 개발자 공개 비용 12/23~24 연구 및 README 참고; 자체 절감 UNMEASURED. |
+| https://github.com/StanislavV01/pdfctx | 최근 30일 검색 반환, 생성일·총 스타·증가량 미확인 | MIT | 7df13d190d296eb2a1b13afb1672861bc703f336 | latest/API 접근 오류 | Python 3.11+, 문서 구획·페이지 좌표·로컬 검색/MCP. 이전 조사 후보; HEAD 재확인, 신규 릴리스 미확인. 기존 파서와 비교용; 자체 성능 UNMEASURED. |
+| https://github.com/MorMar7/marrow-rea-studio | 최근 30일 검색 반환, 생성일·총 스타·증가량 미확인 | MIT (GUI), REA 엔진 별도 | cb16ff9e68af46de93a24e93e32e22a21a2aaa61 | latest NOT_RUN | REA 6.8.0 별도 설치 전제, README는 상류 utabk/marrow 링크. fork/상류 차이 미검증; Windows 지원 주장만, 허가된 자체 샘플 비교 전 HOLD. |
+| https://github.com/bizzono/aegis-graph | 최근 30일 검색 반환, 생성일·총 스타·증가량 미확인 | 비상업/유료 상업 이중 라이선스 | cfe0dd161bd532e90bd9902a778bf8dbbde54747 | latest NOT_RUN | WASM 코드 보호 연구, Rust/도구체인 필요. 유료 상업권 때문에 제품 재사용 HOLD; 성능 주장 미검증. |
+
+- 8개 분야 독립 GitHub 검색(created:>=2026-11-27 sort:stars-desc): agent automation, coding agent MCP, reverse engineering code graph, n8n workflow, visual regression UI, agent test security, local LLM, data automation. 각 5개(역공학 3개) 반환, 검색 메타데이터에 스타/생성일 누락; 조건부 후보 선별만, 신규 급성장 전수 검증 불가. 별도 웹 검색도 수행. 12/22 n8n 3.8.0 릴리스 문서의 Assistant 노드 정책/MCP 등록부 탐색 확인: https://github.com/n8n-io/n8n/releases?after=n8n-core%400.63.0 ; 12/24 v2.50.20 보안/무결성 변경은 전일 이미 보고. 신규 변화 근거 불충분으로 n8n 연계 반복 없음. nanolize 공개 README https://github.com/NVlabs/nanolize 및 12/23~24 결과 https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md : 전체 영상의 높은 모델·GPU 비용 때문에 원래 full harness 도입 보류. 정확 개별 분 단위 시각 미기록(오전 조회).
+- 중요 발견 TOP3: ① OR-Tools 바로 시험 후보(승인 후 합성 10개 일정 문제에서 기존 탐욕 배정/정확 탐색과 비교), ② Future AGI 대체 검토(고정 20개 합성 에이전트 실패의 추적·평가 일치 및 토큰/메모리 비교, 설치 요건 미확인), ③ nanolize 보류/소형 비교(동일 15초 영상 프레임·음성·코드·시간·비용, GPU/유료 모델 금지). 현재 TEST-LAB 01~07 및 별도 EXP-08의 실행 범위를 변경하지 않는다. 속도/비용/품질 UNMEASURED.
+
+### 분석 — 기존 프로젝트 연계 (전체 신규/변화 표)
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+| --- | --- | --- | --- | --- | --- |
+| DBVORA·HAE | https://github.com/google/or-tools | 합성 일정·자원 배정의 제약 만족 및 최적화 | 우선 비교시험 설계 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/QE·AXI·MLA·EAI | https://github.com/future-agi/future-agi | 에이전트 도구 호출·실패 추적 및 독립 평가 원장 | 무료 로컬 구조 비교, 설치/유료 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·AXI | https://github.com/NVlabs/nanolize | 동일 결과 보존을 전제로 코드 간소화·영상 렌더 비교 | 소형 CPU 후보, 전체 GPU harness HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/meta/astryx | 토큰·컴포넌트 표준과 접근성 비교 | React beta 호환성 검토 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| HAE·LA·IAE_dev | https://github.com/agegr/pi-web | 기존 세션 재개 및 로컬 상태 표시 | 세션 접근·원격 노출 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| SOVIA/QE·HAE | https://github.com/anthropics/claude-code-action | 이슈/PR 자동응답과 승인형 작업 분리 | CI/권한 변경 금지, 문서 비교 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| DBVORA·SOVIA/QE | https://github.com/opendatalab/MinerU | 복잡한 표·문서 구조 추출과 페이지 근거 | 추가 상업 조건·4GB 환경 HOLD | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.0.2 iPhone 검은 건물 렌더 결함 회귀 | 모바일 합성 자산 비교 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
+
+중앙 kmong-productization 읽기 전용 HEAD 1b5b5be5cc3c9db96bde2d8b811998256623f84b, AGENTS/STATUS 일부 확인. 과거 원장과 비교, 제품별 최신 코드·실기기·정확한 비용 미검증. KIC·PayPal·UGREEN·candle_scraper 신규 근거 없음 NO_CHANGE. 다른 기존 후보는 재추천 중복 생략. [연계 원장](../TECH_PROJECT_LINKAGE.md).
+
+### 제안 — 독립 판매 TOP3 (기존 ID 보강, 신규 SKU 0)
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 추정 가격·기간·난이도 | 권리·위험 | 차별화·검증 |
+| --- | --- | --- | --- | --- | --- | --- |
+| DATA-01 보강(제약 일정 옵션) | https://github.com/google/or-tools · 2026-12-27 | 소기업·업무 배정 담당 | CSV 입력·일정표·제약 위반·불가능 사유 보고 | 8만~25만원 / 2~4일 / 중상 | Apache-2.0 고지·NOTICE·종속물; 실제 인사/운영 결정 금지 | 탐욕 배정 대비 제약 충족률·정답 소형 문제·불가능 입력·시간 |
+| DEV-02 보강 | https://github.com/future-agi/future-agi · 2026-12-27 | 소형 AI 개발팀 | 합성 에이전트 실행 추적·오류 유형·평가표 | 7만~20만원 / 2~4일 / 중상 | Apache-2.0 고지·의존물·모델 서비스 별도, 무료 로컬만 | 실패 원인과 비용·정답 연결; 데이터 누출·오탐·재현 |
+| MEDIA-03 보강 | https://github.com/NVlabs/nanolize · 2026-12-27 | 소형 영상 제작자·개발팀 | 자체 권리 소재 15초 영상 소스·렌더 전후 비교·수정 가이드 | 6만~18만원 / 2~4일 / 상 | Apache-2.0 코드; 모델·폰트·소재 별도; GPU/유료 harness 제외 | 기존 FFmpeg 대비 프레임·음성 일치·총시간·메모리; CPU-only 검증 전 판매 HOLD |
+
+추정 가격·기간, 실제 수요/실행/상업권 검증 NOT_RUN. 제품 수정·배포·권한·CI·유료 호출 없음. 공식 15/20 관측, 후보별 메타데이터 일부 누락으로 조사 PARTIAL.
