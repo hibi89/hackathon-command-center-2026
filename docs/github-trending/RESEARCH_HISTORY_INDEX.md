@@ -489,3 +489,17 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/sidwebworks/nit | 2026-12-26 | 별도 발굴; B #13: 227 / +218; README·LICENSE AGPL-3.0; 브랜드 제외·HEAD 5babd7f885ae576abc506ef8ce6faca7a953167e·release v1.19.1; 실행 NOT_RUN |
 | https://github.com/fursonek/smooth | 2026-12-26 | 별도 발굴; B #1: 2693 / +2547; README·LICENSE GPL-3.0·HEAD 54532c464760170e32c128003fa35e560bff170e·release v0.4.1; README 0.5 early; 실행 NOT_RUN |
 | https://github.com/pingdotgg/t3os | 2026-12-26 | 별도 발굴; B #3: 648 / +648; README·LICENSE MIT·HEAD 64f8339fbc3339f6f07db2ece8818860bf2983a2·release v0.0.4 alpha; 실행 NOT_RUN |
+
+
+## 2026-12-27 — 신규 원본 조사 이력
+
+| 원본 URL | 조사일 | 검증 수준 |
+| --- | --- | --- |
+| https://github.com/google/or-tools | 2026-12-27 | 공식 Today; README·LICENSE Apache-2.0·HEAD 017b6e219a35be26bc8ae6ce5b23218e8f606549·release v9.15; 실행 NOT_RUN |
+| https://github.com/anthropics/claude-code-action | 2026-12-27 | 공식 Today; README·LICENSE MIT·HEAD a1c1ca95b1c7d4bc259239f197fef687e3c00ebf·release v1; 실행 NOT_RUN |
+| https://github.com/future-agi/future-agi | 2026-12-27 | 공식 Today; README·LICENSE Apache-2.0·HEAD 25d536f1cbdffec86c213887eab3d59cf124d08a·release v1.68.2; 실행 NOT_RUN |
+| https://github.com/sergebulaev/linkedin-skills | 2026-12-27 | 공식 Today; README·LICENSE MIT·HEAD 690673a8f3a35af334ce5b816dce40d533bad9fe·release v1.1.33; 실행 NOT_RUN |
+| https://github.com/RxinnotRstar/Rxinns-video-museum | 2026-12-27 | 공식 Today; README·LICENSE 미확인·HEAD 4d094f8504fe800d8bde184338d5abd1c3b939df·release latest 접근 오류; 실행 NOT_RUN |
+| https://github.com/opendatalab/MinerU | 2026-12-27 | 공식 Today; README·LICENSE Apache-2.0+추가 조건(LICENSE.md)·HEAD a59839375e15e946fe62fa9bf2e28b2e17b63f60·release 4.5.5; 실행 NOT_RUN |
+| https://github.com/agegr/pi-web | 2026-12-27 | 공식 Today; README·LICENSE MIT·HEAD 7e668475b98810b91d8ef0e86b1136018d30f837·release v0.25.0; 실행 NOT_RUN |
+| https://github.com/NVlabs/nanolize | 2026-12-27 | 별도 발굴; trendrepo #19, 총 3679 / Today +521 / 7d +2148, 22일령; README·LICENSE Apache-2.0·HEAD 940679f08ea7666a84a7cdf4b09557a5a0502dd7·release latest/API 접근 오류, 정확 생성일 미확인; 실행 NOT_RUN |
