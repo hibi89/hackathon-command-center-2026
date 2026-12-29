@@ -122,3 +122,14 @@ Run: `ARXIV-2026-12-22-1130-KST`; 10 newly indexed IDs (one revised older paper)
 | [2612.38777](https://arxiv.org/abs/2612.38777) | 2026-12-25 | causal fault generation | Official listing 2026-12-24; v1 2026-12-23; abstract/v1 checked; selected HTML/code evidence in research; full audit/local reproduction/commercial rights pending |
 
 Run: `ARXIV-2026-12-25-1130-KST`; 8 new IDs, prior 5 recovery IDs retained (2612.04234 direct body recheck pending; no duplicate rows).
+
+
+| [2612.40337](https://arxiv.org/abs/2612.40337) | 2026-12-29 | formal specification and test oracle | Official listing 2026-12-25; v1 2026-12-24; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.41368](https://arxiv.org/abs/2612.41368) | 2026-12-29 | bounded harness evolution | Official listing 2026-12-25; v1 2026-12-24; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.39825](https://arxiv.org/abs/2612.39825) | 2026-12-29 | low-cost persistent memory | Official listing 2026-12-25; v1 2026-12-23; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.39844](https://arxiv.org/abs/2612.39844) | 2026-12-29 | action scope and effect testing | Official listing 2026-12-25; v1 2026-12-23; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.40654](https://arxiv.org/abs/2612.40654) | 2026-12-29 | evidence-gated bug triage | Official listing 2026-12-25; v1 2026-12-24; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.40155](https://arxiv.org/abs/2612.40155) | 2026-12-29 | configuration boundary testing | Official listing 2026-12-25; v1 2026-12-24; abstract/selected HTML checked; rights per research; local reproduction pending |
+| [2612.39776](https://arxiv.org/abs/2612.39776) | 2026-12-29 | explainable data cleaning | Official listing 2026-12-25; v1 2026-06-08; abstract/selected HTML checked; rights per research; local reproduction pending |
+
+Run: `ARXIV-2026-12-29-1130-KST`; seven new IDs; original 76 retained; old 5 recovery IDs retained; 2612.04234 and 2612.03740 direct primary recheck pending.
