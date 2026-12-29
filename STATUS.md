@@ -1,3 +1,15 @@
+# IL LABS 총괄 · 해총
+
+[전략본부](README.md) · [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+
+2026-12-29 KST · `hae-chief` · 분기 기준 `63c22334c6e1370ff495f55121ae59fa105208ce`
+
+전략본부와 소통 창구를 열었다. [공개 원장](chief/public.json)은 분기 전 공개 저장소 85곳과 브랜치 663개를 담는다. 지도 대조와 합성 접수·답변 분류 검사를 로컬에서 통과했다. 실서비스·자동 알림·외부 제출·모델 실험은 수행하지 않았다.
+
+---
+
+## 이전 운영 기록 · 아래 항목은 작성 당시 기준
+
 > 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML·QE 제외, 기제출본 유지.
 
 
