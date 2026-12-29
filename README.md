@@ -1,43 +1,44 @@
-# 해총 · IL LABS 전략본부
+# 피터 빅셀 · 데칼코 로지컬
 
-**IL LABS 총괄 · HAE Chief**　|　Humanized Automation Ecosystem　|　인간 중심 자동화 생태계 총괄
+**최종 산출물**　무작위 결합과 논리적 선택을 같은 예산에서 겨루게 하는 실험집과 반례 목록
 
-해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
+낯선 조합이 잘된 이유를 순서와 부품별로 분리해 다른 연구자가 다시 시험할 수 있게 한다.
 
-## 팀에서 해총에게
+## 출발점
 
-[팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+067의 위치 96개·연속 쌍 90개의 관찰에서 방향 전환 수만으로 −23회 간격을 설명하지 못했다. 규칙성과 원인 설명을 구별한다.
 
-의견이나 조정이 필요하면 [양식](chief/inbox/TEMPLATE.md)을 복사해 건의함에 파일 한 개로 남겨 주세요. 해총은 같은 파일명으로 답하고, 창립자의 선택이 필요한 사안만 따로 정리합니다. 점검은 해총을 호출할 때 진행합니다.
+[근거 원문 · DECALCO-LOGICAL d44882523](https://github.com/hibi89/DECALCO-LOGICAL/blob/d44882523068ee68831e387c7c151032b9bd194b/experiments/067/README.md) · [SMAX 팀 설계](https://github.com/hibi89/SMAX/blob/9aed7d11c8245620cd26a5f3e267acabcfcfa1b8/docs/square/TEAM.md) · 해당 원본의 실행 범위와 승인 조건을 유지한다.
 
-## 전략 자료
+## 어떻게 연결하는가
 
-[공개 저장소 지도](chief/MAP.md) · [우선순위](chief/PRIORITIES.md) · [연구 방향](chief/RESEARCH.md) · [판단 기록](chief/LOG.md) · [운영 안내](chief/RUNBOOK.md)
+- 받는 것 — 원본 문제, 바꿀 수 있는 요소와 금지 조합, 시드 목록, 시간·시도 수 상한
+- 건네는 것 — 피터 → 에디슨·짐머 · 선택 전 후보군과 탈락군, 조합 순서, 원시 관찰, 재생 시드, 반례와 적용 금지 조건
 
-## 지금 내릴 판단
+## 구현 순서와 완료 조건
 
-2026년 12월 29일 KST 기준　·　원본 기록을 검토한 해총의 제안
-
-| 먼저 볼 일 | 현재 확인한 것 | 다음 근거 |
+| 단위 | 만들 것 | 통과 조건 |
 |---|---|---|
-| [출품 확인](chief/PRIORITIES.md) | Count Once, TWIN, Second Count에 각각 제출 준비 기록이 있습니다. | 심사자가 열 수 있는 링크와 실제 접수 기록 |
-| [009 복원](chief/PRIORITIES.md) | MatchDesk는 별도 장비 복원이 남았고 RuleLens는 두 Windows 실행기에서 복원한 기록이 있습니다. | 009를 새 환경에서 복원한 뒤 거래별로 대조한 결과 |
-| [추가 검토의 효과](chief/RESEARCH.md) | CIMA의 합성 CPU 자료에서 과잉 보류 49건이 확인됐습니다. | 새 사례에서 고친 오답과 망친 정답을 각각 센 결과 |
+| DEC-01 | 가설과 실패 기준을 적고 무작위·논리·단순 기준에 같은 자료와 총예산을 준다. | 고른 결과만 남기지 않고 실패한 시도 수와 탐색 비용도 센다. |
+| DEC-02 | 우세한 조합에서 요소 하나를 제거하고 순서를 바꾼다. 같은 시드로 재생한 후 새 문제에 적용한다. | 요소를 빼도 같으면 그 요소의 기여는 미확인으로 낮춘다. |
+| DEC-03 | 다른 연구자가 원본에서 후보로, 잘못된 사례에서 원래 가설로 돌아갈 수 있게 연결한다. | 사용 조건과 철회 경로가 있는 후보만 전달한다. 적용 판단은 넘긴다. |
 
-## 이번 연구 질문
+각 단위는 해당 원본의 기존 요구사항에 연결할 설계 항목이다. 앞 단계의 증거가 없어도 사본으로 다음 단계를 설계할 수 있으며, 실증으로 인정하려면 선행 결과를 확인한다.
 
-> 주문 금액이 같아도 상품이 달라졌다면, 어제 받은 승인으로 오늘 출고해도 될까?
+## 인수 시나리오
 
-월트 리치먼의 주문 A17을 출발점으로 삼습니다. 검토자가 늘었을 때 놓친 변경을 찾아내는지, 같은 실수를 되풀이하는지 봅니다. [연구 원안과 SMAX 검증 기록 비교 →](chief/RESEARCH.md)
+1. **DEC-01-T** · 같은 시드·판본 → 후보 생성 순서 재현
+2. **DEC-02-T** · 섞은 순서만 바꾼 대조 → 결과 변화의 방향 기록
+3. **DEC-03-T** · 새 자료에서 우위 소실 → 범용 추천 금지
 
-## 바로가기
+## 12월 인계와 1월 첫 작업
 
-| 찾는 자료 | 들어갈 곳 |
-|---|---|
-| 프로젝트와 담당자 | [공개 저장소 85곳 · 개편 전 브랜치 663개](chief/MAP.md) · [IL LABS 멤버](https://github.com/hibi89/IL-LABS#멤버-소개) |
-| 팀별 연구와 협업 | [공동 게시판](https://github.com/hibi89/IL-LABS/tree/board) · [SMAX² 운영](https://github.com/hibi89/SMAX/tree/ops/square) · [월트 리치먼](https://github.com/hibi89/Walt-Richman) |
-| 기존 해커톤 | [KIC](projects/KIC.md) · [PayPal](projects/PAYPAL.md) · [UGREEN](projects/UGREEN.md) · [후속 출품](projects/SOVIA.md) |
-| 정책과 자동화 | [중앙 정책](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [기존 상황실](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [브랜치 비교 방법](chief/RUNBOOK.md) |
-| 다음 총괄 점검 | [시작](START_HERE.md) · [상태](STATUS.md) · [인계](HANDOFF.md) · [판단 이력](chief/LOG.md) |
+- **12월 31일까지** · 종이 카드로 순서를 바꿔 A17의 상품 재변경과 주문 바꿔치기를 반례로 만든다. 임의 추출 순서를 기록한다.
+- **1월 첫 확인** · P02→P03→P02처럼 최종 상태가 같지만 이력이 다른 조건 하나를 실험표에 추가한다.
+- **복구와 중단** · 재현이 안 되면 관찰과 설명을 분리해 보류한다. 원본 결과를 지우지 않는다.
 
-이곳은 `hae-chief` 브랜치입니다. [개편 전 첫 화면](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)은 당시 기록으로 보존했습니다. 지도와 검토 목록은 수동으로 갱신합니다.
+증거는 작업 ID, 입력과 후보 판본, 사전 예상, 실제 결과, 시간·비용, 미확인 범위, 이전 유효판 순으로 남긴다. 미결정은 유지 또는 보류다. 이 문서는 실행·도입 권한을 부여하지 않는다.
+
+[전체 흐름](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox) · [해총 답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers)
+
+IL LABS · 해총 설계 기준 1.0 · 2026-12-29 KST · `hae-plan/peter`
