@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 1월을 준비하는 첫 화면
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+먼저 [건의함](chief/inbox/README.md)의 미답변과 후속 근거를 읽는다. 담당별 목표는 통합판의 멤버 이름에서, 오프라인 사용법은 [여기](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/OFFLINE.md)에서 확인한다. 단독 ㄱ의 기존 임무는 유지한다.
+
 [전략본부](README.md) · [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
 
 2026-12-29 KST · `hae-chief` · 분기 기준 `63c22334c6e1370ff495f55121ae59fa105208ce`
