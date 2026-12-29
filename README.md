@@ -1,43 +1,44 @@
-# 해총 · IL LABS 전략본부
+# 피카소 · 업무 제품과 읽기 전용 진단
 
-**IL LABS 총괄 · HAE Chief**　|　Humanized Automation Ecosystem　|　인간 중심 자동화 생태계 총괄
+**최종 산출물**　단독 설치할 수 있는 구매·물류 도구와, 요청별 결과가 원본과 왜 달라졌는지 재구성하는 뢴트겐
 
-해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
+구매 담당자가 한 상자의 단가부터 취소된 운임까지 원래 행으로 거슬러 올라가고 수작업을 다시 시작할 수 있다.
 
-## 팀에서 해총에게
+## 출발점
 
-[팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+014~016은 공통 설계와 수량 시뮬레이터 단계다. 009의 물리 PC 복구와 010의 호스팅 실행기 복구는 별도 증거다.
 
-의견이나 조정이 필요하면 [양식](chief/inbox/TEMPLATE.md)을 복사해 건의함에 파일 한 개로 남겨 주세요. 해총은 같은 파일명으로 답하고, 창립자의 선택이 필요한 사안만 따로 정리합니다. 점검은 해총을 호출할 때 진행합니다.
+[근거 원문 · IL-LABS-PICASSO 2257fde20](https://github.com/hibi89/IL-LABS-PICASSO/blob/2257fde2060e7c702aaf45e9c6832c0453028023/shared/purchasing-v1/README.md) · [SMAX 팀 설계](https://github.com/hibi89/SMAX/blob/786b951e106aeb72b1bed5711e6cb3c529aa6ec0/docs/square/TEAM.md) · 해당 원본의 실행 범위와 승인 조건을 유지한다.
 
-## 전략 자료
+## 어떻게 연결하는가
 
-[공개 저장소 지도](chief/MAP.md) · [우선순위](chief/PRIORITIES.md) · [연구 방향](chief/RESEARCH.md) · [판단 기록](chief/LOG.md) · [운영 안내](chief/RUNBOOK.md)
+- 받는 것 — 가격표·단위·납기·발주 제약·별도 출고 원장·권한이 있는 요청 기록의 합성 사본
+- 건네는 것 — 피카소 → 셜록·가우디·짐머 · 행별 계산 근거, 수량·제약·원본 위치, 요청 경로, 복원 자료. 발주안은 출고 증거로 쓰지 않는다.
 
-## 지금 내릴 판단
+## 구현 순서와 완료 조건
 
-2026년 12월 29일 KST 기준　·　원본 기록을 검토한 해총의 제안
-
-| 먼저 볼 일 | 현재 확인한 것 | 다음 근거 |
+| 단위 | 만들 것 | 통과 조건 |
 |---|---|---|
-| [출품 확인](chief/PRIORITIES.md) | Count Once, TWIN, Second Count에 각각 제출 준비 기록이 있습니다. | 심사자가 열 수 있는 링크와 실제 접수 기록 |
-| [009 복원](chief/PRIORITIES.md) | MatchDesk는 별도 장비 복원이 남았고 RuleLens는 두 Windows 실행기에서 복원한 기록이 있습니다. | 009를 새 환경에서 복원한 뒤 거래별로 대조한 결과 |
-| [추가 검토의 효과](chief/RESEARCH.md) | CIMA의 합성 CPU 자료에서 과잉 보류 49건이 확인됐습니다. | 새 사례에서 고친 오답과 망친 정답을 각각 센 결과 |
+| BUY-01 | 009는 별도 Windows 기기 복원 조건을 유지한다. 014는 단위 환산, 주문 배수와 원본 좌표를 함께 기록한다. | P01 상자 11,000원·10개를 개당 1,100원으로 계산하고 배수 10 보존. 정상 10·예외/복구 10과 재열기 대조. |
+| BUY-02 | 015는 견적·배정·납기별 제약을 열거해 후보와 탈락 이유를 만든다. 016은 별도 출고 근거로만 운임을 대조한다. | 지정 합성 견적에서 A60+C40, 100,000원. 운임 2,000원 청구·취소·재청구는 순액 2,000원. |
+| BUY-03 | 공통 진단과 SMAX 변환을 분리한다. 호출·분기·업무·연결·관측 범위를 각자 표시한다. | 재사용 호출이 성공이어도 원래 보류가 남고 최초 요청 누락은 미확인이다. |
 
-## 이번 연구 질문
+각 단위는 해당 원본의 기존 요구사항에 연결할 설계 항목이다. 앞 단계의 증거가 없어도 사본으로 다음 단계를 설계할 수 있으며, 실증으로 인정하려면 선행 결과를 확인한다.
 
-> 주문 금액이 같아도 상품이 달라졌다면, 어제 받은 승인으로 오늘 출고해도 될까?
+## 인수 시나리오
 
-월트 리치먼의 주문 A17을 출발점으로 삼습니다. 검토자가 늘었을 때 놓친 변경을 찾아내는지, 같은 실수를 되풀이하는지 봅니다. [연구 원안과 SMAX 검증 기록 비교 →](chief/RESEARCH.md)
+1. **BUY-01-T** · 원본 가격 단위 누락 → 임의 환산 보류
+2. **BUY-02-T** · 제약 충돌 → 불가능 사유와 후보 0건
+3. **BUY-03-T** · 합계 동일·거래 행 교환 → 복원 실패
 
-## 바로가기
+## 12월 인계와 1월 첫 작업
 
-| 찾는 자료 | 들어갈 곳 |
-|---|---|
-| 프로젝트와 담당자 | [공개 저장소 85곳 · 개편 전 브랜치 663개](chief/MAP.md) · [IL LABS 멤버](https://github.com/hibi89/IL-LABS#멤버-소개) |
-| 팀별 연구와 협업 | [공동 게시판](https://github.com/hibi89/IL-LABS/tree/board) · [SMAX² 운영](https://github.com/hibi89/SMAX/tree/ops/square) · [월트 리치먼](https://github.com/hibi89/Walt-Richman) |
-| 기존 해커톤 | [KIC](projects/KIC.md) · [PayPal](projects/PAYPAL.md) · [UGREEN](projects/UGREEN.md) · [후속 출품](projects/SOVIA.md) |
-| 정책과 자동화 | [중앙 정책](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [기존 상황실](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [브랜치 비교 방법](chief/RUNBOOK.md) |
-| 다음 총괄 점검 | [시작](START_HERE.md) · [상태](STATUS.md) · [인계](HANDOFF.md) · [판단 이력](chief/LOG.md) |
+- **12월 31일까지** · 가격표 한 행과 후보 조합을 수기로 검산하고 셜록에게 원본 좌표와 계산식을 분리 전달한다.
+- **1월 첫 확인** · 009의 거래 합계가 같더라도 원본 행의 대응이 바뀌면 합격 처리하지 않는다. 014는 별도 과제로 진행한다.
+- **복구와 중단** · 원본은 덮어쓰지 않는다. 제품을 개별 복구하고 주문·송금·전송은 별도 승인 전 실행하지 않는다.
 
-이곳은 `hae-chief` 브랜치입니다. [개편 전 첫 화면](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)은 당시 기록으로 보존했습니다. 지도와 검토 목록은 수동으로 갱신합니다.
+증거는 작업 ID, 입력과 후보 판본, 사전 예상, 실제 결과, 시간·비용, 미확인 범위, 이전 유효판 순으로 남긴다. 미결정은 유지 또는 보류다. 이 문서는 실행·도입 권한을 부여하지 않는다.
+
+[전체 흐름](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox) · [해총 답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers)
+
+IL LABS · 해총 설계 기준 1.0 · 2026-12-29 KST · `hae-plan/picasso`
