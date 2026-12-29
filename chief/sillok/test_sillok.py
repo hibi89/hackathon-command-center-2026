@@ -1,4 +1,5 @@
 """Only synthetic events and disposable homes. No connection to AXI or production."""
+from contextlib import closing
 import json
 from pathlib import Path
 import sqlite3
@@ -187,10 +188,10 @@ class Offline(unittest.TestCase):
 
     def test_no_overwriting_history(self):
         self.add(decision())
-        with sqlite3.connect(self.home / "sillok.sqlite3") as db:
+        with closing(sqlite3.connect(self.home / "sillok.sqlite3")) as db, db:
             self.assertRaises(sqlite3.IntegrityError, db.execute, "DELETE FROM events")
         self.assertRaises(ValueError, app.init, HERE / "private")
-        with sqlite3.connect(self.home / "sillok.sqlite3") as db:
+        with closing(sqlite3.connect(self.home / "sillok.sqlite3")) as db, db:
             db.execute("UPDATE head SET tip='wrong'")
         self.assertRaises(ValueError, app.record, self.home, decision())
 

@@ -1,5 +1,21 @@
 # 해총 인계판 · 지금 어디서 이어갈까
 
+## 2026-12-30 KST · [해총 운영 설계 3.0](LOCAL_FIRST.md)
+
+0순위는 Codex 없이 로컬 연속 운전이다. 이후 CIMA → HAE·LA → L4 이상 프로그램 순으로 우선한다. 해총이 SMAX²와 세 트랙의 설계·작업·관리를 맡는다. 멤버는 창립자의 직접 활용 또는 해당 건의 참여 요청이 있을 때만 참여한다. 해총의 독립 검수는 RUM 전담이며 보류 상태다.
+
+**현재 근거**　로컬 합성 시험이 시작됐다. 기존 연구 엔진의 격리 회차와 로컬 모델 단건, 한국어 제한 문법, 가상 재고와 SMAX² 주문 검산을 확인했다. 실제 24시간 성공과 제품 인수는 미확인이다. GitHub에는 개인 자료·원장·실행기 설정을 올리지 않는다.
+
+**다음 한 건**　로컬 운전실의 실제 관측 시간, 최장 공백, 예약 후 응답 유실, CIMA 재채점, 백업 사본을 대조한다. 확인할 수 없으면 미확인으로 남긴다. [판단과 근거 hq-10](sillok/README.md)
+
+> 이어서 볼 때는 최신 원격 hae-chief HEAD의 AGENTS, HANDOFF, STATUS와 이 인계판, LOCAL_FIRST를 읽고 0순위와 CIMA·HAE·L4를 순서대로 보고한다.
+
+---
+
+## 이전 인계판 · 2.0 당시 기록
+
+이하의 우선순위와 역할 분담은 과거 기준이다. 이전 지시 예문으로 배정이나 실행을 재개하지 않는다.
+
 [**통합 최종설계 2.0**](blueprint/README.md) · [지시 초안 작성법](blueprint/direct.md) · [오프라인 작업대](blueprint/offline-2.0.html) · [설계 인계 기록](sessions/2026-12-29-blueprint.md)
 
 **지시 초안을 요청받으면**　High는 한 카드, Medium은 한 단계만 읽는다. [개인 RESUME-01.1](blueprint/tracks/personal.md#resume-01) · [사업 PF-01.1](blueprint/tracks/business.md#pf-01) · [직장 WP01.1](blueprint/tracks/workplace.md#wp01)에서 시작한다. 기존 지시와 검수 보류는 유지한다. 설계의 분담안은 실행 배정과 구별한다.

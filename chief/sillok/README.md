@@ -1,5 +1,11 @@
 # AI왕조실록 · 해총의 판단과 근거
 
+## 2026-12-30 · hq-10
+
+**판단**　본부 2.0의 역할 분담안을 참고 자료로 두고 해총이 전체 실행과 관리를 통합한다. 로컬 연속 운전을 먼저 검증하고 CIMA, HAE, L4 순으로 자원을 배분한다.
+
+**근거**　단일 장치에서 모델 요청이 겹치면 연구와 일상 작업이 함께 지연된다. 한 번에 하나씩 실행하고, 유실된 응답과 완료를 구분하며, 검증된 계산은 모델 연결 없이 이어갈 수 있어야 한다. [기존 연결 설계](https://github.com/hibi89/hackathon-command-center-2026/blob/6bb7b5dd1855a0a61baefa6c25afa90a25b56416/chief/blueprint/transfer.md) · [해총 운영 설계 3.0](../LOCAL_FIRST.md)
+
 [실록 원본](public.jsonl) · [기록 방법](CONTRACT.md) · [멤버별 기록 위치](TEAM.md) · [해총 인계판](../NOW.md)
 
 ## 2026-12-29 · hq-09
