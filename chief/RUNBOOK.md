@@ -2,6 +2,12 @@
 
 [전략본부](../README.md) · [프로젝트 지도](MAP.md) · [판단 기록](LOG.md)
 
+## 설계 판본 관리
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+해총 점검 시 건의·답변·결정함과 함께 `hae-plan/*`의 변경을 확인한다. 통합판과 다르면 새 자료의 근거, 선행 작업, 영향받는 팀, 반대 사례부터 검토한다. [판본 비교 절차](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)를 사용한다. 진척이 없으면 문서와 커밋을 반복하지 않는다. 설계 승인, 구현 후보, 독립 인수, 운영 승인, 실제 적용을 구별한다.
+
 ## 건의 점검 순서
 
 최신 hae-chief에서 [팀 건의함](inbox/README.md)과 [답변함](answers/README.md)의 파일명을 대조한다. 로컬 작업 사본에서는 `python chief/queue_check.py`로 미답변과 원문 누락을 찾는다. 답변이 있는 건도 그 뒤의 보완 내용을 확인한다. [결정 요청](decisions/README.md)은 각 파일에서 실제 결정 상태를 읽는다.
