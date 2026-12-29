@@ -1313,3 +1313,83 @@ https://github.com/trending?since=daily 는 도구 Internal Error, 기본 https:
 12월 28일 오전 자동 조사 응답에서 확인 가능한 항목만 12월 29일에 복구했다. 당시 공식 전체 순위와 개별 저장소 URL, 순위별 증가량 매칭은 미확인이다. 29일 목록으로 대체하지 않는다.
 
 당시 기능별 증가 표시 메모는 AI 데모 제작·재현 +505, 음성 인식 +148, 업무용 소프트웨어 재구현 +1,465, 모바일 에이전트 +46, GPU 물리 시뮬레이션 +208이다. 공식 순위·저장소 통계 집계에서 제외한다. 기술 후보는 Reverse API Engineer, Orca, MinerU, LangConfig로 확인된다. 원문 일부만 회수되어 전체 TOP20과 검증표는 미복구다.
+
+### 12/28 추가 근거 · 공식 순위에서 제외
+
+외부 SrcLog 주간 추정 순위: stablyai/orca +18,700. gelenmedya/rustyfiles +7,600. morluto/rea +7,400. BaaRai/ARTEX +7,000. serverless-stack/blood +6,200. affaan-m/ECC +4,400. future-agi/omega +4,000. Thysrael/Horizon +3,900.
+
+# 2026-12-29 과거 일간 보고 보완
+
+예약 실행 시각과 당시 대화 요약을 대조했다. 아래는 부분 복구본이다. 미기재 이름·순위·링크는 미확인이다. 외부 집계는 공식 순위와 분리하며 12/15 총 스타와 전후 날짜의 대응에 불일치가 있어 증감 계산에서 제외한다. 원문 웹 재검증은 미실행. 상품 제안은 [후보 원장](../PRODUCT_IDEAS.md)에 별도 기록했다.
+
+## DAILY-2026-12-06
+
+PARTIAL · KST · 533a1218-823c-8327-8d4f-35d827cca404
+
+공식 GitHub Trending 조회 성공, 표시 14개(15~20 미표시), 공식 Today 합계 +6,931. 프로젝트명 원문은 누락됐고 기능표에는 Infisical, omlx, Unsloth, skills, Bitcoin, Strata, llama.cpp, Cursor Plugins, OpenUI, free-claude-code, Figma MCP Guide, Chrome DevTools MCP, awesome-design-md, wacrm.
+
+외부 TrendRepo 순위: icm-architect +2,780, xerj +1,521, larp +1,855, mcpfs +1,150, Argus +1,036, freebie-radar +599, free-face-recognition +454, dramaclaw +6, WinRust +404, FreeHand +679.
+
+## DAILY-2026-12-07
+
+PARTIAL · KST · c89b8192-bd68-8333-92f3-46dd855abeb6
+
+공식 순위 미확인. 외부 Trending Repos 표시 순서는 icm-architect +2,723, Strata +1,170, OpenUI +1,056, Infisical +702, Unsloth +476, OpenWorker +427, Chrome DevTools MCP +405, wacrm +357, omlx +306, Basalt +304, Bitcoin +276, Decepticon +73.
+
+## DAILY-2026-12-08
+
+PARTIAL · KST · 9e892593-a778-832b-9156-94a93db2d33f
+
+공식 Trending Internal Error로 공식 TOP20·증가량 미확인. Trending Repos 외부 순위 16개(+13,164): OpenCLI +124, archify +712, magnitude +1,026 등. TrendRepo 별도 순위: FreeHand +1,825, Hentai-Park +1,123, Game-Anything +1,107 등.
+
+## DAILY-2026-12-09
+
+PARTIAL · KST · 4ff25356-c4a8-8323-8238-b49b1380a704
+
+공식 GitHub Trending 접근 실패(Internal Error), 공식 TOP20·증가량 미확인. Trending Repos 외부 TOP20은 09:00 KST 기준이나 프로젝트명이 검색 결과에서 누락됨(1~20위, 21위 미확인).
+
+외부 TrendRepo: hindsight +1,419(추세초과 +1,330), covex-neuron +1,259, moss +1,193, anneal +752, Arke +936, awesome-claude-trading +550, learnharness +672, fastsh +544, Luna-Translator +534, relay-hub +329, dsh-desktop +327, Argus +922, system-design-mastery +272, ipadn +261.
+
+## DAILY-2026-12-10
+
+PARTIAL · KST · 157602cd-25d8-8321-9bbb-46871262a4b0
+
+공식 Trending `Internal Error`로 공식 TOP20·증가량 미확인. 외부 Trending Repos 12개(+6,331): context-mode 1위 +1,598, Hindsight 2위 +1,573, LangBot 7위 +265 등.
+
+## DAILY-2026-12-11
+
+PARTIAL · KST · 81bacaa8-0ae0-832d-9749-13f6f8df70c6
+
+공식 GitHub Trending `Internal Error`, 공식 TOP20·증가량 미확인. 외부 Trending Repos 12개, 총 +9,548(09:00 KST). 프로젝트: Hindsight, magnitude, AI Money Maker Handbook, locally-uncensored, GPUI, LangBot, context-mode, Hermes Agent, World Monitor, Elasticsearch, MiniMax Code, Salesforce Skills. 핵심: GPUI +948/4,508, Hermes Agent +384/270,205, World Monitor +239/92,263.
+
+## DAILY-2026-12-12
+
+PARTIAL · KST · 8dd3a5cf-fec4-8325-8af6-1ae432a7a0ed
+
+공식 GitHub Trending은 Internal Error로 공식 TOP20·증가량 미확인. 외부 Trending Repos는 15개 중 8개 세부만 확보, 합계 +8,883. 식별 프로젝트: LangBot, AI Money Maker Handbook, Hindsight, GPUI, World Monitor, ponytail, xtool, context-mode.
+
+핵심 프로젝트 ponytail(총 209,376, Today +643), awesome-design-md(총 135,072, 스냅샷 +1,600), mcpfs(총 2,403, 스냅샷 +1,319). 별도 후보 icm-architect +2,810, orca +1,880, sculta +1,707, Strata +1,171.
+
+## DAILY-2026-12-13
+
+PARTIAL · KST · 5dd287b4-55e8-8331-a2aa-bca547c4b49b
+
+공식 GitHub Trending `Internal Error`, 공식 TOP20·증가량 미확인. Trending Repos 외부 순위 1 Hentai-Park +1,618(총 9,791), 2 security-audit-skill +1,416(86,289), 3 context-mode +1,274(37,890), 4 ponytail +1,109(210,586), 5 ARTEX +1,090(39,185), 6 LangBot +927(23,895), 7 GPUI +649(5,998), 8 World Monitor +607(93,514), 9 Hermes Agent +342(271,123). 10~12 미확인.
+
+## DAILY-2026-12-14
+
+PARTIAL · KST · 75eab7db-a480-8329-b8f0-1bcddb2b0e07
+
+공식 GitHub Trending은 Internal Error로 TOP20·공식 증가량 미확인. 외부 Trending(00:00 UTC/09:00 KST) 식별 순위: 1 Hentai-Park 11,584/+1,646, 2 ponytail 211,914/+1,316, 3 context-mode 39,030/+1,059, 4 security-audit-skill 87,013/+820, 5 World Monitor 94,138/+604, 6 Hermes Agent 271,650/+576, 7 llmfit 40,172/+202, 8 libredesk 4,174/+134, 9 Shannon 53,382/증가량 미확인.
+
+## DAILY-2026-12-15
+
+PARTIAL · KST · 37831b4d-37f4-8321-9ff3-f0a2a5716e32
+
+공식 GitHub Trending 접근 실패(Internal Error), 공식 TOP20·증가량 미확인. 외부 Trending 09:00 KST 기준 13개 중 1~8위 식별: context-mode 14,898(+3,377), HyperFrames 40,298(+1,527), libredesk 104,100(+1,514), Shannon 4,946(+768), Hermes Agent 54,049(+673), llmfit 272,280(+671), free-claude-code 40,736(+547), 8위 프로젝트 79,997(증가량 미확인).
+
+## DAILY-2026-12-16
+
+PARTIAL · KST · 0dedc76c-a2ec-832d-aee4-24ca081be162
+
+공식 GitHub Trending은 `Internal Error`로 TOP20·공식 증가량 미확인. 외부 Trending(2026-12-16 09:00 KST)은 11개 식별, 전체 +12,732. 1위 HyperFrames +3,193, 2위 Hentai-Park +2,654, 3위 Decepticon +1,685, 4위 Horizon +1,216, 5위 context-mode +968, 6위 Hermes Agent +953, 7위 skills +672, 8위 rusty-teams +621, 9위 superpowers +588, 10위 OpenAI Plugins +106, 11위 Kronos 증가량 미확인.
