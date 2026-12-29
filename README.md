@@ -4,6 +4,12 @@
 
 해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
 
+## 2027~2031 · 연구소가 향하는 곳
+
+[**설계 한 장에서 독립 연구소까지 · 8단계**](chief/STRATEGY_2027_2031.md)　·　[**해커톤 설계 인계 양식과 예시**](chief/BRIEF_HANDOFF.md)
+
+처음에는 웹에서 설계 파일 하나를 받아 로컬에서 제출 후보까지 만듭니다. 장기적으로는 로컬이 설계 대안까지 제안하고, 사람이 목표와 중요한 결정을 맡습니다. 현재 구현한 범위와 앞으로 만들 단계는 아래 기록에서 구분합니다.
+
 ## 1월에도 이어 갈 IL LABS
 
 **[전체 흐름과 멤버별 최종설계 14개](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture)**　·　[오프라인 ZIP](https://github.com/hibi89/hackathon-command-center-2026/archive/d7db157d9daf28d8d4b6544f5adb9c0d96855df9.zip)　·　[사용법](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/OFFLINE.md)
