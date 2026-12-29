@@ -1,43 +1,44 @@
-# 해총 · IL LABS 전략본부
+# 폰 노이만 · AXI·AXNODE
 
-**IL LABS 총괄 · HAE Chief**　|　Humanized Automation Ecosystem　|　인간 중심 자동화 생태계 총괄
+**최종 산출물**　작은 PC에서 검증된 처리 절차를 재조합하는 AXI 실행기와 이동 가능한 AXNODE 묶음
 
-해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
+같은 업무를 다시 맡기면 매번 긴 추론을 시작하지 않고, 달라진 조건만 다시 확인해 더 적은 계산으로 결과를 낸다.
 
-## 팀에서 해총에게
+## 출발점
 
-[팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+공개 정산과 임시 ZIP 대조 증거가 있다. 미지 업무 성능·실기기·모델 효율은 아직 별도 평가 대상이다.
 
-의견이나 조정이 필요하면 [양식](chief/inbox/TEMPLATE.md)을 복사해 건의함에 파일 한 개로 남겨 주세요. 해총은 같은 파일명으로 답하고, 창립자의 선택이 필요한 사안만 따로 정리합니다. 점검은 해총을 호출할 때 진행합니다.
+[근거 원문 · AXI f472a4f41](https://github.com/hibi89/AXI/blob/f472a4f4187a42b17704ae3897051957655defd2/docs/FINAL_BLUEPRINT.md) · [SMAX 팀 설계](https://github.com/hibi89/SMAX/blob/65724945d380f5cc107c369a5b245f90f18aa25f/docs/square/TEAM.md) · 해당 원본의 실행 범위와 승인 조건을 유지한다.
 
-## 전략 자료
+## 어떻게 연결하는가
 
-[공개 저장소 지도](chief/MAP.md) · [우선순위](chief/PRIORITIES.md) · [연구 방향](chief/RESEARCH.md) · [판단 기록](chief/LOG.md) · [운영 안내](chief/RUNBOOK.md)
+- 받는 것 — 입력 형식, 자료 판본, 목표와 제약, 의존성, 평가기, 정책과 만료, 원본 지문
+- 건네는 것 — 폰 노이만 → 짐머·피카소·셜록 · AXNODE와 sidecar, 실행 경로와 재사용 사유, 검산 결과, 보류 위치와 비용
 
-## 지금 내릴 판단
+## 구현 순서와 완료 조건
 
-2026년 12월 29일 KST 기준　·　원본 기록을 검토한 해총의 제안
-
-| 먼저 볼 일 | 현재 확인한 것 | 다음 근거 |
+| 단위 | 만들 것 | 통과 조건 |
 |---|---|---|
-| [출품 확인](chief/PRIORITIES.md) | Count Once, TWIN, Second Count에 각각 제출 준비 기록이 있습니다. | 심사자가 열 수 있는 링크와 실제 접수 기록 |
-| [009 복원](chief/PRIORITIES.md) | MatchDesk는 별도 장비 복원이 남았고 RuleLens는 두 Windows 실행기에서 복원한 기록이 있습니다. | 009를 새 환경에서 복원한 뒤 거래별로 대조한 결과 |
-| [추가 검토의 효과](chief/RESEARCH.md) | CIMA의 합성 CPU 자료에서 과잉 보류 49건이 확인됐습니다. | 새 사례에서 고친 오답과 망친 정답을 각각 센 결과 |
+| AX-01 | 모델 없이 계약과 입력을 확인한다. 입력·의존성·정책·평가기·유효기간이 일치한 순수 계산에만 결과 재사용을 허용한다. | 같은 입력은 같은 값. 달라진 입력은 절차만 재사용한다. 외부 쓰기와 과거 권한은 재사용하지 않는다. |
+| AX-02 | 규칙, 기존 노드 조합, 선택적 로컬 모델, 새 계획 순으로 필요한 단계만 사용한다. 새 계획은 격리해 검증한다. | 모델이 꺼져도 확정 규칙은 재생한다. 모르는 입력은 추측 없이 필요한 필드를 요청한다. |
+| AX-03 | 오프라인 패키지를 새 폴더에서 복구하고 공개 회귀와 독립 미지 과제를 분리한다. | 기준 대비 오판·보류·호출·최대 메모리·냉간/반복 시간을 같은 기기에서 보고한다. |
 
-## 이번 연구 질문
+각 단위는 해당 원본의 기존 요구사항에 연결할 설계 항목이다. 앞 단계의 증거가 없어도 사본으로 다음 단계를 설계할 수 있으며, 실증으로 인정하려면 선행 결과를 확인한다.
 
-> 주문 금액이 같아도 상품이 달라졌다면, 어제 받은 승인으로 오늘 출고해도 될까?
+## 인수 시나리오
 
-월트 리치먼의 주문 A17을 출발점으로 삼습니다. 검토자가 늘었을 때 놓친 변경을 찾아내는지, 같은 실수를 되풀이하는지 봅니다. [연구 원안과 SMAX 검증 기록 비교 →](chief/RESEARCH.md)
+1. **AX-01-T** · 정산 예제 합계 150과 행별 금액 일치
+2. **AX-02-T** · 같은 주문의 승인 버전 변경 → 이전 승인 결과 재사용 금지
+3. **AX-03-T** · 노드 손상 → 실패, 호환 불일치 → 실행 전 보류
 
-## 바로가기
+## 12월 인계와 1월 첫 작업
 
-| 찾는 자료 | 들어갈 곳 |
-|---|---|
-| 프로젝트와 담당자 | [공개 저장소 85곳 · 개편 전 브랜치 663개](chief/MAP.md) · [IL LABS 멤버](https://github.com/hibi89/IL-LABS#멤버-소개) |
-| 팀별 연구와 협업 | [공동 게시판](https://github.com/hibi89/IL-LABS/tree/board) · [SMAX² 운영](https://github.com/hibi89/SMAX/tree/ops/square) · [월트 리치먼](https://github.com/hibi89/Walt-Richman) |
-| 기존 해커톤 | [KIC](projects/KIC.md) · [PayPal](projects/PAYPAL.md) · [UGREEN](projects/UGREEN.md) · [후속 출품](projects/SOVIA.md) |
-| 정책과 자동화 | [중앙 정책](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [기존 상황실](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [브랜치 비교 방법](chief/RUNBOOK.md) |
-| 다음 총괄 점검 | [시작](START_HERE.md) · [상태](STATUS.md) · [인계](HANDOFF.md) · [판단 이력](chief/LOG.md) |
+- **12월 31일까지** · AXI 원본의 packaging/OFFLINE.md에서 현재 소스를 새 이름으로 빌드한다. 패키지가 없으면 입력·출력 계약 대조만 계속한다.
+- **1월 첫 확인** · A17 E의 같은 SKU·다른 버전에 대해 어느 단계에서 재사용이 멈추는지 추적한다.
+- **복구와 중단** · 마지막 검증된 노드 집합으로 돌아간다. 새 후보의 실패 기록은 남기고 이전 권한을 복원하지 않는다.
 
-이곳은 `hae-chief` 브랜치입니다. [개편 전 첫 화면](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)은 당시 기록으로 보존했습니다. 지도와 검토 목록은 수동으로 갱신합니다.
+증거는 작업 ID, 입력과 후보 판본, 사전 예상, 실제 결과, 시간·비용, 미확인 범위, 이전 유효판 순으로 남긴다. 미결정은 유지 또는 보류다. 이 문서는 실행·도입 권한을 부여하지 않는다.
+
+[전체 흐름](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox) · [해총 답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers)
+
+IL LABS · 해총 설계 기준 1.0 · 2026-12-29 KST · `hae-plan/von-neumann`
