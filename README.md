@@ -4,6 +4,14 @@
 
 해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
 
+## 1월에도 이어 갈 IL LABS
+
+**[전체 흐름과 멤버별 최종설계 14개](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture)**　·　[오프라인 ZIP](https://github.com/hibi89/hackathon-command-center-2026/archive/d7db157d9daf28d8d4b6544f5adb9c0d96855df9.zip)　·　[사용법](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/OFFLINE.md)
+
+압축을 풀고 `hae/desk.html`을 열면 멤버 12명과 연구·교육 2개 트랙의 목표, 인수 조건, 다음 행동을 확인할 수 있습니다. Python이 있으면 `hae/START.cmd`로 합성 주문 검토와 연구 연결을 연습합니다. 작업대 기록은 로컬에 저장합니다.
+
+[12월 인계와 1월 계획](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [시스템 설계](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/SYSTEM.md) · [실측과 미검증](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md) · [확정한 설계 판본](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9)
+
 ## 팀에서 해총에게
 
 [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
