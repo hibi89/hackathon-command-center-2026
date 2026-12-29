@@ -1,0 +1,1264 @@
+{
+  "date_kst": "2026-12-29",
+  "owner": "hibi89",
+  "repos": [
+    {
+      "name": "hackathon-command-center-2026",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "codex/haechong-e2e-causal-audit-20261116-1830": "4b9683903fdc5640a9d36772419ba8f5fddb1a5e",
+        "codex/p1-source-roster-detect-20261117": "0e0d7710eacd6d44360e14c371381349d24c963b",
+        "feature/haechong-dispatch-history-guard-20261117": "bd148fb0310d0611eb0bb5a9b9cdf1d9dbd656ba",
+        "feature/haechong-instruction-advisory-visibility-20261117": "b60715c8a0a5021b60d89cba4cf3dc51e096c298",
+        "feature/haechong-instruction-alignment-20261117": "bebf1ed91f57b27ee767cbdda63b762f5e33e619",
+        "feature/haechong-repository-provisioner-20261118": "e48ae0739868ec01ef733ada169b63846070ed63",
+        "feature/kmong-realtime-webhook-20261113": "34eba28e7a5cbe5e0bf7a68f13e76f3980c4c7b3",
+        "feature/kmong-webhook-bounded-ingress-20261114": "76fd8add309ba377d30188dca7cefa1ef73e04f9",
+        "fix/haechong-repo-provisioner-resume-integrity-20261118": "108a2611490dcf2473efd76227f30d6d2cf1811a",
+        "github-trending-daily": "ffd58a0dd261aa1a8c4c4a0d385c206f62076758",
+        "github-trending-weekly": "b582db013a0928561b8b4788d8156096eb191c55",
+        "kmong-productization": "2a7d04d29863b40773cbb5b47ed1c39650221e02",
+        "main": "63c22334c6e1370ff495f55121ae59fa105208ce",
+        "test/haechong-pr5-pr6-integration-20261117": "b9e9f0fb17a3ffb9b233591a4721b536badb6b84"
+      }
+    },
+    {
+      "name": "SMAX",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "axi-feed": "b4d566b0d3885575ec5a4f391a2896c0b6909c46",
+        "backend": "5ec4a526b8d1ca90f7e2e4f846cee8cab6a7c868",
+        "dev/smax-l4-l5": "9e6d88322dac40ca9a022aae48b1434e8a8b309f",
+        "feature/prep-self-owner-mapping-p8": "7cb1a268ad35f53ca1f6b3175448cf32de8f2b37",
+        "frontend": "52e8a54f676a015e9fbee58def89e1cb84656d72",
+        "idea/ai-evolution-square": "e7988e1f09af9559381889cdc78aa21885e3be21",
+        "main": "ac1a23864ace6617de17cd3a352eec5888a215c6",
+        "ops/square": "109f9024f16057ac5d64387b4511265b3f510e57",
+        "preprocessing": "3830cb276f560d58e8181ba384d9cbe64815737c",
+        "rd-feed": "6596a2fdc09e6884a05d71d73687d63ee78d1b97",
+        "research/cima-local-v1": "dcb27102a338e4b75887e904721f120903190631",
+        "research-feed": "3e1f21207ccd80c68a6e5667e886ff5c5f60234a",
+        "team/academy": "90df4de78bd6cb6a4b1ecdc09a5e5503d1d0f271",
+        "team/edison": "c3372a907f2a419c0ac6acc7076ad5dc886f01ee",
+        "team/feynman": "07474d822cdb6e5c79965d82b1b77f4a7c153053",
+        "team/peter": "9aed7d11c8245620cd26a5f3e267acabcfcfa1b8",
+        "team/picasso": "786b951e106aeb72b1bed5711e6cb3c529aa6ec0",
+        "team/sherlock": "3b3620148cbd8ee9e6236431f1bd855fecb64e66",
+        "team/von-neumann": "65724945d380f5cc107c369a5b245f90f18aa25f"
+      }
+    },
+    {
+      "name": "IL-LABS",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "board": "592806667081555d6b6306fba9dac35dbe0adbc2",
+        "main": "e435c8ba0325f795643ac94ce7ce86d0c6187381"
+      }
+    },
+    {
+      "name": "hibi89",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "main": "4c07abf1ac19f8be2efe0f6ee14591733845ded2"
+      }
+    },
+    {
+      "name": "hibi89.github.io",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "demo/count-once-review": "e513820e680b77712707cbceebb6933908a11509",
+        "main": "39667801f2a640b67a2173e533b5386ea0c8d91c"
+      }
+    },
+    {
+      "name": "haechong-provisioner-e2e-20261118-02",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "main": "20639517ee6eaeaae74bfae0f41f1bc8dc4d714f"
+      }
+    },
+    {
+      "name": "Test-A",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "main": "e5a940881366e548d27b6a7927e5d7c742d17c4d"
+      }
+    },
+    {
+      "name": "Test-B",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "main": "1a0823533aa502c826d6e0df9936df46105d0f43"
+      }
+    },
+    {
+      "name": "Test-C",
+      "group": "본부와 운영",
+      "default": "main",
+      "heads": {
+        "main": "5a6f7447e64103ecafe94b90bb803298044933d2"
+      }
+    },
+    {
+      "name": "AXI",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "design/smax-square": "6ebbf353f4a1edb988a2d0872fe05ee4820e9690",
+        "dev/axi-v1": "f472a4f4187a42b17704ae3897051957655defd2",
+        "main": "dff962889563581c6b16798e6ca3e2169e83c4fd"
+      }
+    },
+    {
+      "name": "test-lab",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "baseline/v1": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "deferred/exp-08-metacognition": "c7b426d5b2599e544a5331c68dda8c89b76e8e2c",
+        "design/smax-square": "1ff770aa8bafc17d3a06fd4cee9217a1c87a1476",
+        "exp/01-recovery": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/02-rag": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/03-approval": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/04-sql": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/05-orbit": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/06-speech": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "exp/07-tracking": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "main": "93e37351221430c281cb4b4459c4c4df31f29395",
+        "results/v1": "3536afe6d96e52815d299149e08112b91e3c2e4f",
+        "run/all-v1": "3edd09730140e582805249f4ffde1ffd00bcd454",
+        "trend/v1": "136d6cb4b0e4e228cdb33e310b68c1b2faf0dede"
+      }
+    },
+    {
+      "name": "IL-LABS-Physical-Intelligence",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "design/smax-square": "8318a3dbf54160cb79b6fc79a4a45f1b7d38241b",
+        "main": "532a73a07d1fca7cfeea5fead1c3bc938ab36485",
+        "research/qia-v1": "a7d00a340b328f49b05d889daa19c76a380e20dc"
+      }
+    },
+    {
+      "name": "DECALCO-LOGICAL",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "design/smax-square": "18cc947001973c33d21a59393bfc1f3bf3a1a572",
+        "main": "d44882523068ee68831e387c7c151032b9bd194b"
+      }
+    },
+    {
+      "name": "IL-LABS-Academy",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "curriculum/ai-systems-architecture": "4ee60d661cb6ed0ed3eb224b645923c7c47b728b",
+        "design/smax-square": "3fca4730e37956bd80413f3a6290e6cfd7601657",
+        "main": "50a525ec65d053770ab7eb4309505f3627235db0"
+      }
+    },
+    {
+      "name": "IL-LABS-Design-Research",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "main": "5b819b63aaeb89a42514f3a6e3f48b1d1404a348",
+        "research/orbit-v1": "635ec43bae28fc2c1333f750841f479f981f5cf9"
+      }
+    },
+    {
+      "name": "IL-LABS-Quality-Engine",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "feature/adaptive-budget": "ba3d54e83d2fac05a1144b93a821aa59b3c3e6f6",
+        "feature/audience-panel": "f76ec7c5732ee3fa48af36d53d5462eb24ecafa8",
+        "feature/auto-experiments": "33da574d176ff99fb9762e22a3df702eb03dc2c1",
+        "feature/auto-relations": "fdfebb39d269d585a40497165963f6a23c39b886",
+        "feature/autonomous-quality-engine": "df2e2ec191935e80de5779d5b0477867b98e7fc1",
+        "feature/constraint-witness": "8e2e4d05f194e20d27474cb47ddcb275b9f6979a",
+        "feature/context-signals": "f38669514a3f7a0405355652d6244cec0d78cb0e",
+        "feature/coverage-preserving-probes": "d5f6a6bae02f09a6dde8974dbb41bc42c0418fab",
+        "feature/decision-reasons": "9722a8697aa9cee59cd48a5dfd7ab98eddfc906c",
+        "feature/event-logic": "53faa596f7a0665b5872ce4d8b032ebdcdcd6963",
+        "feature/experience-transfer": "a48addd1fd72da47d97b58f88ea0f6ec5de14955",
+        "feature/multivariable-rotation": "0a206ffcbbef7aedb8a59654b3caa7e873ea21de",
+        "feature/scene-intent": "92ed08b7add60ea35acab6260504b703ad669522",
+        "feature/selective-transfer": "c7e801339fbe63cc7a9e594cc471c5ba06cdc618",
+        "feature/visual-audit": "5d3e926fe1f52c4316cbdd44f1e74000d9377200",
+        "main": "9c9876eaa0fc1c1f0a97ce88c715d761d25e361b"
+      }
+    },
+    {
+      "name": "IL-LABS-Navier-Stokes",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "main": "3b44863a99f78fcbaca9e22c239a327a7eac1728"
+      }
+    },
+    {
+      "name": "Walt-Richman",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "main": "8c01bfda4bc93cae5461296df0906c7a97158c35"
+      }
+    },
+    {
+      "name": "REQ-Evidence-Auditor-A-",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "design/reqea-final-blueprint-v1": "e58e14ee4ef84dfc226d657cfe45b1d40cfb9ba9",
+        "feature/reqea-a-core-p1-20261118": "07d1ba30ee85b7b50355d69a075ab0a12e4e05fc",
+        "feature/reqea-integration-smoke-p1-20261118": "c0092ad6f87cf219b4f927ae9f1fb075b7150043",
+        "integration/reqea-p1-20261118": "62ed4986ae22ce199f21c63aec7dbb059ce545a3",
+        "main": "e69797ae74e6bcff96b8fa7bff9b245199c63aeb",
+        "review/reqea-p2-07-dispatch-seed-20261118": "30071e75dfc9c9dc95519a36701a405cce9c31f6"
+      }
+    },
+    {
+      "name": "REQ-Evidence-Auditor-B-",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "feature/reqea-b-codegraph-p1-20261118": "f9a94c26db445badae6c6e476eb6d40246f9ff4c",
+        "main": "97cbb06a0b478447eb6d6934a130837e1ff3d1ff"
+      }
+    },
+    {
+      "name": "REQ-Evidence-Auditor-C-",
+      "group": "연구와 교육",
+      "default": "main",
+      "heads": {
+        "feature/reqea-c-evidence-p1-20261118": "c66fa81044a5804fe8ef94049905e8c7c833cdf3",
+        "main": "f62a1f938031d57343498b57a507ef03ee3f67ca"
+      }
+    },
+    {
+      "name": "IL-LABS-PICASSO",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "main": "e2d2944e8ab759917e373cc6e95f469c7ecfeedb",
+        "product/009": "ac0aecdd36ca4eca0e8e14a9cb30cdb4ff164e45",
+        "product/010": "14f0d8e3108778757bf044edd59227829dbd37f9"
+      }
+    },
+    {
+      "name": "IL-LABS-SOVIA",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "design/ml-advisory-v1": "e5b9f0ac3090d20f59cfe56d3c1d176833d8e523",
+        "docs/sovia-operations-20261224": "6c67250204225683cdcd5ff99bbee23a0fc7919e",
+        "feature/sovia-ml": "6664c47e3cc565ad117b7bed5caa9cb98d91e9e2",
+        "idea": "f52aa897f35c0a40ba9a51a179409fae1a537b5a",
+        "main": "60ae141b739b013acdaadc4c364484e85eed8b37"
+      }
+    },
+    {
+      "name": "S0V1A-Roentgen",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "main": "48ed6fdfaec94b423bafaa8b48b63475949d2be0"
+      }
+    },
+    {
+      "name": "HAE",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "REA_APP": "2fe581b683f6a49779e71058cddbfd165871593a",
+        "design/hae-graphify-knowledge-automation-20261124": "9dd93534e60a34ac5b0d83197d8df7b7758dfaa6",
+        "develop": "dc4b572f638892bd09f65698ec0768588974a887",
+        "feat/windows-ux-followup": "33adacf2d098305e60e1f10a99f6104b05cf71f2",
+        "feature/axflow-mvp": "85b2cc1e0fffae37ce53936bdd0cafd5d784da5b",
+        "feature/codegeist-2026-trustflow-forge": "686a134c6770855b9431110234788e8cdbd26d67",
+        "feature/dbvora-integration": "fb1211f6e1b459b67a94327ad49dc301bb5c1618",
+        "feature/la-p17-audit-evidence-20261112": "8b8757f1b4a53a9e3e57ae0e2a250a4d89d09af2",
+        "feature/lightning-azent": "0d9f9dbdab1087c109f0da4719bebe98aaa80734",
+        "feature/rea-app-kmong-owner-delivery-20261112": "b6b766001983e94567dc7c3fda551228f68999fe",
+        "feature/sovia-la-projection-p41-20261112": "a7a7f335c18483980c6dcaf8ed45742f66621fc4",
+        "main": "d7e50d11a17328f45c6626a285378cbd0d1b0aab",
+        "test/windows-browser-20261029": "59841e9f532f47bd0d001741a9411c50900a168d",
+        "verify/ugreen-la-bridge-20261030": "ac7f88ca4a4b567a654120ba59edab9ce38195f2"
+      }
+    },
+    {
+      "name": "SOVIA_sovereign",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "develop": "d33e6bc6506d049c3eb7cb5edaf3f9dc7b4e4f60",
+        "feature/kmong-la-review-p2-20261112": "31ec3e2f20bbafd956c6f31ebbffb102bbea6723",
+        "feature/p0-audit-core": "93f1f26528014c1dbc231df9c7d8af082f935cb7",
+        "feature/p0-one-command-v012-mvp-20261027": "14fde20b47a23d5a22eb724a857d572cafb03944",
+        "feature/p1-ephemeral-check-and-blueprint": "892044ed6e09f269541902b1dd88472f0d3d7cda",
+        "feature/p2-approved-local-path-confinement-20261028": "783e3f0956e7e6d8d4cedf5d6f7bb6baed17e435",
+        "feature/p2-direct-sanitized-audit": "0c764855ca96ff9f85b59911110fb9a679193f12",
+        "feature/p2-direct-synthetic-pii-floor": "e5f58509e475e4f1e17e7c180428d684a49a4598",
+        "feature/p2-edge-local-html-acceptance": "1031994e89fc78a0a265777a44908a9213593d0c",
+        "feature/p2-edge-real-a4-print": "16b4a1c37534fa09fa38780890653f75fb6c24c5",
+        "feature/p2-edge-visual-evidence": "a962955b33ed55d73bd9ed835a9fd27f62287fe9",
+        "feature/p2-export-budget-rollback": "0822ed9c8fc7bbc8b9fc5bd81e5b0f5ac3a27440",
+        "feature/p2-guarded-local-export": "10d910ac4ed664cc241abe5ba9e7f6e0d670a73e",
+        "feature/p2-harden-verified-extraction": "5c646953f2b88d0179da977cad2af4bf27bb644b",
+        "feature/p2-html-print-legibility": "c8a71ecc62b3b447be3fbce2635832d032a1c68c",
+        "feature/p2-ipv6-metadata-preflight-20261028": "bb3f80f26869882ac691bc2e713e61e84e68467a",
+        "feature/p2-la-plan-observation-reconcile-20261028": "e9fb619a7510f56bca7ec7f972378859a7d49a12",
+        "feature/p2-la-plan-preflight-fastloop-20261028": "cf27922d6d76ae0c0d7ced5d80fda5623da10c83",
+        "feature/p2-metadata-pii-preflight": "de15214dadec8cfc196af138920a1dc7d2352c4f",
+        "feature/p2-n8n-compat-probe": "b103c6df4f1167eaaaf1f0724dc4452865799485",
+        "feature/p2-n8n-entrypoint-guard-parity-20261028": "6cd50e6e0ac8e904bf505e1bd50574a4d7ed1de9",
+        "feature/p2-n8n-execution-public-contract": "c269e3df23696e1a0001d9afc5a419d69cb2536b",
+        "feature/p2-n8n-operator-gate": "ee14c560aa5f847729c2fa9e74ebb67fea765db1",
+        "feature/p2-n8n-pinned-public-schema": "4a428996f3d5f8cc146572adb60947b3b4aeb36d",
+        "feature/p2-n8n-sanitized-contract": "76a898e175dfcfce8fa7b188bf9b21a72eb8eeb2",
+        "feature/p2-n8n-synthetic-summary-bridge": "381d7af46f29efb28e60bec608feece934e97de3",
+        "feature/p2-next-printable-report": "61dac114c7f6bfd4b4ffe0885a3860eeddb652de",
+        "feature/p2-ntfs-junction-live-test": "a8f26c7121f6aa95126fe7fa6a70b3a5d6edd2e3",
+        "feature/p2-offline-dashboard": "e1e3eecb7ad1f2ceb45e412d7c851480b70ddb59",
+        "feature/p2-owner-artifact-static-preflight": "7a08f4f1a20257301e8baca3d9402f595280a2b8",
+        "feature/p2-owner-evidence-crosscheck": "212ec674e56afebfadcc7bcc65525acfa5015967",
+        "feature/p2-owner-selfcheck": "d16f7747def546094821b941e45498b93980b7ab",
+        "feature/p2-portable-package": "b5e5c40fe905b688a64236f1466e69be61d3e590",
+        "feature/p2-preview-fractional-time-20261027": "cab2523bcff4f83af982bee494defd3b255460ac",
+        "feature/p2-preview-pii-preflight-20261027": "e2201254846acbd16dfa5d9927a78d9796331828",
+        "feature/p2-privacy-triage-metrics": "e04713d1f5b7ae5b584ba111b51affc4e91f9235",
+        "feature/p2-report-writer-fault-safety": "19da0d7919efb3b0708138f644afdd5a5fdd19e9",
+        "feature/p2-retention-inventory": "deb8b941d0e65d314a8ef728e5321278116de9b0",
+        "feature/p2-retention-policy-dryrun": "4f835648412892a94bcf79db93eebe98f4153efd",
+        "feature/p2-retention-reparse-boundary": "22c301bf4c5d656557083ce5bfa3b165bf6ee0f6",
+        "feature/p2-retention-single-pass": "4eddfcfff8ec7dbe4ef0c18f0bab27e905a509c1",
+        "feature/p2-safe-code-registry": "2b50e2b8299ad74f8e757a090953e61a956c4050",
+        "feature/p2-sqlite-history": "69af607e1e1d3babdf26b4b68388255dffb5b621",
+        "feature/p2-synthetic-capacity-bench": "fa1fb31777667120ddce8bf465085715b701838e",
+        "feature/p2-synthetic-output-budget": "37e4775a495ede6870c242087e987149beb39e30",
+        "feature/p2-synthetic-provenance-gate": "223d1d80913382af6c418f0960a98e59a23516b6",
+        "feature/p2-synthetic-sales-sample-pack": "667a54319a3a6a36f01417ac29ff826745ddf7c4",
+        "feature/p2-v012-history-dedup-integrity-20261027": "fa5680496e4053cde292fff3b98ed0b7d9875c15",
+        "feature/p2-v012-interrupted-output-marker-20261028": "925bce0308edc01efbdfaf32c54bc5dc7c125244",
+        "feature/p2-v012-n8n-inmemory-no-intermediate-20261028": "9274f3669f6e8efa4869b760358dad0b8225faf0",
+        "feature/p2-v012-ntfs-junction-integrity-20261027": "d52986697af6166e9454cb63e6319749e023c3a3",
+        "feature/p2-v012-one-command-sanitized-n8n-20261028": "d49ecdcc9cd972cc5298a90d59b8eedb73cdbb76",
+        "feature/p2-v012-portable-history-20261027": "4581ba51019cfb4b89c6d122c416536484ecae37",
+        "feature/p2-v012-readonly-result-verifier-20261028": "fc2440bd702800385f0a5b966aedc36154f6899f",
+        "feature/p2-v012-sqlite-schema-identity-20261027": "d54ffa09ff6abfda5e4be467be4674d65eed0f3d",
+        "feature/p2-v012-strict-directory-inventory-20261027": "8fc7f56995e61ac835c83c94bc873b43dd97f483",
+        "feature/p2-v012-windows-oneclick-synthetic-20261028": "045cf7b744c39911dc04757fe8e8a1a078d0fed1",
+        "feature/p2-versioned-portable-011": "15f221364f44e3cf8f2602a913e7785bb2a3552a",
+        "feature/p2-versioned-temporal-rule-20261027": "75fcef230cac8a29781f5f69ea888c90ddc5e1b9",
+        "main": "3f9debc7b8b83f98cc7c2cf5d8ba226110a8a5e6"
+      }
+    },
+    {
+      "name": "REA_Web",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "codex/REA_Web-bounds-regression": "31086cbf8bfa0eb51efc0a388a133156baea91c2",
+        "feature/csv-local-mvp": "5515a7286d63211e32d2c577f93f77d61f37ce08",
+        "feature/d23-extracted-kit-extra-file-refusal": "6e28ba3bf9d7758aed61d5343d8b474d69cfd866",
+        "feature/d24-windows-safe-loopback-launch": "909e4d1787f11d5fca3676b1a489c953089a51fb",
+        "feature/d25-delivery-extracted-inventory": "d4d5c236dc0a29527e17fe0bd660c4c781ef4eb0",
+        "feature/d26-customer-check-doubleclick": "8931fb71d5331e8fe27315fc69ccdc816ca1aa4b",
+        "feature/d27-windows-python-discovery": "97b6e5cab7b8ffb4e1ee7f5e593021f4dac2598d",
+        "feature/dependency-notice-evidence": "e18e07f714199a734699e1baca24d857c873fa60",
+        "feature/evidence-adapter": "fda96076de33ebf4f4b6118972a5033a3f703ba9",
+        "feature/fresh-windows-http-e2e": "8ae7507805aa23ec51603079248caac0c57b7819",
+        "feature/fresh-windows-venv-rehearsal": "92355fec1152be0379a398b496f4e382ca57c55d",
+        "feature/guided-intake": "a6c35688a5d4cbda93274bc0cd21d1aa825fb255",
+        "feature/human-pilot-evidence-separation": "37d67f26adf7cfea2cf75425bbb27a85f8c5964e",
+        "feature/json-intake": "b1ef76b5f3155ec23dc302af30876ecf9127ea5e",
+        "feature/license-provenance": "b97443657e46a8f701e12b83bf87f5a0339b224c",
+        "feature/lite-offline-html-20261112": "f842d288037f9d5e4234cba170f188329b68b776",
+        "feature/lite-offline-html-integration": "e4be35893ea1d4e8b103af286e37402649676504",
+        "feature/lite-owner-delivery-p95-20261112": "7b6b68111efd906f9d929b5e2f577699b26399ee",
+        "feature/mvp-summary-preview": "e4e9c7954ba1369636bcc2107478a5d2dae2db7e",
+        "feature/offline-creator-gui": "6a3fedad101d33b4628ef507887adf8114f7eb3c",
+        "feature/offline-pilot-selfcheck": "40dfdd6c4abd9bbe46519134e9854adf5aa63c53",
+        "feature/orchestrator": "46060b4665560922d0c9cf82b9e5c08971eb9427",
+        "feature/owner-approved-append": "addb5067a3422cd7ecad6836bcf6620d2f03db1e",
+        "feature/rc-selfcheck": "1c0b708a3e5d979ad152e89848ef07f800d367c4",
+        "feature/rea-backend-zip-contract-20261101": "96a9d03c8d2113658c821b569ddf786879f85227",
+        "feature/rea-lite-20261031": "c31d0b2f3968e2d9d69e504432b9dfe75fe1b398",
+        "feature/rea-lite-integrated-20261101": "5a0783252b1a9da5d1c53d37c5fd2bc1b3bb65ad",
+        "feature/security-recovery": "f85b40836ffb1a9343193a8a2fc224249749958d",
+        "feature/sitecraft-ax-p50-20261113": "55413aa5ba1eb293aa1f29b34fa9589bb27f39b8",
+        "feature/sitecraft-ax-p70-20261113": "4639eabb8c9cb43bded6826c68fb3385571d2c95",
+        "feature/sitecraft-ax-p85-20261113": "a59d5279325e35c0fc65e81c36c7f74e21cbb0b9",
+        "feature/three-case-rehearsal": "a49f05e969fd49e44b2c8beed2779447d6d56d3e",
+        "feature/tk-gui-visual-smoke": "abff75bff7ee39686ba00e941b1710fe64dccfeb",
+        "feature/two-file-tk-gui-append": "7a546319eef435499021ab1eba930d7c95996acb",
+        "feature/website-analysis-rebuild": "b90149fc85fbc68e4e13fbc2861a3189522d2cab",
+        "feature/windows-creator-launcher": "d1ed3bd6d09ecf4cf1acc2102a18916c89b6c587",
+        "feature/windows-doubleclick-pilot-check": "1699541e1f6a4771ed534d5fa40434662e2243eb",
+        "feature/windows-owner-pilot-kit": "990ec2a9421c9a5f34973b2b7584f3c766668ae8",
+        "import/astra-p4-b3166b6": "f044b66e799289a5a353fdb9cbfdb324e683ffa3",
+        "import/fable51-bbe72c0": "7e6f273b359b207fad8f92016226e3058cbcb839",
+        "integration/develop": "39ed3bf979bbbe49c314c9e5ad514868409a106c",
+        "main": "f90d717f5d752113a8fe14dbae20d05abc438fcc",
+        "qa/cross-platform": "857a73e1f3e641f851fd4df1212872846528bdb9",
+        "qa/vendor-astra": "047311ee155dc9d413a51a3fd9d9890559172c1e",
+        "qa/vendor-fable": "742b9be11f61ee415c1b46368c7253931be42c2c"
+      }
+    },
+    {
+      "name": "RAG_STUDIO",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "develop": "d92fbb662f33a91a3224f6d53eda746b4a401c62",
+        "feature/p0-data-contract": "527f0fcbfd59d0ff7d134e42a8afa7127ebe2206",
+        "feature/p1-mixed-query": "a1fd3c65d8e244e46989b4ceb4536ff1a598a5dc",
+        "feature/p2-keyword-retrieval": "66e2436e11173133fe2c0a5c757c00e4d00812af",
+        "feature/p3-local-dashboard": "52f39a80855c558340657909fe62a83bc901c9fe",
+        "feature/p4-smax-contract-gate": "e93d708f218234c1125e64fedb7a977e81192988",
+        "feature/p5-gold-100": "af56a1b21c4771575fb55e23b84e766ae8535d9d",
+        "feature/p5-gold-eval-v0": "8c98b6629c1e0ce3e2c247e4704b18ff7c836fb8",
+        "feature/p21-evidence-router": "c10e44b6c0eb39501483f69dcc5ac7f089229179",
+        "feature/p31-dashboard-hardening": "45e96b7870168a7ec38e55f5ed004b9f53655eec",
+        "feature/p32-offline-diagnostics": "79801fcf5b11f89d1c87942b5efa8605580bde35",
+        "feature/p32-provenance-drilldown": "d30d56c4778f00219aff7c8a5bece1da01ba0ef8",
+        "feature/p41-smax-review-handshake": "af44cd60afa35ca441e9760c6d440e50b748bb68",
+        "feature/p42-synthetic-approved-export": "326fbc1cf2ffd90568eef19b0b04e6a6a78d2bb1",
+        "feature/p43-native-producer-contract": "2de0b8aa6089e696a122ac49d56aeb3de293fc82",
+        "feature/p52-negative-evidence-gates": "365230929c4c38d34622fad7735f0a8183fe30c6",
+        "feature/p53-heldout-synthetic-oracle": "12758474f72f4c0c763f6c4e6364e4c4f4753186",
+        "feature/p54-smax-header-boundary": "b3c20086d0a2bd4a681c8f75983e7dcf9bee8fc7",
+        "feature/p55-windows-local-readiness": "a29cd1e141c6999da218a0cb57857b8a617201d6",
+        "feature/p56-windows-launch-failclosed": "99d70d9b91474fdcd9467d8c1a45a15dab51eb09",
+        "feature/p57-browser-e2e-gate": "07d3897abd04a534034a82a70eb907b710e39054",
+        "feature/p58-zip-preflight": "915d65eb54e057e83d23ecd0be979146db1eff9d",
+        "feature/p59-zip-review-boundary": "e4c0f7b145539ff0810e09c78a45a76618cfa208",
+        "feature/p510-mvp-zip-dashboard": "6d73a5de7c5ae1b801c95862adca2f2efc37f3ad",
+        "feature/p511-markdown-local-open": "6121825a7f89022c17f57316080c044336604543",
+        "feature/p512-pdf-docx-local-preview": "0870ffd6283e9acf4ce5818304bc1be0c0f4dcba",
+        "feature/p513-smax-native-sales-preview": "2e215f03c8babd2b04cf0fcb467d287fc33c0255",
+        "feature/p514-smax-browser-preview": "160b1cb7bd3402b61566618f8090c371216be219",
+        "feature/p515-local-workspace-switcher": "1a3a8cd1c4780ab606b5e42f0cce2976bd2f9f1b",
+        "feature/p516-local-document-explorer": "77d7bc9f7e0be72fdf2e008e1c1ff6760d9cc3a6",
+        "feature/p517-grounded-followup": "3261b6dfd4867b4bdb075605c165fc209dfaeb5c",
+        "feature/p518-knowledge-collection": "1e45a6610354d3341182994bdb050ee5ce4ee3c8",
+        "feature/p519-offline-lexical-hybrid": "00cc4bd71a93be3f940f6cd8905ca7378cc7d25b",
+        "feature/p520-synthetic-scale-gate": "b838191c2268d3c653e3eb5af59b70cf8b99a564",
+        "feature/p521-bilingual-semantic-gate": "8c0e9229640cda1a537d129aae5ef264b478a0c3",
+        "feature/p522-optin-local-dense": "0d26507d3e16cbeee766c1130a2d9f1ca11ded2c",
+        "feature/p523-pinned-e5-assets": "3f9a1e9702ad7b68bbdab53c58878b93d7422499",
+        "feature/p524-offline-e5-eval": "9a95f88a522fcfa1f6b690a6e34ace06de901377",
+        "feature/p525-offline-model-manifest-prep": "ad80f7b6f2fc9ddc5e75e33c4519593d12cbcdfc",
+        "feature/p526-verified-dense-index": "167af0f8e50f2a3fda22eaf3abe8526891a6a3b4",
+        "feature/p527-local-text-preview": "a6d90afd2cacffe53fe269bb1a7ae64866aa4831",
+        "feature/p528-local-csv-schema-review": "e0e1ed0c9d79184f64b0225be04e118479083c54",
+        "feature/p529-csv-browser-review": "70ca02010a3697c7112e4b73f73d8318ba82f80f",
+        "feature/p530-real-browser-windows-gate": "bc01a6d005e62d94122faa71992ed5abd5d74398",
+        "feature/p531-win-file-identity-diagnostics": "bfb46bcba4e978d205305082604dc66316d6a3dc",
+        "feature/p532-windows-cmd-edge-chrome-smoke": "ea17baef4ae40bf319c2e3aa6556f54b8eec0d18",
+        "feature/p533-offline-portable-mvp": "38c0f29879759d60f3ddd8c15ef3bbb344831fdc",
+        "feature/p534-smax-vertical-mvp": "6e1720ecda98d67375c30b4d821da9ae18d2359c",
+        "feature/p535-local-smax-review-hold": "9a2275e6a55b11e6eace47f9ac2a3f61d7e17065",
+        "feature/p536-local-approval-plan": "38dd07415aac427e60ab133aaf6653d0fff9cd6f",
+        "feature/p537-windows-local-review-wizard": "e89f0ec7fab4c07b076e078b1830d36f526207fe",
+        "feature/p538-full-corpus-conflict-search": "d4b36665a9fa88214a454ada976d9dd19c818d6f",
+        "feature/p539-sku-sql-cited-query": "ab6c8d366136049db67af7915564aabdb9c87142",
+        "feature/p540-multi-native-document-search": "756d53b0b144c768257e0aea3d0d789f5b6741a3",
+        "feature/p541-verified-source-line-jump": "d000bb3446b4194a64473dbc2d94487789a9e9ec",
+        "feature/p542-windows-native-file-picker": "5aaeeb4e18b4cb530ed572c43eb3589dcced19d9",
+        "feature/p543-portable-native-verify-fastloop": "19df0b54db3e974373ea3880268f564ed54337a6",
+        "feature/p544-browser-smax-review-hold": "bb2fbfa32f8b638d9b6e7d1bb7afa0ff87de49ed",
+        "feature/p545-review-plan-export": "d70057f861ff5a32cd145ca446464c906b60577f",
+        "feature/p546-rag-prep-mapping": "24de007fb9ab1a6a8d958586ed4bd1b9a8d87c2f",
+        "feature/p547-bound-draft-review": "ad2953f5c1934e6f0b7c4ed242e460eefd27d250",
+        "feature/p548-offline-mapping-form": "ad76e04f274eae7eb7b665ed53646613c72b13f5",
+        "feature/p549-prep-smax-boundary": "e721245c495c21fdcc8986314c3f2d42e0e82982",
+        "feature/p550-mapped-cited-journey": "e3f9ab4c6576c3702cf167233785a55b320b4b3b",
+        "main": "692d4f95e9626d038fe0802e3d6b7618d087f7a1"
+      }
+    },
+    {
+      "name": "ai-code-checker",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/blueprint-gap-phase2": "5afd848da250e7b351ace82937b08275139c42f8",
+        "feature/kmong-retail-preflight-20261030": "bcc8b7f6ea8a9411723db86964d703ba72a1f820",
+        "feature/mvp-freeze-20261028": "8cfb25232dbbb1b9c2e015679236bfb9f3513744",
+        "feature/offline-core": "30b5b1761d552aa52957b74431381d4e01aafd1c",
+        "feature/offline-report-ui": "b6b4ca05b7d833c75a09e56cc82466ba907b8a79",
+        "feature/offline-stdlib-frozen-exe-20261031": "f39eaf67ecaccec4fe7933a6a85ec0cebcd40ffb",
+        "feature/p0-frozen-runtime-version-evidence-20261031": "b8c43e1e0210af245b9fd6768544c9aab82925b5",
+        "feature/p0-input-read-fd-identity-20261031": "e64a16ad356e48b1d0e67cea09623ce1ea8e72e5",
+        "feature/p0-upstream-tcltk-license-blob-20261031": "4c0cddea6b031d965771202537ef97df74208e40",
+        "feature/p0c-benchmark-sbom": "1186e2cd80ddf60350f7e0eb66e1b2263769e8c7",
+        "feature/p0d-frozen-exe-notices": "1ac85f82845e7d8b90a813d0935e3a47cb6ffed0",
+        "feature/p0e-component-license-mapping": "73341809baf06b30d5472dcb8dfeacaa7a2b03ec",
+        "feature/p0f-native-build-provenance": "200236091b7b75130bbe010c2478d92b695a0c43",
+        "feature/p0g-exe-toc-provenance": "59e79133514e9b4d5b55ce915835c1735acd4317",
+        "feature/p0h-pkg-toc-evidence": "325d365d2731aaed271b8b6500193fbe4acfdb7b",
+        "feature/p1-customer-report-cloud-sync-guard-20261031": "5b87b2f94ac74169db276934f70cd508f8bf4580",
+        "feature/p1-customer-zip-candidate-preflight-20261031": "cfd121d5f4197208b164fc1aa8ac18958473185b",
+        "feature/p1-dynamic-import-pickle-requests-20261031": "e0e62d73e163b799f7e02c3f618a96ee40a25b6d",
+        "feature/p1-exact-exe-license-review-progress-20261031": "fc419b771d1afe056269611ef3b893524919f875",
+        "feature/p1-exact-tcltk-dll-source-proof-20261031": "1bff0368c2deb00df12664aeb6fa0b6a13412ec3",
+        "feature/p1-exact-windows-candidate-evidence-summary-20261031": "503f93598b797e7d40d1d6d163df8def1d55e643",
+        "feature/p1-folder-junction-boundary-20261031": "e49853439a9e8af9df2d06c34aeccf2f14b7128e",
+        "feature/p1-frozen-gui-multi-input-e2e-20261031": "0bb65fea889a71eb105df81b55ef65e85913b961",
+        "feature/p1-local-build-owner-preflight-20261031": "8c29345b0a41e2ef947b7110c1cce139701b6729",
+        "feature/p1-offline-redaction-copy-20261031": "6051cd1ed90c448d55e35c349f252e8a3006ccc7",
+        "feature/p1-owner-manual-gate-alignment-20261031": "30c0bf8ee74a22292b2fcede40e755f12b09f5b8",
+        "feature/p1-owner-oneclick-windows-acceptance-20261031": "dd27d5548675639a8ef24d53baa2d7525aa42b54",
+        "feature/p1-owner-privacy-path-guard-20261031": "edd38e5cf3302e6a541bb8f183f1b1e4b4457523",
+        "feature/p1-owner-qa-sync-path-safety-20261031": "6426cc9efa2ed1c87c2c26b4374cc92717aafd5f",
+        "feature/p1-real-exe-staged-tcltk-20261031": "2662f176a2ab876adcaa1bdca2c1cc88ce36d5db",
+        "feature/p1-report-redaction-observation-20261031": "1e23875bad1a97369a47781e7cd7ebcb402ac5a5",
+        "feature/p1-retail-owner-review-worksheet-20261031": "1333a66ba93386116395cdad9a0ed3b1bb3aa10e",
+        "feature/p1-sql-batch-script-risk-20261031": "541a89fd9ac9ac295b596b497a3f71a079a612ed",
+        "feature/p1-tk-available-original-tagged-match-20261031": "28dc07bab62374f0cac66b22a50ec74352735f51",
+        "feature/p1-windows-exe-notice-worksheet-gate-20261031": "667bb72f08046bdd4eae294e0e0b3f17bd3ab12a",
+        "feature/p1d2-import-binding-accuracy": "ef5038f25f98514c931f7bd524b669ce1d4721cf",
+        "feature/p1d-rule-accuracy": "23977690e5485bd76e32dbfc6e39b5b9cbce2982",
+        "feature/p1e-cooperative-progress-cancel": "5790939162b790c87542a37017130ca35a13d19d",
+        "feature/p1e-parser-probe": "fdae1c6463da606e0377a277992081c12a4d9173",
+        "feature/p1f-js-ts-adapter-probe": "4429ae9c798950b3d13769d1dac85aaf696ff321",
+        "feature/p1g-native-package-notice-audit": "ac23a7c00fcd8fef54679fad18640c0211b4e0bc",
+        "feature/p1h-report-breakdowns": "3e58e9d0373a817e7a3f5774b60a3db40a38d62b",
+        "feature/p1i-session-report-cleanup": "78d5ad675ee0bf7d2502fc91e8d72db4fe5b9825",
+        "feature/p1j-output-path-privacy-guards": "27d7825a51575fdd9ed82d0774811df48d4699d4",
+        "feature/p1k-frozen-gui-acceptance-smoke": "523679d26dc6e7d3a8756bd8a2652cb19a25450f",
+        "feature/p1l-readonly-windows-acceptance": "19496ba18e3b213d2589118407543b029dab6763",
+        "feature/p1m-windows-mapped-drive-safety": "1eba94597ed6074d10db7feec41bf81f54fe55a4",
+        "feature/p1n-offline-input-locality": "89d9823955f0817ef0e03e96d69effc16ae24943",
+        "feature/p1o-sql-local-binding": "b3a10d835a0f27b8b85a0db6772acb3973bb51b9",
+        "feature/p1p-sql-block-returns-accuracy": "734dc498b4d33961fd8746c79c52312b0dd30e2b",
+        "feature/p1q-static-option-literals": "75b779c988c349514b7da63549e9922c5277558d",
+        "feature/p1r-preview-input-fingerprint": "b8d83924e9d4d0dc1fc6d1ff01ecf5134f7cdb59",
+        "feature/p1s-readonly-historical-report-open": "e3d8e0ac10f8ec9fb12d185412929f20a1b91fb4",
+        "feature/p1t-recent-report-list": "691d4a4780d37fe708a4e3700c001d114b2e82ef",
+        "feature/p1u-defender-file-scan-evidence": "8ff471435e403b7b9a64e9077ad6ccf8d06c7468",
+        "feature/p1v-notice-review-gap-ledger": "3e5a8a6d5bf35cc59ce777585b82af8d16acb053",
+        "feature/p2-4-shell-api-provenance": "102bf8fb5ea8c6e529ff55ec9ddc3e6b0c8f6105",
+        "feature/p2-5-dense-report-index": "ce07703cff9f92d51e3b0c257b1299121a40936e",
+        "feature/p2-6-publication-cancel-barrier": "3c7b27edefddf142c39d88f08d3669e6300ef134",
+        "feature/p2-7-builtins-provenance": "74e42c358b1e7e10d5ef6518fcab6449ac8b4a4f",
+        "feature/p2-8-paste-unicode-recovery": "8d80af10e3652467b83968ed296b96088b793fbb",
+        "feature/p2-9-function-scoped-import-provenance": "2957e954ff57813dc47b2afed863255683f6c359",
+        "feature/p2-10-redaction-line-index": "c57374fea11c0e0f8841f9ebc01c6740312b0a18",
+        "feature/p2-11-preview-exclusion-verify": "063ac7f13ddb7ab6f33861cd5f86edd3bdc2fa92",
+        "feature/p2-12-paste-virtual-filename": "c51db8dbddd8a330ef8b509ef0a9fe4377eebfa1",
+        "feature/p2-13-stable-closure-import": "e66183ad280df77b988eda41bf6cc676a7a0c402",
+        "feature/p2-conditional-import-provenance": "4a8ae1ef0b6d1f4dbaa8bba0aea51113e2a33263",
+        "feature/p2-dynamic-import-risk-calls": "0986772e59caf410c76076018d3054cead2af80d",
+        "feature/p2-sql-dynamic-format-accuracy": "88186ad59c10961be31c4b38d9b9feb9b4dd3d14",
+        "feature/proofqa-ax-p50-evidence-intake": "e2b79f6c242d3d501cc2195732196abe5d0bba91",
+        "feature/proofqa-ax-p70-graph-browser": "1c4e9b629476ac9ac76b40a207f25408b2002a18",
+        "feature/proofqa-ax-p85-independent-audit": "5bce80a870d46702eb1ef5a51faa7cae54755691",
+        "feature/retail-current-report-integrity-20261030": "e77911aad6284bd83bdbd2f61e806d6d9955007e",
+        "feature/retail-exe-license-review-queue-20261030": "b4a39a5136a5fbdecc90d0304f296d83cb96c743",
+        "feature/retail-original-license-atomic-read-20261031": "b354f46bfc70c96d3742f3879677c6afddd04e21",
+        "feature/retail-owner-exe-smoke-20261031": "cde801f6f7f842cf8e76d18c069ed9ffb8947ea5",
+        "feature/retail-private-candidate-20261112": "1842e18cd191f0304a59cc23b66bb58d7481fbe3",
+        "feature/retail-release-gates-20261030": "1c2d60401518095373726a5c42dc11ff7d13b3fa",
+        "feature/retail-report-print-polish-20261031": "ca6bdabacd9b9a58bd99f406dc576f92618717f3",
+        "feature/retail-runtime-original-license-evidence-20261031": "0a7c21083228f24306bf73bf3c47a27d4254ce1d",
+        "feature/retail-unmatched-option-classification-20261031": "8ced3edfbbf9a998f2a708531a83817919db80bb",
+        "feature/tcl-license-path-check": "e76e2d9dc542c8c3543b1470ab8a48b9fb9d486a",
+        "feature/windows-gui-pdf-e2e": "57486ecd4fbe0a07e75e3e14439deed60c882b08",
+        "feature/windows-portable": "0e69ea20576b2b5d1489c206905e4ff4c5a004ac",
+        "main": "45e763204146ddb26aa697a70d3c4bd97f52bb0c",
+        "plan/offline-zero-cost-v2": "965b0185949ad89bd9e11b178a8ec4a01247bb5b"
+      }
+    },
+    {
+      "name": "DBVORA",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "develop": "890f842e3ba0e13c901e785633bdd06eadc76cce",
+        "feature/p0-db-map": "5d70c46cb48794b6e3e6ef232d7ce8b9c2d4ffe0",
+        "main": "b8c00a64551e2ebe69c8d87cd315c7725bfb3047"
+      }
+    },
+    {
+      "name": "Freelancer",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "axdev/review-publication-canary": "57d282bc65d72af21d0ba8cfe1f1b0227158f6e1",
+        "axdev/status-publication-canary": "f8d9a109839e02911afeda9d5ca6072253f57b06",
+        "codex/axdev-full-verification": "663d2074cfad3e556d8c665a62fdef10c2342079",
+        "feature/axdev-owner-product-ui-20261117": "7e9d78f358c0fe75f7970365e5d30a6da0ab424f",
+        "fix/axwi-lighthouse-trace-20261205": "c47f0f3f12acd31a671d5da981df52f088b7e81b",
+        "main": "4982ce06cc0e74cbb45fc161b03051b8e0fe2db7",
+        "product/ax-web-inspector": "b33d64b43a95692a371e4e2d7b9cb08b4527e22d",
+        "product/ax-zero-local": "3f55a831cb7f8ab85cd49bc3cee8470d0310d5ac",
+        "product/axnode-sector-runtime": "fa30a28aa61c166b519ddb2663c3620537767f4e",
+        "product/bid-ax-public-procurement": "9987bb37ed64a570d27d2b4c6e91cdcc8a005a5a",
+        "product/echohome-pawtalk-local-ai": "603be91d278f4cef1e8e0fe0994bfdb21ca23740",
+        "product/hae-la-automation": "04b994c75b02306a82518cbc0ce89cceb93c0ef8",
+        "product/myradio-ai-dj": "5885b2b22f8e4ee7692c08ba96ddd536d2c82e26",
+        "product/ontoinsight-ax-data-analytics": "acc216a57d90b9ab85009fb702e83f64e2d9c988",
+        "product/proofqa-ax-delivery-audit": "5fdb576b205e0ee42cb39bb6bb4ba4aff299410f",
+        "product/rag-enterprise-knowledge": "2f3bcd1b1be484ad98c7b2be8254cb092c179dcc",
+        "product/rea-website-rebuild": "463afe1a85262c3973e9db2434ebaaff9f12a61d",
+        "product/worknova-desk-local": "af07f3d6b410d4d162006a95687e6f9c0e80a588",
+        "tools/ax-dev-factory-local": "5ab94180471c7ea86344b691fc77ad5c29989071",
+        "validation/ax-web-inspector-20261205": "50592aae677045373e3313f1edda43282dae7910",
+        "validation/ax-web-inspector-d389-20261205": "331f838a07969339157f5bbc23e0bc5b0e55c789",
+        "validation/ax-web-inspector-ff9e3d8-20261205": "9488105afd5a72c2b014956aee8152e93182683e",
+        "validation/axwi-installed-chrome-4cc83e1-20261206": "823a4afac66cd009f82a983f2d57566ce5cef022",
+        "validation/axwi-solmax-independent-20261205": "ddcb770f53029508b2407bade9e70a4501c3a403",
+        "verify/axdev-pipeline-20261116": "551aaeb2d61fa78e040694722da8c2d146e346c0",
+        "verify/axdev-queue-20261116": "54155eb0f7715de1e690e1015817945d8360264b",
+        "workflow/ax-product-engineer": "1a48ba142d193096dafae062962d498794907abc"
+      }
+    },
+    {
+      "name": "AX_MART",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/cube-commerce-core": "061addb6e19c15b537181fcd278ce52878f07707",
+        "feature/cube-owner-preflight-p85-20261112": "4031a9fae210f2394266e03bfca304e29eca3448",
+        "feature/pc-care-offline-casepack-20261111": "9c25ec379899b7e982cba429acf4ef9d01b8ce6e",
+        "feature/pc-care-p15-p18-85-20261112": "a0ad622edf4fdb5e76cf17774b191687c55fa1e5",
+        "feature/pc-care-usb": "c0fa248b14b6d52e9659856b2f3692c81a5884dd",
+        "main": "fc821d8add8987113a0382734527cb9d6cf14c17"
+      }
+    },
+    {
+      "name": "EAI",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/eai-v32-owner-rebuild-20261119": "872e2aa1d2eb759b6fdec9c046f22453ddaee738",
+        "feature/kmong-eai-85-p31-20261112": "5bd01f2d7132d7e17fc5c216e867a84ce9a3a81b",
+        "feature/local-first-mvp": "a911540fd07b72533e215849e142148327a5adbc",
+        "main": "2edb309ae22efee259967f7165cde924ecdb005f",
+        "review/astra-eai-v31-final-20261118": "e44977fc4f615fa6a368ff64ec4361ceee99e7b4"
+      }
+    },
+    {
+      "name": "frontend-foundry-ax",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/ffax-reference-fidelity-20261118": "ef8c14c91714c76d9e140f67485b8bb61fe1387a",
+        "feature/ffax-workbench-p50-20261112": "833804a076a3daf79a46773a34bb3b0db5cc2712",
+        "feature/ffax-workbench-p75-20261112": "2b58e4cd7e32210d3ad20ee580aa95b694af0769",
+        "feature/ffax-workbench-p85-20261112": "6273704267c71fe3fe6a050ebaf2deb76e5bcc3c",
+        "main": "af260b3ad71a0b80ad2205706d6999e5bf7fa7bd"
+      }
+    },
+    {
+      "name": "prep",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "develop": "15e21dbe1ccac516dff93967c538b7645e756a3f",
+        "feature/core-extraction": "c2e2bdd0a6ff5fc53b4f5e2e40b4d249b50445c5",
+        "main": "9fa3561d3fab508650a76e260ebc809ceb89444b"
+      }
+    },
+    {
+      "name": "factory-ax-ecosystem",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/control-console": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "feature/data-verify": "0355c70067f61db8332c8a8b0c8482e0d216f514",
+        "feature/delivery-ops": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "feature/endpoint-codeqa": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "feature/file-nas": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "feature/hae-la": "224f7f787aac047e0bb90a0d645e776617505336",
+        "feature/knowledge-rag": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "feature/security-governance": "29b9653ccbc4bcd36a190f9e9d78954bcc4dae76",
+        "integration/develop": "4859842ee54a5f133840ac17424de739f49a8b7e",
+        "main": "35fb43edc5ae56c5bab924742f7455a9d48023b8"
+      }
+    },
+    {
+      "name": "data2web_studio",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/final-blueprint-p85-evidence-20261113": "24b7e26f82ced41209b7519b6d6bc299bd6eacdc",
+        "feature/lite-independent-migration": "b2c03bf28dfe299aae380fd1a946b8d18dc973b3",
+        "feature/p85-ui-crossbrowser-20261113": "90ed56892066761164419b147ca1351e65662e6f",
+        "feature/xlsx-tsv-import": "c05b706996bf1c94673025ca9e1433c0725535a3",
+        "main": "10c17490710ebe82beb9bb9ce30961b574c8f73a",
+        "work/codex-data2web-to100-20261115": "6d5ea74021b58edf6452efcc9e2441feabce143a",
+        "work/high-data2web-security-r06-r29-20261115": "09dacdcacf970536f4faaf026cbc869a7f0668a3"
+      }
+    },
+    {
+      "name": "my_local_ai",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "design/final-blueprint-v1": "c11f9745299e26a4f3a061fdf1ec13099665efa3",
+        "dev/instant-implementation-v1": "9f804c5d43eda116980ca5453499237e0ca0a787",
+        "experiment/local-model-benchmarks": "8292406e1a90ec0848dbdc7e56356d3626779f28",
+        "feature/code-shield-lightweight-v1": "736bfd28010f1089a2228c76e74568d56005cd89",
+        "main": "960621d6207e6beb22a7e9480e524988196f3d44"
+      }
+    },
+    {
+      "name": "IAE_dev",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "design/iae-dev-final-v1": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "dev/iae-dev-p1-20261119": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "feature/iae-axzero-adapter-20261119": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "feature/iae-design-intelligence-20261119": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "feature/iae-provider-router-20261120": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "integration/iae-dev-e2e-20261119": "65a2d86b99bcf67d1f9c943484bb7e0637195940",
+        "main": "66ad1e3cece8ff49b6d4278e74211c21dda60218",
+        "verify/iae-dev-p2-20261119": "65a2d86b99bcf67d1f9c943484bb7e0637195940"
+      }
+    },
+    {
+      "name": "AI_AutoML_Analyst",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/kmong-p6e50-owner-delivery-20261112": "3d6fb5f5c83adbedfd62c0a1e61377e32030b421",
+        "feature/kmong-v1": "4b7da83e037badab545ff14d03e7fe8cd049b52a",
+        "feature/ontoinsight-ax-p50-20261113": "8defbec4a943e081a12a6aaff1ae59f135ef05d0",
+        "feature/ontoinsight-ax-p70-20261113": "0e831106c03efb5ba6cba4d840dcfecf73ec235f",
+        "feature/ontoinsight-ax-p85-20261113": "d027481b886bd86b75f5e44b73250e4e3c0948b3",
+        "main": "c4d3c32dc9d336d6212e7d6aa97fe3125437e94d"
+      }
+    },
+    {
+      "name": "Bid_Owl",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "feature/bid-owl-v1-basic-mvp": "fc5e59ea8d42ac3a9a23980ca3985a0c51b49c21",
+        "feature/disclosure-lightning": "72f11aa114ce7f3dff07685a05e18d5e76552afd",
+        "feature/public-redesign-comparison": "f6b9a919e2fc2477b739fb99cf4c4c3e2b1c7c69",
+        "main": "bf26fc44e4d0ba796d65ea7eb9422e112daabfa3",
+        "redesign/stayfolio-editorial-v1": "16b1f22ff060a4059905ab117f997cb5b24e7bf1"
+      }
+    },
+    {
+      "name": "self-hosted-n8n-reliability-lab",
+      "group": "제품과 자동화",
+      "default": "main",
+      "heads": {
+        "main": "b8c6ed43d28118c89d49d53dd8c40c8db1d2562c"
+      }
+    },
+    {
+      "name": "hibi89-kic-proofinvest",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "feature/disclosure-lightning": "760ddd3a0e4ad5814e76146c0d536bebc4520f81",
+        "feature/kic-dl-integrated-mvp": "443166ed8d226464acc35dcab6bc0116f73a3da8",
+        "feature/kic-dl-original-spans-20261028": "7a88f1aa5e19bc7c592302a770be336f61d7af1c",
+        "feature/kic-integrated-components": "0a06d98d2f825b3206ffb3dc45f46ff681bd6412",
+        "feature/research": "3fb60204d153b5c791c18961ae790f9f7e94de38",
+        "feature/risk": "3573455fd20807a5fbb1c0e5f6db75b37daae690",
+        "feature/verification": "d6b4827c1d4f65cfceb25b5773c046d0d1a7eb9c",
+        "integration/kic-dl-mvp-20261028": "443166ed8d226464acc35dcab6bc0116f73a3da8",
+        "lead/kic": "43788120903b28e61ad8bf67cf469bb93982cd17",
+        "main": "b18e2f7ac814d81beb68ed2b0b4ad33ddcff24bd"
+      }
+    },
+    {
+      "name": "hibi89-paypal-ai-hackathon",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "ci/paypal-lead-pr-check-20261027": "3cceb1c432dc2ce70b3d887fe7fefb39ab6b51ae",
+        "design/proofline-premium-film-20261031": "b280ab12cb3cddbae083129a0c3f2e815f06c858",
+        "feat/paypal-operator-brief-20261028": "b7506eea23781a9eb0bb6ac7f779616af8851902",
+        "feat/paypal-single-process-mvp-20261027": "a2d23407fdcc87b0eddec7abe918ca5a227085c1",
+        "feature/delivery": "77dc5327b69432d3f64a320dea8a1ae0c2f427ce",
+        "feature/paypal-default-video-duration-smoke-20261029": "82d0f43392756b440ce0ad02b21d1a391fd3a72a",
+        "feature/paypal-evidence-first-final-video-20261029": "c9283ea01c176762c4a9bcebda91e300f4ed524c",
+        "feature/paypal-local-mvp-status-20261028": "8039fdc40226cadc7a1f6ff74a2bac160077de15",
+        "feature/paypal-mvp-return-landing-20261028": "9ab24b4c2fab7977fcb8cde5da1b3a73a348a0bf",
+        "feature/paypal-one-command-offline-mvp-20261028": "5ffc48e36ffbb5a14a676e12f4e18c06c9fa2e21",
+        "feature/paypal-owner-gemini-local-pilot-20261027": "3d729c91882c462341f17b089602758c49d8352e",
+        "feature/paypal-owner-video-one-command-20261029": "8d6d33de62855f98ac0eead6b662b444043d6f14",
+        "feature/paypal-recorder-metadata-20261029": "3210b3b51b203eb4be574400ba2eb893e8958bac",
+        "feature/paypal-status-missing-state-20261028": "d11671bf2dfd46ef85fe1d81f0fed86929dc1747",
+        "feature/paypal-submission-candidate-check-20261029": "3955beef3c7b5666ac2888408c985f3585d34ac7",
+        "feature/paypal-verified-https-ingress-20261028": "8806bc5e10277f646ddbd245cbf9620a4d9b52d9",
+        "feature/paypal-windows-recorder-ci-20261029": "5085051409e6b88e1b3e2674f9621d2e03a91eaf",
+        "feature/quote-payment": "876d7d1b5935b91e6baddea36abdb8e50602c4fb",
+        "feature/subscriptions": "9d77f9029d9dfb571f14f5d10289f97015ba6f4f",
+        "fix/paypal-ai-consent-race-20261027": "cb3fe538b9ba5c30b27987dabfd09a624958e37f",
+        "fix/paypal-legacy-ai-quote-gate-20261027": "8d5daaf108547b4febe518009d02dd7892629af0",
+        "lead/paypal": "ee33264756f6e83dd8a264eb6de8d127c287c030",
+        "main": "45405692cb4f1261d86aed5aa586e26e725d3077",
+        "release/paypal-default-repo-entry-20261029": "d06633875659aaaa2a1354761bba92c6035ad93e",
+        "release/paypal-main-merge-preview-20261027": "68ec5573f901775e81243fa0637b53a2052e84c8",
+        "release/paypal-main-qa-preview-20261030": "176c5f9e1f316c0584fa09fbea4726b384442fd8",
+        "release/paypal-verified-source-preview-20261106": "00616ee6139193cdb5c731f7f606d3de96dd33a6",
+        "work/paypal-final-qa-20261030": "4f2067874f4a4ec0cee4c67733864f2d605a4fcc",
+        "work/paypal-owner-review-fastpath-20261030": "d1e76e323b55d2b94c7aec023b4fe1444b90b2fa",
+        "work/paypal-reviewer-assets-gate-20261030": "f6da705bb62577688b18f3a5dd1b30f3cf7a140f",
+        "work/paypal-video-evidence-preservation-20261030": "a55afb3dbd26c056f6ed03ddcae447e95d159f54",
+        "work/paypal-video-integrity-hardening-20261030": "92afae765055ecc9e9a96c340f7aef05d0aa0bd1"
+      }
+    },
+    {
+      "name": "hibi89-ugreen-nas-hackathon",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "codex/ugreen-flowpilot-creator": "06fa4785560a5937584e2518a7c63abf7a2f1e4a",
+        "feature/flowpilot-ecosystem-integration": "2a7ff96d9962c9d6d9ad6a8d005399e356faab5d",
+        "feature/missing-files": "4e74dc7b187e70ad72e906e042fdbf4c140940f8",
+        "feature/privacy": "cbd7f2ac866ad338d2006dcc1337a5c44f029423",
+        "feature/version-conflicts": "f1aaf9f28800c9fb563d846622583314f6be6c85",
+        "lead/ugreen": "bb2bb13f729dd8969e98838e50646d4e06be139c",
+        "main": "de98c97418234569011b7bc4e8620e56ff1605f7",
+        "product/flowpilot-universal": "0f2c544667c87b4d2df8fc5dc768eaa0e7821f18",
+        "review/ugreen-official-creator": "7af2cb750b37826fb02a00e2d45cb73f3a85c239"
+      }
+    },
+    {
+      "name": "KUODRA",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "develop": "3bc418c5d43f002b3c90aef0ef2f9b40b93c302d",
+        "feature/core-evidence": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/desktop-reports": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/enterprise-local": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/markets-kr-dart": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/markets-us-sec": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/p70-filing-evidence-20261113": "6f5cc29d756425edc64f18c45dd4b1b8bb6fb9db",
+        "feature/p70-provider-stats-20261113": "fb081ae1298f278a384b00692cee45c457247476",
+        "feature/p85-offline-desktop-20261113": "03ea607c239b773cfcfca61557b9064e8764759a",
+        "feature/p95-dart-cis-accounting-20261113": "49d78a013ad51495d8facc0d82e3c2103a2ae99d",
+        "feature/p95-dart-official-contract-20261113": "8e5e454c6b84b92f5e2aaecefbc7d1eb3ca210a7",
+        "feature/p95-real-source-prep-20261113": "441445ef0e60d24b1a33973f897f593c3bf6ceaa",
+        "feature/qa-commercial": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "feature/stats-ml": "114286fb6f400e3185a0fbe3c2ac8c58e18b3517",
+        "main": "2aa0b86435ca4643be24087e8512babe999b7aa1"
+      }
+    },
+    {
+      "name": "Atlassian_Codegeist2026",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/codegeist-2026-canonical": "da0cb85089610d6b484d63d45d2935712ddd6ec5",
+        "develop": "d29eee46d25c5a51640684ee27928c34bc842eb7",
+        "feature/forge-p1": "58ba8f6cab96d273823e5935ba8aa62cba374166",
+        "final/trustflow-review": "faca351b4d6883668cc4dbe2a12306d344f04b1a",
+        "main": "d29eee46d25c5a51640684ee27928c34bc842eb7"
+      }
+    },
+    {
+      "name": "Arbitrum-Robinhood-Buildathon-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "lab/nitro-order-tests": "01b57e05a81177f0c286eea30e984637ec9b16a4",
+        "main": "5dce77288143551460844f6d5273804c20889042",
+        "research/performance-hypotheses": "c2c70f531d21c322824d617915ae4e72004944d8"
+      }
+    },
+    {
+      "name": "Cognizant-Open-Agentic-Web-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "gh-pages": "141821f7e2bb65a9f8d1c1dcc42066bd05a6ad1e",
+        "main": "7914eb0170fe694208cefb3be53f688605e0b946",
+        "work/january": "ed55a56ecd0b414d89ddb7967737ba2a0517ed97"
+      }
+    },
+    {
+      "name": "Twilio-Voice-AI-Hackathon-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "demo/relay-check": "79cd4438688f3e2a513409abf1b6aa2e7ec19d50",
+        "main": "266906640584f257fef0565f9f665eda5af6de2e",
+        "work/january": "019d553a788366d953a0b9a35fd85fef10323e84"
+      }
+    },
+    {
+      "name": "second-count-voice",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "56c37f6877e35ee57f1a6d70208dc4ba10c31b18"
+      }
+    },
+    {
+      "name": "Nebius-AI-Builder-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/ml-advisory-v1": "53d429cdae51023c4b2847e42c024247cdd85186",
+        "main": "6bd48417489a4c8e9e8da426e683101b08b15c2d"
+      }
+    },
+    {
+      "name": "Machine-Age-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/ml-advisory-v1": "653843d8c3298cb2b8e08735ddf641515d32c12a",
+        "main": "825fa357b1ab719ff2ff31b897480c2b54d0a708"
+      }
+    },
+    {
+      "name": "SOVIA-TRACEBACK",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/ml-advisory-v1": "f5cbf85e24da00faae3b170b3da44a7758e65973",
+        "gh-pages": "d5b47f67cc47512ccde33d63619dac2de04c518f",
+        "main": "0302a4694c5b0884871bf3d465c27664c2538cda"
+      }
+    },
+    {
+      "name": "SOVIA-TWIN",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/ml-advisory-v1": "5dab5165a148b929344aabe3dc0a4cb08c0bd5e9",
+        "main": "a2b24c9edd7cd7b868b8c6a12761210fa12e6ba5",
+        "store/checkout": "d569b1b04504c273779d006591bc6b0d1a59521a",
+        "work/hackmas": "a2b24c9edd7cd7b868b8c6a12761210fa12e6ba5"
+      }
+    },
+    {
+      "name": "Diagrid-Advent-of-Workflow-2026",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "6298f373a585a0531386bcfa5703ef2db265724b"
+      }
+    },
+    {
+      "name": "Future-AGI-Hacks-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "0bb210a6c715737cd053c5a82d7db0cbe95008bb"
+      }
+    },
+    {
+      "name": "Cloud9-x-JetBrains-Skys-The-Limit-Hackathon-2026",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "gh-pages": "8bad05bca952068c8ced952e5d3f0de0de1823b3",
+        "main": "c4ea6dd8abbea5b6d096557577c6dca0cd254ede"
+      }
+    },
+    {
+      "name": "AWS-Amplify-Your-Ideas-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "design/studio-proof": "a685999fda11973fcdad93f5f45278e08452c28b",
+        "main": "a830c4ba329d16b1a4a658ae677ab3a833f36cad"
+      }
+    },
+    {
+      "name": "Kaggle-GovTech-Match-AI-Hackathon-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "027b2535f266a921654d68f176dcfebf6d9a81dd"
+      }
+    },
+    {
+      "name": "advent-of-workflow",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "dev-824-challenge-template-and-challenge-1": "d687a0c7b8e99c176fb59c429b88c565486ed6e7",
+        "main": "0f36124dd6fff23d3343445351fef61ae6bd6b84",
+        "prize-eligibility-rules": "8334a4773122b8ee2d43d38ea3eece8349ae9031",
+        "promote-dapr-university-track": "1e73c272df49874ab52755eb4588ab20ea8a8b38",
+        "rename-catalyst-ai-to-diagrid": "d3490178d94056dabec7a48226fe63c18a4ea64e"
+      }
+    },
+    {
+      "name": "Learn-AR-with-SPECS-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "d8e4853e61f97e163d034d70867c809b218b5ba6"
+      }
+    },
+    {
+      "name": "DAKER-Human-in-the-Loop-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "670a5fcd147c7ab192a7f583799c333512bff256"
+      }
+    },
+    {
+      "name": "Prompt-to-Play-2026",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "057ffd6cebfc8c6fc28c6246b8f21b30f6e19517"
+      }
+    },
+    {
+      "name": "BNB-Privacy-Hackathon-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "gh-pages": "659fc179e43e63419fb381da8da75e030b941a49",
+        "main": "e712bf5a8006132f1e825aadcee87e314f70b365"
+      }
+    },
+    {
+      "name": "Google-Quantum-AI-Verifiable-Quantum-Circuit-Compilation-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "9550d0a90adebce0b55c1b5184a19c10720c8ef1"
+      }
+    },
+    {
+      "name": "PetFinder.my-AI-Fur-Good-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "ae872c3da64836b12ee6529fdcdba392a121fb83"
+      }
+    },
+    {
+      "name": "tide-cue",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "6b36d205093f7beb0f60b761649d98d7b2b531fd"
+      }
+    },
+    {
+      "name": "The-IRIS-5-Hackathon-Build-with-Sign-Speak-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "fc1ebc77967862a3164abbdf1b56f725024d3ce8"
+      }
+    },
+    {
+      "name": "virtax-holiday-hackathon-2026-2027",
+      "group": "대회와 시연",
+      "default": "main",
+      "heads": {
+        "main": "589c32d4db0189c93262b88376cd183c80b89ff4"
+      }
+    },
+    {
+      "name": "ohora-nail-intelligence-v4",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "97ddbc008eaf908bc741b6d632927b6bb9cbe024"
+      }
+    },
+    {
+      "name": "ohora-trend-catcher",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "codex/p6-pr6-merge-resolution-20261020": "8455cc71026b00c973b4dd89389614d9c6bf5d26",
+        "codex/p6-readiness-hardening-20261019": "d74cc9144e80c014484552de256f8c0a56334652",
+        "codex/raw-v2-safety-review": "8da254cef636fe2b4a13d082c09cf6fbd89c967b",
+        "design/p50-manual-cycle-simulation-v2-20261022": "42e743a4e9712fbfa3a270d26bb9eca05c293aaa",
+        "docs/p6-sheets-auto-rotation-proposal-20261022": "5944f42e03143205044f3358a78b3dc74ef31d58",
+        "feature/p6-50-account-pilot-20261022": "8b07d01da87cba18c1283fdfa71cb6576ed8aa5f",
+        "feature/p6-a-meta-transport-20261019": "766ca3c20ccc787e841d45c504b98fd5a66d4384",
+        "feature/p6-b-raw-writer-20261019": "b1782368899410e2a316b1bb413d7696c5996404",
+        "feature/p6-c-runtime-20261019": "41f7c3a2e50c5839f3dbc4ecc74c50efe235e6b8",
+        "feature/p6-engine-gpt6-20261022": "1110b8cc66cf6b41987eefb3d59937dfebd454f7",
+        "feature/p6-kst-daily-start-policy-20261021": "84a06bcaa1141cf0f9812fb907c8161949fb4430",
+        "feature/p6-school-n8n-activebase-20261021": "d815d037b6f6d859b841f38bec5b41ea65cc7a62",
+        "feature/p6-school-n8n-bridge-20261021": "65ab91242a818d657303da076a9194e6ab81041b",
+        "feature/p50-v2-standalone-collector-20261023": "d65e062b7682a3a35908b40ae5996922e7fd8b74",
+        "feature/raw-v2-20261018": "e0286cff20a16bb097135f1c82092ba0d7ab2eea",
+        "feature/simulation-skill-20261022": "dcbebc06fd15fc7f31c6e3f0d2dc4febe060a163",
+        "fix/p6-evidence-wrapper-recovery-20261022": "65cae1cc913b834437c9d4197d1b474d3b49fb4e",
+        "fix/p6-offline-import-path-20261022": "b6ed64284cb8856728ade0c2fa3bedf327c70acf",
+        "integration/p6-single-agent-recovery-20261019": "f70bbbae7a36efc40b9161ba44f58e8db96e114a",
+        "main": "185f5f42d106eb594878f249e1a41a1e7879efa9",
+        "plan/p6-engine-gpt6-instant-20261022": "8936cb77cee61ff6b0c8d1576a42ac8ade209e79",
+        "skill.md모음": "a8fb9fccea030636fa91f0dc9853557d359cda1d"
+      }
+    },
+    {
+      "name": "web-rea-studio",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "880aad36cb33b03ff4042b49fc5b3bc25cc965b3",
+        "mvp-three-mode-20261018": "d674d02e27b6b637b2bbb0e6157625c07c6167fb"
+      }
+    },
+    {
+      "name": "NAON2-Character-Studio",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "ede283bbcc0924d0afa7c843c8ddd52b2e485a6a"
+      }
+    },
+    {
+      "name": "gongbaek-sanggwon",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "69f61aa51d69302c92166c8ca1b07533a635b638"
+      }
+    },
+    {
+      "name": "project-book",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "7d0be94a43752296e3c5cfae44fbac58d9baf42f"
+      }
+    },
+    {
+      "name": "astra_web_catcher",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "ci/p4-owid-observation-20261019": "5698dccaa7b891789456c67f81d75548cde28d1e",
+        "ci/p4-public-proof-pr-20261019": "2944a84f66bea3ee9e0cb16a490724ed3e805e73",
+        "codex-p4-20261019": "274402a3d8eaf33d9ff55bf740208a1dbded3bef",
+        "experiment/ohora-practice-20261018": "51ae8d02706b3865eace1745d8c44c82be7e2087",
+        "feature/observation-contract-20261018": "b3166b67604381a9d2afd41667b65f9a9b103b37",
+        "main": "d011f6e1eb12edfd156a7164e341c112745c0768",
+        "research/jp-nail-dashboard-20261018": "d3976be6586e8a458f2a2d0f5a79e8d537c11877",
+        "snapshot/nail-atlas-b-e2e-verified-2026-10-18": "343790e34967f0b20862d4ec7f5de8f084414234"
+      }
+    },
+    {
+      "name": "fable5.1_web_catcher",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "diagnostic/p3-cdp-gzip-event-timing-20261019": "5c989a5c971c8fda96de28523fd5335277ae2d87",
+        "experiment/p3-compressed-cdp-stream-20261018": "4ee1802f1d8fb3bae40cfe035bc69621d50adb96",
+        "experiment/p3-early-stream-prefix-20261019": "dc5ac81c7991e2deb694adbd8bb10b43581551f2",
+        "feat/p3-bounded-cdp-compressed-json-20261018": "c9e735b0d8ac79fc762f533577e582d8c780c04c",
+        "feat/p3-cdp-failclosed-reason-codes-20261019": "385851177b20339c167957d2579bb2a18694b804",
+        "feat/step3-bounded-json-prefix-hints-20261019": "df887d02c6602b3214c3aea9b8a6061e51611da6",
+        "feat/step4-llm-evidence-report-20261019": "3061db1b8fc7706a715975b4fe7e077eb05e3ff9",
+        "feat/step5-batch-compare-contracts-20261019": "6f32544299ea5181d4a90321f32e7706857781eb",
+        "fix/record-unknown-json-length-bounded-20261018": "dc5992391b399e29bcf6167daf455676e3c15ca7",
+        "fix/step3-generic-chart-change-evidence-20261018": "30a59be00d473a1040d67aa0d3166f41b70f5e70",
+        "fix/step3-real-dashboard-document-id-20261018": "173d42d3a33d29bf80c2dc5a137daccf0992216d",
+        "main": "d214c3fe33895266437f827db06d1ad7c6ae1cf7",
+        "probe/p3-live-gzip-pr7-20261018": "54a35d9943ca43900ccaa843c1e0ef5d544d65af",
+        "probe/p3-live-prefix-20261019": "b8cea57c8b4ad3ae89906f61367a6c2acecd1cc2",
+        "probe/p3-live-readonly-20261018": "3c08362c5a5aa14dfb304d2adfe04e77fde4d1ed",
+        "review/final-acceptance-package-20261019": "771c0286438933d37f30e2465d7efaf2008bdf01",
+        "step3-acceptance-ci-20261018": "80f71d2b7de0f7a803872e76a616fe70f974e192",
+        "test/step4-official-sdk-offline-20261019": "42f481c821189e54c3b66b00dff17d767351b376"
+      }
+    },
+    {
+      "name": "astra_pdf_redesigner",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "codex/astra-final-ai-sku-20261115": "3dc5a9f9a358f2d97380883066ab24480e76e7fe",
+        "codex/p5-windows-reliability": "9d5fbbb0942a6d463211e63d278659c710352a79",
+        "feature/astra-p52-to-p70-20261111": "8f987462dc7c2edd02303ec32c9813340170860a",
+        "feature/astra-p71-pdf-source-parity-20261112": "f0a7321aff1f36ecf01274e0b42b57078ceeb207",
+        "feature/astra-pdf-fidelity-20261025": "faec84e388da0f7a6d71f71c1b8d14e18d9f3098",
+        "feature/step2-block-foundation-20261018": "b1e66ac783620c8f1153fab889fff5e41a6051b3",
+        "feature/step2-full-20261018": "e05f07ec5307a67844ee5821371eb7a63e1ea3f5",
+        "feature/step3-pdf-import-20261019": "faec84e388da0f7a6d71f71c1b8d14e18d9f3098",
+        "feature/windows-electron-package-20261019": "057ccef81b97dd741c46002c28292bfdf544362f",
+        "gpt/astra-final-qa-ocr-20261115": "f616c7a5a7b35b44dcf3d40842e9a9cf7f93326c",
+        "gpt/astra-g002-nul-integration-20261115": "479c33f75061698ca9d52e954d53db1a897c1c2a",
+        "integration/astra-commercial-core": "bec0d03735de548e180a367f78dea5c2a149660d",
+        "integration/astra-final-blueprint-100-20261115": "5a8d6b2ce58cc44271c85a0812142209e7dfcf24",
+        "lead/astra-commercial-20261025": "cbc2f7c730cbe19927bbd7f315c91f7076bcedc8",
+        "main": "19304c9beb4c388b5c88646314e247cad5e3ac5a",
+        "test/idb-schema-v2-preservation": "9fbc976e679530dafa5381af316d42b75400ecce",
+        "test/windows-idb-v2-installed-upgrade": "e2f767d87f1657f6fdecdee0457b223f285823f0"
+      }
+    },
+    {
+      "name": "ohora-trend-catcher-classic",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "7fba1d3fd0128d46e60640a4588b3c5d62057772"
+      }
+    },
+    {
+      "name": "ohora-trend-analyzer",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "640d28a4bfb97459c7d2dc7790e6907eff0b4a56"
+      }
+    },
+    {
+      "name": "work-hell-dungeon",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "feature/idea-monster-factory": "439525d78b5b8a75bc77ac410b24b20bb8fc0c19",
+        "main": "14c61acef2afa971aceb975ada5434fa62541e6e"
+      }
+    },
+    {
+      "name": "candle_scraper",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "feature/candle-pattern-analyzer": "27f047ef71f5d73c3a2dea15fc5a708c1f69d53d",
+        "feature/coin-pattern-p85-forward-eval-20261112": "de99104d5917c10209f3ce18d54d3f38ac9e4b97",
+        "feature/custom-batch-rule-engine": "900015b3950a2307c697f61471e48ffe1e83218e",
+        "feature/kmong-collector-p95-delivery-integrity-20261112": "a2c9676437ad0a2e36656dc48a29035ff3530a0f",
+        "main": "368a8d8a22fdb282192332684bf339b78a48ba31"
+      }
+    },
+    {
+      "name": "ad-test-studio",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "9cf909f45d6ad7bee35d1cbecca2135445cbe677"
+      }
+    },
+    {
+      "name": "IL-LABS-VOICE",
+      "group": "콘텐츠와 실험",
+      "default": "main",
+      "heads": {
+        "main": "aba8b738b7d5e1e0559971e99b9825855c7bd411"
+      }
+    }
+  ]
+}
