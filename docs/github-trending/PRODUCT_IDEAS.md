@@ -57,3 +57,8 @@
 | 2026-12-21 | MEDIA-03 | 소기업·판매자 | MP4 30초·SRT·수정 코드 | 12~30→6~15만원 / 1~3일 / 중 | https://github.com/Leonxlnx/cinetic MIT; https://github.com/heygen-com/hyperframes Apache-2.0; Popost 결과물만 별도 권리 확인 | 자체 자산·편집성, 1080p/한글/음원·폰트·종속권리 검증 |
 | 2026-12-21 | DEV-02 | 1인·소팀 개발자 | 컨텍스트 A/B 비교·설정안·복구 문서 | 12~30→6~15만원 / 1~3일 / 중상 | https://github.com/mksglu/context-mode ELv2, 실질 기능의 hosted/managed 서비스 금지 | 고객 로컬·로그 마스킹·동일 작업 토큰/성공률 검증 |
 기존 30개 master와 상품 원장 비교, 세 항목은 기존 ID 보강이며 실판매·설치·출시 아님. 가격·기간 추정, 권리·실환경 게이트 HOLD.
+
+
+## WEEKLY-2026-12-28 · PARTIAL
+
+[주간 복구 요약](2026-12/WEEKLY.md) 참조. 오류 진단·정산 검증·독립 검수·문서 개정 비교·영상 수정은 기존 후보 재검토로 기록한다. 신규 ID 발급 없음. 12월 21일 HF 원문 미확인.
