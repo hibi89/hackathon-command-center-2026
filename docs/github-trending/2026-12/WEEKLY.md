@@ -79,3 +79,37 @@
 - 정산 검증은 중복·부분 입고와 취소를 섞은 독립 정답으로 대조한다.
 - 화면 검수는 같은 결함을 넣고 놓친 항목과 재현 여부를 확인한다.
 - 문서 비교는 구버전 인용률, 영상은 수정 후 프레임 차이로 확인한다.
+
+### 12/28 원천 대조 보완
+
+[12/21 HF 부분 복구본](https://github.com/hibi89/hackathon-command-center-2026/blob/2a7d04d29863b40773cbb5b47ed1c39650221e02/docs/huggingface-trending/2026-12-21.md)이 추가돼 현재 날짜 문서는 14/14다. 앞의 13/14는 복구 전 집계다. 공식 순위의 완전성은 여전히 PARTIAL이다. 전주 외부 주간 목록과 일간 통합 방식이 달라 순위 변화 계산은 제외한다.
+
+| 12월 | GitHub 공식 표시 | HF Models / Spaces 1위 |
+|---|---|---|
+| 21 | 미확인, 외부 집계만 | 일부 수치 회수, 1위 이름 미확인 |
+| 22 | 미확인, 외부 집계만 | NemoChonk / Harness Leaderboard (대화 복구본) |
+| 23 | 20행 | NemoChonk / Local LLM Leaderboard |
+| 24 | 20행, 전일과 순서 동일 | NemoChonk / Local LLM Leaderboard |
+| 25 | 18행 | NemoChonk / Local LLM Leaderboard |
+| 26 | 14행 | Muse-Glimmer / Local LLM Leaderboard |
+| 27 | 15행 | Muse-Glimmer / Local LLM Leaderboard |
+
+### 판단 및 실험 순서
+
+12/23~27 동일 평가 Space가 연속 1위였다. 12/27 future-agi의 실행 추적과 결합하면 모델 변경과 실행 환경 변경의 효과를 나눠 볼 수 있다. 같은 입력과 정답으로 한 변수씩 바꾸고 실패 원인·정확도·시간을 기록한다. 대형 모델의 4GB GPU 실행 가능성은 미검증이므로 최초 실험은 CPU와 합성 로그로 제한한다.
+
+12/26 magic-scraper의 필드 출처 기록 방식은 정산 차액을 원본 행까지 추적하는 데 참고한다. 12/27 OR-Tools의 제약 최적화는 후보가 여러 개인 매칭에만 비교하고 확정 계산과 분리한다. meta/astryx는 UI 검수 기준 비교에 사용한다. 이들은 설계 가설이며 설치·통합은 NOT_RUN이다.
+
+[상품별 범위·가격·수용 시험](../PRODUCT_IDEAS.md#기존-후보별-실험안) 순으로 ① 오류 진단 ② 정산 대조 ③ 독립 QA부터 TEST. ④ 문서 비교와 ⑤ 영상은 후순위다. 기존 HAE/LA 승인 절차, MLA·AXI 평가, SOVIA 로그 통제와 연결 가능하나 독립 납품은 보고서·재현 자료만으로 시험한다. TRI504 연계는 근거 부족으로 보류한다.
+
+### 시장 근거 및 한계
+
+12/29 재확인한 [Upwork](https://www.upwork.com/en-us/hire/artificial-intelligence-engineers/cost/)의 AI 엔지니어 참고 요율은 시간당 35~60달러다. [n8n](https://n8n.io/pricing/) 연간 결제 기준 Starter 월 20유로, Pro 월 50유로는 도구 비용이다. [사용 조건](https://docs.n8n.io/sustainable-use-license/)상 컨설팅과 유료 호스팅을 구분한다. 해외 요율과 인기 순위만으로 국내 구매 수요를 확정할 수 없다. 크몽·Upwork는 후보 채널이며 실제 게시·판매·고객 접촉은 없었다.
+
+## WEEKLY-2026-12-07
+
+12/29 예약 이력·대화 대조 복구. 공식 및 외부 순위, 프로젝트 검증과 상품 분석 미실행. 당시 커밋 0건. 원천 없음으로 분류하며 순위 집계에서 제외한다.
+
+## WEEKLY-2026-12-14
+
+12/29 대화에서 일부 복구. Rank Radar 12/13 외부 주간 집계에서 Strata 1위(+9,771), Magnitude 2위(+8,707), context-mode 33위(+3,738, 상위 30 밖). 공식 순위 미확인. 당시 WEEKLY.md 조회 404, 신규 커밋 0건. 나머지 행과 원본 링크는 미확보.
