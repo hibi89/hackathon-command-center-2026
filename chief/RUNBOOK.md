@@ -8,6 +8,15 @@
 
 [전략본부](../README.md) · [프로젝트 지도](MAP.md) · [판단 기록](LOG.md)
 
+## AI왕조실록 · 지시가 생긴 순간부터
+
+[운영법](sillok/README.md) · [형식과 공개판 마감](sillok/CONTRACT.md) · [공개판](sillok/public.jsonl)
+
+1. 해총이 지시·보류·의견을 정하면 사건 번호를 잡고 당시 사실, 대안, 위험, 결정 근거, 기대 결과와 재검토 조건을 남긴다. 기존 답변과 결정함의 원문은 유지한다. 본부의 결정 요약과 관련 문서의 지문을 실록에 연결한다.
+2. 각 행동을 같은 사건에 잇고, 결과가 없는 지시는 대기로 남긴다. 반론·기각·실패도 기록한다. 이미 끝난 사건의 근거가 바뀌면 이의를 남기고 새 사건에서 이전 사건을 연결한다.
+3. `python -X utf8 chief/queue_check.py`로 원문 누락을 확인한다. 실행할 수 없으면 현재 원격의 사건과 파일을 대조해 미확인 범위를 말한다. 쓰기 불가 시 미반영임을 알리고 다음에 재개한다. 조회만 하는 회차는 새 기록을 만들지 않는다.
+4. 개인 메모·원본·사적 근거는 공개하지 않는다. 로컬 기록을 원격에 자동 복사하지 않는다. 독립 근거와 창립자 동의가 없는 자료는 모델에 넘기지 않는다.
+
 ## 설계 판본 관리
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)

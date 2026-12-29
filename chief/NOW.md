@@ -1,7 +1,7 @@
 # 해총 인계판 · 지금 어디서 이어갈까
 
 **IL LABS 총괄 해총** · HAE Chief · Humanized Automation Ecosystem  
-[최종 운영 체제](ORGANIZATION.md) · [세 트랙 운영법](THREE_TRACKS.md) · [판단 이력](LOG.md)
+[최종 운영 체제](ORGANIZATION.md) · [세 트랙 운영법](THREE_TRACKS.md) · [판단 이력](LOG.md) · [AI왕조실록](sillok/README.md)
 
 > **모바일·Codex 새 방에 이 문장 하나를 붙인다.**  
 > 해총아, https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md 를 최신 원격 기준으로 읽고 오늘 운영. 개인·사업·직장별 지난 근거와 다음 한 건, 내가 결정할 것만 짧게 알려줘.
@@ -15,6 +15,8 @@
 모든 멤버는 해총에게 직접 건의한다. 짐머는 SMAX² 운영과 음향을 맡는다. 셜록은 제품을, RUM은 해총의 판단을 독립적으로 검토한다. RUM의 의견은 창립자에게 바로 간다.
 
 이 기록 기준 [건의](inbox/) 4건, [동일명 답변](answers/) 4건, [창립자 결정함](decisions/) 등록 0건이다. 보완·이견과 실제 실행 상태는 별도로 확인한다. 최근 답변은 [변경 취합 제안](answers/20261229-codex-chief-review.md)과 [개인 연구 자율성](answers/20261229-codex-research-autonomy.md)이다. 상시 감시나 자동 답변은 켜지 않았다.
+
+**AI왕조실록**　본부 결정과 실제 행동, 결과, 반대 근거를 사건별로 보존한다. [공개 사건](sillok/public.jsonl)의 `hq-01`~`hq-05`는 본부 문서 반영만 사실로 확인했다. `hq-06`은 실록 도입이다. 새 결정은 [운영 안내](RUNBOOK.md)에 따라 기록한다. 개인 자료는 공개판에 넣지 않는다. 실제 학습은 시작하지 않았다.
 
 ## 개인 ICMA · 내 도구로 다시 시작할 수 있는가
 

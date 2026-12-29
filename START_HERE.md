@@ -2,6 +2,8 @@
 
 ## 해총방과 모바일에서 이어가기
 
+[**AI왕조실록**](chief/sillok/README.md) · [공개 원본](chief/sillok/public.jsonl) · [판단 근거와 결과를 로컬에 남기는 방법](chief/sillok/CONTRACT.md)
+
 [해총 인계판](chief/NOW.md) · [최종 운영 체제와 역할](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [해총에게 직접 건의](chief/inbox/README.md)
 
 **개인 ICMA · IL LABS 사업 · [직장 HAE Workplace](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/workplace)** 의 다음 행동은 인계판에 있습니다. 새 방에는 인계판 첫 문장을 복사하고, 이어지는 대화에서는 **오늘 운영**이라고 말합니다. 아래의 과거 일정은 기록 당시 기준입니다.

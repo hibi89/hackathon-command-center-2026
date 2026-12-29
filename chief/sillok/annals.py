@@ -1,0 +1,276 @@
+"""AI왕조실록 v1. Offline event contract, replay, and governed projections."""
+import hashlib
+import json
+import re
+from datetime import date, datetime
+from pathlib import Path
+
+ZERO = "0" * 64
+ID = re.compile(r"[a-z][a-z0-9._-]{0,79}")
+SHA = re.compile("[a-f0-9]{64}")
+ARTIFACT = re.compile(r"(?:LOG|ORGANIZATION|(?:answers|decisions)/[a-zA-Z0-9._-]+)\.md")
+SENSITIVE = re.compile(
+    r"(?i)(?:[\w.+-]+@[\w.-]+\.[a-z]{2,}|https?://|(?:[a-z]:[\\/]|/home/|/Users/)|"
+    r"\b(?:gh[pousr]_|github_pat_|sk-|AKIA)[a-z0-9_-]{8,}|bearer\s+|"
+    r"-----BEGIN |(?:password|api[_-]?key|secret|token)\s*[:=]|"
+    r"0(?:10|11|16|17|18|19)[ -]?\d{3,4}[ -]?\d{4}|\d{6}-[1-4]\d{6})"
+)
+BASE = "id case kind at actor proof".split()
+FIELDS = {
+    "decision": "track visibility family question facts alternative reason risk gates mode owner instruction expected revisit replaces",
+    "start": "summary",
+    "finish": "start_id exit",
+    "action": "summary artifacts",
+    "outcome": "status observation calls minutes cost_krw",
+    "review": "verdict finding",
+    "grant": "use prompt target conditions checked_tip",
+    "challenge": "reason",
+    "withdraw": "reason",
+    "noticed": "artifacts",
+}
+ROUTES = {"memory", "train", "eval"}
+
+
+class RuleError(ValueError):
+    """Only explicitly authored errors are safe to display."""
+
+
+def require(ok, msg):
+    if not ok:
+        raise RuleError(msg)
+
+
+def canonical(obj):
+    return json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def fingerprint(obj):
+    return digest(canonical(obj).encode("utf-8"))
+
+
+def distinct(pairs):
+    obj = dict(pairs)
+    require(len(obj) == len(pairs), "duplicate JSON key")
+    return obj
+
+
+def parse(text):
+    return json.loads(text, object_pairs_hook=distinct)
+
+
+def routing(gates):
+    """Only explicit, structured declarations affect routing. Never parse prose as permission."""
+    require(isinstance(gates, dict) and set(gates) == {"evidence", "delegated", "conflict"}
+            and all(type(x) is bool for x in gates.values()), "three boolean gates required")
+    if not gates["delegated"]:
+        return "owner"
+    if gates["conflict"]:
+        return "resolve"
+    if not gates["evidence"]:
+        return "evidence"
+    return "ready"
+
+
+def validate(e):
+    require(isinstance(e, dict), "expected event object")
+    kind = e.get("kind")
+    require(isinstance(kind, str) and kind in FIELDS, "unknown event")
+    require(set(e) == set(BASE + FIELDS[kind].split()), "missing or extra fields for " + kind)
+    for k, v in e.items():
+        if k == "gates":
+            routing(v)
+        elif k == "artifacts":
+            require(isinstance(v, dict), "artifacts must be an object")
+            for path, sha in v.items():
+                require(ARTIFACT.fullmatch(path) and isinstance(sha, str)
+                        and (SHA.fullmatch(sha) or sha == "deleted"), "bad artifact")
+        elif k in {"calls", "minutes", "cost_krw"}:
+            require(v is None or type(v) is int and v >= 0, "costs are nonnegative integers or null")
+        elif k == "replaces" and v is None:
+            continue
+        else:
+            require(isinstance(v, str) and v == v.strip() and 0 < len(v) <= 1500
+                    and v.isprintable(), "invalid text field " + k)
+            if k in {"case", "id", "actor", "family", "owner", "replaces"}:
+                require(ID.fullmatch(v), "invalid identifier " + k)
+            require(not SENSITIVE.search(v), "remove suspected private value from " + k)
+    if len(e["at"]) == 10:
+        require(date.fromisoformat(e["at"]).isoformat() == e["at"], "expected ISO date")
+    else:
+        require(datetime.fromisoformat(e["at"]).utcoffset() is not None, "time needs zone")
+    if kind == "decision":
+        require(e["track"] in {"personal", "business", "workplace", "shared"}, "track")
+        require(e["visibility"] in {"public", "synthetic", "local"}, "visibility")
+        require(e["mode"] in {"issue", "hold", "advice"}, "mode")
+        require(e["mode"] != "issue" or routing(e["gates"]) == "ready", "hold or seek evidence/authority")
+    if kind == "outcome":
+        require(e["status"] in {"pass", "fail", "unknown", "stopped"}, "status")
+    if kind == "review":
+        require(e["verdict"] in {"confirm", "reject", "uncertain"}, "verdict")
+
+
+class Book:
+    """Sequence, not wall time, determines state. No input is executed."""
+    def __init__(self):
+        self.rows, self.ids, self.cases, self.uses = [], {}, {}, {}
+        self.tip = ZERO
+
+    def append(self, event, *, expected=None, public=False):
+        e = parse(canonical(event))
+        validate(e)
+        key, case, kind = e["id"], e["case"], e["kind"]
+        if key in self.ids:
+            require(expected is None and self.ids[key]["event"] == e, "duplicate ID conflict")
+            return None
+        body = {"v": 1, "seq": len(self.rows) + 1, "prev": self.tip, "event": e}
+        row = dict(body, sha256=fingerprint(body))
+        if expected is not None:
+            require(canonical(row) == canonical(expected), "sequence or digest mismatch")
+        if public:
+            require(kind not in {"noticed", "grant"} and e.get("visibility", "public") == "public",
+                    "private or learning record in public book")
+        state = self.cases.get(case, {})
+        if kind == "noticed":
+            require(case == "scan" and e["actor"] == "scribe" and e["artifacts"], "invalid scan")
+        elif kind == "decision":
+            require(case != "scan" and not state, "case already exists or reserved")
+            if e["replaces"]:
+                old = self.cases.get(e["replaces"], {})
+                require(("withdraw" in old or "challenge" in old)
+                        and old["decision"]["family"] == e["family"]
+                        and old["decision"]["visibility"] == e["visibility"], "close predecessor, keep family")
+            self.cases[case] = {"decision": e}
+        else:
+            require(state and ("withdraw" not in state or kind == "finish"), "unknown or withdrawn case")
+            d = state["decision"]
+            if public:
+                require(d["visibility"] == "public", "local case")
+            if kind not in {"withdraw", "finish"}:
+                require("challenge" not in state, "contested case requires a replacement")
+            if kind == "finish":
+                require(state.get("pending", {}).get("id") == e["start_id"] and e["actor"] == d["owner"]
+                        and e["exit"] in {"returned", "error", "interrupted"}, "unmatched finish")
+                del state["pending"]
+                state.setdefault("actions", []).append(e)
+            elif kind in {"start", "action"}:
+                require("pending" not in state, "reconcile previous attempt first")
+                require(d["mode"] == "issue" and "outcome" not in state
+                        and e["actor"] == d["owner"], "no active order for this actor")
+                if kind == "start":
+                    state["pending"] = e
+                else:
+                    state.setdefault("actions", []).append(e)
+            elif kind == "outcome":
+                require("pending" not in state, "unclosed attempt")
+                require("actions" in state and "outcome" not in state, "need actions before one outcome")
+                if e["status"] == "pass":
+                    require(state["actions"][-1].get("exit", "returned") == "returned", "unresolved error")
+            elif kind == "review":
+                require("outcome" in state and "review" not in state, "need outcome before one review")
+                involved = {d["actor"], d["owner"], state["outcome"]["actor"]}
+                require(e["actor"] not in involved | {"owner", "scribe"}, "self-review or reserved actor")
+                require(e["proof"] not in {d["proof"], state["outcome"]["proof"],
+                                            *(a["proof"] for a in state["actions"])}, "need review evidence")
+            elif kind == "grant":
+                self._grant(e, state)
+            if kind not in {"action", "start", "finish"}:
+                state[kind] = e
+        self.rows.append(row)
+        self.ids[key] = row
+        self.tip = row["sha256"]
+        return row
+
+    def _grant(self, e, state):
+        d = state["decision"]
+        require("grant" not in state and e["actor"] == "owner"
+                and e["checked_tip"] == self.tip, "explicit owner review of current tip required")
+        require(state.get("review", {}).get("verdict") == "confirm", "no independent confirmation")
+        require(d["visibility"] != "local", "private source excluded")
+        use = e["use"]
+        status = state["outcome"]["status"]
+        require(use in ROUTES and (status == "pass" or (status == "fail" and use == "eval")),
+                "failed examples only for evaluation; unknowns excluded")
+        family = d["family"]
+        require(self.uses.get(family, use) == use, "family split conflict")
+        for old in self.cases.values():
+            g = old.get("grant")
+            if g and g["prompt"].casefold() == e["prompt"].casefold():
+                require(g["use"] == use and ("withdraw" in old or "challenge" in old),
+                        "duplicate or cross-split prompt")
+        self.uses[family] = use
+
+    def lesson_rows(self, use):
+        require(use in ROUTES, "unknown use")
+        for key, state in self.cases.items():
+            g = state.get("grant")
+            if not g or g["use"] != use or "withdraw" in state or "challenge" in state:
+                continue
+            d = state["decision"]
+            yield {"schema": "hae.sillok.v1", "case": key, "family": d["family"],
+                   "track": d["track"], "source": d["visibility"], "use": use,
+                   "grant_sha256": self.ids[g["id"]]["sha256"],
+                   "observed": state["outcome"]["status"],
+                   "input": g["prompt"], "conditions": g["conditions"],
+                   "expected" if use == "eval" else "output": g["target"]}
+
+    def stats(self):
+        states = list(self.cases.values())
+        results = [s["outcome"] for s in states if "outcome" in s]
+        return {"events": len(self.rows), "tip": self.tip, "cases": len(states),
+                "awaiting_outcome": sum(s["decision"]["mode"] == "issue"
+                                        and not {"withdraw", "challenge", "outcome"} & s.keys() for s in states),
+                "unfinished": [s["pending"]["id"] for s in states if "pending" in s],
+                "contested": sum("challenge" in s for s in states),
+                "withdrawn": sum("withdraw" in s for s in states),
+                "outcomes": {k: sum(r["status"] == k for r in results)
+                             for k in ("pass", "fail", "stopped", "unknown")},
+                "eligible": {k: len(list(self.lesson_rows(k))) for k in sorted(ROUTES)},
+                "observations": {k: {"total_known": sum(r[k] for r in results if r[k] is not None),
+                                     "missing": sum(r[k] is None for r in results)}
+                                 for k in ("calls", "minutes", "cost_krw")}}
+
+    def replay(self, lines, *, public=False):
+        for line in lines:
+            row = parse(line)
+            require(isinstance(row, dict) and isinstance(row.get("event"), dict), "invalid record")
+            self.append(row["event"], expected=row, public=public)
+        return self
+
+
+def load_public(path):
+    with Path(path).open(encoding="utf-8") as f:
+        book = Book().replay(f, public=True)
+    require(book.rows, "empty archive")
+    return book
+
+
+def watched(root):
+    """Only changed publication fingerprints. No free-form document text is imported."""
+    docs = [root / filename for filename in ("LOG.md", "ORGANIZATION.md")]
+    for folder in ("answers", "decisions"):
+        parent = root / folder
+        require(parent.is_dir() and not parent.is_symlink(), "missing or linked publication directory")
+        docs.extend(p for p in sorted(parent.glob("*.md")) if p.name not in {"README.md", "TEMPLATE.md"})
+    found = {}
+    for path in docs:
+        key = path.relative_to(root).as_posix()
+        require(ARTIFACT.fullmatch(key) and path.is_file() and not path.is_symlink(),
+                "missing or unsafe publication")
+        found[key] = digest(path.read_bytes().replace(b"\r\n", b"\n"))
+    return found
+
+
+def differences(root, *books, include_noticed=False):
+    prior = {}
+    for book in books:
+        for r in book.rows:
+            event = r["event"]
+            if event["kind"] == "action" or include_noticed and event["kind"] == "noticed":
+                prior.update(event["artifacts"])
+    now = watched(root)
+    return {k: now.get(k, "deleted") for k in sorted(prior.keys() | now.keys())
+            if prior.get(k, "deleted") != now.get(k, "deleted")}

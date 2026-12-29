@@ -1,0 +1,10 @@
+{
+  "kind": "action",
+  "case": "practice-01",
+  "id": "practice-01-a",
+  "actor": "tester",
+  "at": "2026-12-29",
+  "proof": "synthetic/practice-01/observation-only",
+  "summary": "가상 연습표에서 4판과 2판의 차이를 표시했다. 실서비스에 연결하지 않았다.",
+  "artifacts": {}
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "decision",
+  "case": "practice-01",
+  "id": "practice-01-d",
+  "actor": "chief",
+  "at": "2026-12-29",
+  "proof": "synthetic/P02/order-v4/approval-v2",
+  "track": "workplace",
+  "visibility": "synthetic",
+  "family": "revision-match",
+  "question": "같은 품번이면 예전 승인을 다시 써도 되는가?",
+  "facts": "가상 주문은 4판이고 승인은 2판이다.",
+  "alternative": "품번만 비교한다.",
+  "reason": "변경된 조건까지 승인했다는 근거가 없다.",
+  "risk": "기존 승인으로 새 조건이 확정될 수 있다.",
+  "gates": {
+    "evidence": true,
+    "delegated": true,
+    "conflict": false
+  },
+  "mode": "issue",
+  "owner": "tester",
+  "instruction": "합성 자료에서 판본 차이만 표시하고 실제 처리는 보류한다.",
+  "expected": "차이가 보이고 실행은 0건이다.",
+  "revisit": "같은 판본의 유효한 근거가 생기면 다시 판단한다.",
+  "replaces": null
+}

@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · AI왕조실록 v1
+
+[AI왕조실록](chief/sillok/README.md) · [로컬 기록·AXI 인계](chief/sillok/CONTRACT.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5)
+
+해총 결정과 지시, 행동·결과, 반례·철회, 승인된 목적별 자료를 구분하는 로컬 도구를 추가했다. 본부 판단 5건은 공개 문서에서 소급 연결했다. 실록 자체는 여섯 번째 사건 `hq-06`으로 관리한다. 기존 건의 확인 명령에 기록 누락 표시를 연결했다.
+
+Linux Python 3.12 및 3.13의 합성·임시 보관함 자체 시험 각 21건 통과. Windows 11·Python 3.11·RUM 독립 검수·실제 모델 학습·비용 절감 측정은 미실시다. 제품 공식률은 산정하지 않는다. 실제 자료의 학습 승인, AXI 변경, 상시 작업 등록 및 배포는 없다.
+
 ## 2026-12-29 KST · 총괄 운영 체제 1.0
 
 [현재 인계판](chief/NOW.md) · [최종 운영 체제](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)

@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 해총의 결정과 후속 결과
+
+[AI왕조실록](chief/sillok/README.md) · [로컬 기록·AXI 인계](chief/sillok/CONTRACT.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5)
+
+최신 원격 `hae-chief`에서 [인계판](chief/NOW.md)과 [공개 사건](chief/sillok/public.jsonl)을 확인한다. 실제 결정·지시·행동·실패·반론·철회가 발생하면 같은 사건에 새 기록을 잇는다. 조회나 인사만으로 빈 기록은 만들지 않는다. 지시 발행과 실행 완료, 학습 허용은 별개다. 새 답변·결정·판단 이력과 공개 가능한 근거는 함께 반영하고 `python -X utf8 chief/queue_check.py`로 누락을 확인한다.
+
+다음 재개 지점은 [기록 규격](chief/sillok/CONTRACT.md)에 따른 합성 사례의 별도 보관함 재현이다. Windows 실기기·독립 검수와 실제 모델 연결은 각각 미실시다. 사용자의 검수 보류를 유지한다. 개인·회사·고객 자료나 로컬 장부는 본부로 올리지 않는다. 다른 트랙과 단독 ㄱ의 기존 범위는 그대로다.
+
 ## 2026-12-29 KST · 해총 직보와 세 트랙 인계
 
 [현재 인계판](chief/NOW.md) · [최종 운영 체제](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)

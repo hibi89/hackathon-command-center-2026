@@ -26,3 +26,16 @@ def report(root):
 
 if __name__ == "__main__":
     print(*report(ROOT), sep="\n")
+    # Read-only. Never create or inspect the user's private database here.
+    from sillok.annals import differences, load_public
+
+    try:
+        archive = load_public(ROOT / "sillok" / "public.jsonl")
+        gaps = differences(ROOT, archive)
+    except (ValueError, OSError, TypeError, RecursionError, OverflowError):
+        raise SystemExit("AI왕조실록 · 판본 또는 원문 확인 필요")
+    print(f"AI왕조실록 · 공개 사건 {len(archive.cases)} · 근거 연결 필요 {len(gaps)}")
+    for name in gaps:
+        print("실록 연결 필요", name)
+    if gaps:
+        raise SystemExit(2)

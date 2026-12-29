@@ -1,0 +1,12 @@
+# Keep local books, snapshots and drafts out of the public module.
+*.sqlite*
+*.db*
+*.json
+!example-decision.json
+!example-action.json
+*.jsonl
+!public.jsonl
+private/
+backups/
+exports/
+__pycache__/

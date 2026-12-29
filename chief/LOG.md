@@ -2,6 +2,12 @@
 
 [전략본부](../README.md) · [연구 방향](RESEARCH.md) · [원래 해커톤 상황실](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)
 
+## 2026년 12월 29일 · AI왕조실록에 지시 근거와 결과를 따로 남긴다
+
+[기존 운영 체제](https://github.com/hibi89/hackathon-command-center-2026/blob/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5/chief/ORGANIZATION.md)는 누가 결정할지를 정했다. 앞으로는 [AI왕조실록](sillok/README.md)에서 결정 당시 알려진 사실, 다른 선택지, 선택 기준과 한계, 실행 근거, 뒤늦게 나온 반례를 같은 사건 번호로 연결한다. 대화 전문은 수집하지 않는다.
+
+성과가 확인되기 전에 지시문을 모방하면 같은 실수가 굳어질 수 있다. 이 때문에 로컬 보존과 학습 허용을 분리한다. 기존 판본을 유지하고, 실패·반론·철회도 해당 사건에 이어 적는다. 기본 학습 허용 건수는 0이다. 기록 누락이나 잘못된 재사용이 생기면 자동 활용을 멈추고 출처부터 다시 대조한다.
+
 ## 2026년 12월 29일 · 멤버 직보와 세 트랙 운영
 
 [본부 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)에서 [세 트랙 운영](THREE_TRACKS.md)과 [역할·결정권](ORGANIZATION.md)을 정리했다. 직장은 개인 연구나 매출만으로는 평가할 수 없어 실제 목적물과 안전한 복구를 기준으로 분리했다. 자료를 한데 모으지 않고 공통 부품만 연결한다.
