@@ -1306,3 +1306,10 @@ https://github.com/trending?since=daily 는 도구 Internal Error, 기본 https:
 | 기존 코드/SQL 구조 분석 보강 | https://github.com/colbymchenry/codegraph · 2026-12-29 | 유지보수 팀 | 함수 관계·변경 영향 지도·근거 리포트 | 8만~20만원 / 2~4일 / 중상 | MIT 고지·종속물·소스 권한·텔레메트리 확인; 자동 설치 금지 | 20개 정답 질의에서 검색 대비 재현율·토큰·RAM 측정 |
 
 출처: 공식 Trending, 각 공개 원본 README·LICENSE·release, 위 외부 3곳, https://github.com/OpenGithubs/github-weekly-rank/blob/main/README.md, https://huggingface.co/TelegramMessenger/TinyASR, https://silentstars.dev/projects/fournarin--claymation/, https://github.com/colbymchenry/codegraph/releases. 조사 PARTIAL(공식 12~20 미표시, 일부 정확 생성일/조회 시각/증가량 미확인). 외부 호출·설치·제품 코드·배포·권한·CI 변경 없음. 12/28 미저장 보고는 소급하지 않음.
+
+
+## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
+
+12월 28일 오전 자동 조사 응답에서 확인 가능한 항목만 12월 29일에 복구했다. 당시 공식 전체 순위와 개별 저장소 URL, 순위별 증가량 매칭은 미확인이다. 29일 목록으로 대체하지 않는다.
+
+당시 기능별 증가 표시 메모는 AI 데모 제작·재현 +505, 음성 인식 +148, 업무용 소프트웨어 재구현 +1,465, 모바일 에이전트 +46, GPU 물리 시뮬레이션 +208이다. 공식 순위·저장소 통계 집계에서 제외한다. 기술 후보는 Reverse API Engineer, Orca, MinerU, LangConfig로 확인된다. 원문 일부만 회수되어 전체 TOP20과 검증표는 미복구다.

@@ -517,3 +517,8 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/dkaraush/tinyasr | 2026-12-29 | README·LICENSE GPL-3.0·HEAD 8bdecc4d2bdd3eb53f3c7961372f8b102ea86dd0; 모델 카드 GPL-3.0; releases 페이지 게시 릴리스 없음. TrendRepo #9, 총 3192 / Today +1465 / 7d +2690 / 30d +3108, 49일령(정확 생성일 미확인). Rust SIMD CPU/WASM, 모델당 30~38MiB README 주장. 한국어 정확도·CPU 호환·메모리 NOT_RUN. |
 | https://github.com/fournarin/claymation | 2026-12-29 | README·LICENSE MIT·HEAD 2d72aa3e17947acc6191364746fe877ed7275f57; releases 접근 오류, README npm 예시 1.5.0. 외부 12/11 생성(미확정 API), TrendRepo #7 총865 / Today +814 / 7d +821 / 30d +865all. GitHub 별도 스냅샷 829. Node 22.20+, three.js, FFmpeg; WebGL/네이티브 gl 호환·실행 NOT_RUN. |
 | https://github.com/colbymchenry/codegraph | 2026-12-29 | README·LICENSE MIT·HEAD c0cf8180a8b519dff4b5ffdc075dd1e5fff50f9b; 11/30 v1.6.7 Codex prompt hook과 구조 탐색 개선. 생성일/총 스타/증가 미확인. Windows x64 번들 Node 지원 문서; 자동 hook·설치 금지. 토큰·탐색 정확도 NOT_RUN. |
+
+
+## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
+
+공식 순위 및 URL 연결 미확정. 이름만으로 기존 저장소와 합치지 않는다. 신규 고유 저장소 집계 0건. [복구 메모](2026-12/DAILY.md).

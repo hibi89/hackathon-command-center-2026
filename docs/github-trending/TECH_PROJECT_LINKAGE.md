@@ -360,3 +360,8 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE | https://github.com/Thysrael/Horizon | v2.1.0 공개 Trending 수집·중복 제거·웹훅 재시도 | 현재 조사 파이프라인과 비교; 외부 전송 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
 
 8행 연구 제안. KIC·PayPal·UGREEN·candle_scraper NO_CHANGE. 제품 직접 비교·실행 UNMEASURED/NOT_RUN.
+
+
+## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
+
+당시 제안 중 식별된 연결은 Reverse API Engineer → REA_WEB·EAI, Orca → HAE/LA, MinerU → DBVORA·RuleLens다. LangConfig의 대상은 확인 보류. 실행 NOT_RUN.
