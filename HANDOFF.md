@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 해총 인계 1.0
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+기준은 `d7db157d9daf28d8d4b6544f5adb9c0d96855df9`다. 해총은 전략과 역할별 설계, 짐머는 운영 규격과 예외를 관리한다. 다음은 Windows 11에서 작업대 저장·복원과 A17 재개를 확인하는 일이다. 실기기가 없으면 미실시로 두고 [공개 연습](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/OFFLINE.md)과 문서 인계만 이어 간다. 공개 저장소에 개인 자료를 올리지 않는다.
+
 [전략본부](README.md) · [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
 
 2026-12-29 KST · `hae-chief` · 분기 기준 `63c22334c6e1370ff495f55121ae59fa105208ce`
