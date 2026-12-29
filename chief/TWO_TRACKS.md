@@ -1,3 +1,5 @@
+> **이전 운영안 · 2026-12-29**　현재는 [세 트랙 운영법](THREE_TRACKS.md)과 [인계판](NOW.md)을 사용합니다. 아래 두 트랙 일정과 새 채팅 문구는 당시 기록입니다.
+
 # 형과 해총의 하루 · 투트랙 운영법
 
 [지금 이어갈 곳](NOW.md) · [개인 8단계](STRATEGY_2027_2031.md) · [사업 5년](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/business) · [멤버별 설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture)

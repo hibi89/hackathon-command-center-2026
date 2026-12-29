@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 총괄 운영 체제 1.0
+
+[현재 인계판](chief/NOW.md) · [최종 운영 체제](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)
+
+개인·사업·직장을 하나의 인계판에 연결하고 멤버 직보, 짐머의 운영·음향 겸임과 인계 조건, 셜록과 RUM의 독립 범위를 정했다. 건의 4건과 동일명 답변 4건, 창립자 결정함 등록 0건이다. 답변 뒤 보완과 실행 여부는 별도로 확인한다.
+
+[직장 설계 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/460e754f955d25c8935bd427fa0f79045186ee86)은 설계 단계다. 이번 변경은 본부 운영 문서와 진입 정보에 한정했다. RUM·제품·실기기 검수 및 취합 시험은 미실시다. 상시 수집·자동 게시·외부 알림·권한·배포는 변경하지 않았다. 아래 건수와 일정은 이전 관찰이다.
+
 ## 2026-12-29 KST · 투트랙 운영 시작
 
 [해총 인계판](chief/NOW.md) · [투트랙 운영법](chief/TWO_TRACKS.md) · [첫 확인 기록](chief/sessions/2026-12-29.md)

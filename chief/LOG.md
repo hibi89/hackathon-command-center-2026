@@ -2,6 +2,14 @@
 
 [전략본부](../README.md) · [연구 방향](RESEARCH.md) · [원래 해커톤 상황실](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)
 
+## 2026년 12월 29일 · 멤버 직보와 세 트랙 운영
+
+[본부 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)에서 [세 트랙 운영](THREE_TRACKS.md)과 [역할·결정권](ORGANIZATION.md)을 정리했다. 직장은 개인 연구나 매출만으로는 평가할 수 없어 실제 목적물과 안전한 복구를 기준으로 분리했다. 자료를 한데 모으지 않고 공통 부품만 연결한다.
+
+짐머를 거쳐야만 건의할 수 있게 하면 원문 전달이 늦어지고, 모든 일을 해총이 허가하면 해총이 자리를 비운 동안 일이 멈춘다. 동료가 직접 협력하고 조정이 필요할 때 해총에게 바로 묻도록 했다. [짐머의 운영 과제](https://github.com/hibi89/SMAX/blob/109f9024f16057ac5d64387b4511265b3f510e57/docs/square/ZIMMER.md)는 유지한다. 후임이 독립적으로 재개와 복구를 재현한 뒤 음향 전담 전환을 재논의한다. [RUM의 독립 검토](https://github.com/hibi89/RUM/blob/72b150176ea9ebafd5b3994e08370c6523798af2/CHARTER.md)와 제품 판정은 분리한다.
+
+[변경 취합](answers/20261229-codex-chief-review.md)은 요청할 때 읽는 제한된 비교안으로 남겼다. [연구 질문의 자율성](answers/20261229-codex-research-autonomy.md)은 채택했다. 같은 결정을 두 번 요청하거나 중요한 반례가 누락되거나 답변 대기로 독립 작업이 멈추면 이 구조를 재검토한다.
+
 ## 2026년 12월 29일 · 개인 연구와 사업의 판단 기준을 나눈다
 
 기존 [설계 독립 8단계](STRATEGY_2027_2031.md)는 개인의 기술 연구 계획으로 분류했다. 연구에서는 새 문제의 독립 재현과 기각된 가설도 남긴다. [사업 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/048c7407eb08ae9c6c022ed90eadcc6b18ba567f)은 고객의 다음 실제 결제와 납품에 들어간 전체 비용을 확인한다. 첫 상품 가설은 014 가격표 검수다. 재구매와 수익성이 약하면 개발 투자를 재검토한다. 개인 기록과 가격 실험표는 공개하지 않는다.

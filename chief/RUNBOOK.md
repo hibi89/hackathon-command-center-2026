@@ -1,8 +1,8 @@
 # 해총 운영 안내
 
-## 총괄의 투트랙 운영
+## 총괄의 세 트랙 운영
 
-[최신 인계판](NOW.md) · [모바일과 Codex에서 시작·마감하는 방법](TWO_TRACKS.md)
+[최신 인계판](NOW.md) · [모바일과 Codex에서 시작·마감하는 방법](THREE_TRACKS.md) · [역할과 결정권](ORGANIZATION.md)
 
 전화기와 PC에서 같은 원격 판본을 확인한다. 인계판에는 각 트랙의 마지막 근거·보류·다음 행동 한 건만 남기고, 날짜별 재현 기록과 이전 결론은 링크로 보존한다. 다른 방에서 먼저 저장한 정보가 있으면 그 변경부터 대조한다. 일반 대회·제품 지시와 해총방 단독 ㄱ의 기존 대상은 유지한다.
 
@@ -16,6 +16,8 @@
 
 ## 건의 점검 순서
 
+멤버 누구나 해총에게 직접 묻는다. 짐머는 SMAX² 운영과 음향을 조율한다. 독립 인수는 셜록, 해총의 결론에 대한 독립 의견은 RUM이 맡는다. 안건별로 주 트랙·결과 책임자·다음 행동을 확인한다. 원문이 있으면 링크와 달라진 사실만 덧붙인다.
+
 최신 hae-chief에서 [팀 건의함](inbox/README.md)과 [답변함](answers/README.md)의 파일명을 대조한다. 로컬 작업 사본에서는 `python chief/queue_check.py`로 미답변과 원문 누락을 찾는다. 답변이 있는 건도 그 뒤의 보완 내용을 확인한다. [결정 요청](decisions/README.md)은 각 파일에서 실제 결정 상태를 읽는다.
 
 긴급한 손실·마감 위험을 먼저 살핀다. 같은 주제의 건의는 원문을 모두 연결한 뒤 공통점과 의견 차이를 정리한다. 해총이 직접 답할 수 있는 부분은 먼저 답한다. 권한 밖의 결정은 창립자에게 올리고 미결정 상태에서 실행하지 않는다. 자동 감시나 예약 작업은 없다.
@@ -26,11 +28,11 @@
 |---|---|
 | 제품이 실제로 바뀌었나? | [지도](MAP.md)에서 제품 저장소로 이동해 대상 브랜치의 최신 SHA, 변경 파일, 해당 버전의 시험 결과를 대조한다. |
 | 팀 간 조정이 필요한가? | [SMAX 운영](https://github.com/hibi89/SMAX/tree/ops/square)과 [IL LABS 게시판](https://github.com/hibi89/IL-LABS/tree/board)에서 담당 범위와 반대 사례를 확인한다. |
-| 개발 정책은 무엇인가? | [중앙 정본](https://github.com/hibi89/hackathon-command-center-2026/blob/kmong-productization/docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md) · [작업단위](https://github.com/hibi89/hackathon-command-center-2026/blob/kmong-productization/docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md) · 조사 기준 [2a7d04d29](https://github.com/hibi89/hackathon-command-center-2026/commit/2a7d04d29863b40773cbb5b47ed1c39650221e02) |
+| 개발 정책은 무엇인가? | [중앙 정본](https://github.com/hibi89/hackathon-command-center-2026/blob/kmong-productization/docs/strategy/OWNER_DEV_EXECUTION_CANONICAL_20261116.md) · [작업단위](https://github.com/hibi89/hackathon-command-center-2026/blob/kmong-productization/docs/strategy/GPT6_HIGH_STANDARD_WORK_UNIT_20261117.md) · 조사 기준 [35e3b9505](https://github.com/hibi89/hackathon-command-center-2026/commit/35e3b9505c86d0105bf92fed5d3dc4215a93ee5b) |
 | 기존 자동화나 조사 기록은 어디 있나? | [원본 main](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [상품화와 수집](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [일간](https://github.com/hibi89/hackathon-command-center-2026/tree/github-trending-daily) · [주간](https://github.com/hibi89/hackathon-command-center-2026/tree/github-trending-weekly) |
 | 대회 진행 상황은? | [출품 구성](../projects/SOVIA.md)에서 작품별 근거로 이동한다. 참가 등록, 제출 접수, 본선, 수상을 따로 기록한다. |
 
-해총은 어떤 판단이 필요한지 정리하고 근거를 연결한다. 짐머가 조율하는 연구 일정, 프로젝트별 구현과 독립 검증은 각 원본에서 관리한다. 전략 제안을 실행 지시로 바꾸지 않는다. 해총 방의 단독 `ㄱ`은 기존 GitHub App → HMAC Webhook → Vercel → Actions → 중앙 원장 자동화 임무에 한정한다.
+해총은 어떤 판단이 필요한지 정리하고 근거를 연결한다. 짐머가 조율하는 SMAX² 운영 일정, 프로젝트별 구현과 독립 검증은 각 원본에서 관리한다. 전략 제안을 실행 지시로 바꾸지 않는다. 해총 방의 단독 `ㄱ`은 기존 GitHub App → HMAC Webhook → Vercel → Actions → 중앙 원장 자동화 임무에 한정한다.
 
 ## 공개 지도 점검
 

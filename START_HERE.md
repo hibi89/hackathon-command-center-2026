@@ -2,11 +2,13 @@
 
 ## 해총방과 모바일에서 이어가기
 
-[해총 인계판](chief/NOW.md) · [투트랙 운영법](chief/TWO_TRACKS.md) · [첫 확인 기록](chief/sessions/2026-12-29.md)
+[해총 인계판](chief/NOW.md) · [최종 운영 체제와 역할](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [해총에게 직접 건의](chief/inbox/README.md)
 
-개인 ICMA와 IL LABS 사업의 다음 행동은 인계판에서 확인합니다. 새 방에는 인계판 첫 문장을 복사하고, 이어지는 대화에서는 **오늘 운영**이라고 말합니다. 아래의 과거 일정은 기록 당시 기준입니다.
+**개인 ICMA · IL LABS 사업 · [직장 HAE Workplace](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/workplace)** 의 다음 행동은 인계판에 있습니다. 새 방에는 인계판 첫 문장을 복사하고, 이어지는 대화에서는 **오늘 운영**이라고 말합니다. 아래의 과거 일정은 기록 당시 기준입니다.
 
-> 해총아, https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md 를 최신 원격 기준으로 읽고 오늘 운영. 개인·사업 각각 지난 근거와 다음 한 건, 내가 결정할 것만 짧게 알려줘.
+담당자가 자기 일과 동료 협업을 주도합니다. 팀 간 우선순위와 건의는 해총이 직접 맡습니다. 한스 짐머는 SMAX² 운영과 음향에 집중하고, 셜록은 제품을, RUM은 해총의 판단을 독립적으로 검토합니다. 창립자가 목표·예산·위임 범위를 정합니다.
+
+> 해총아, https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md 를 최신 원격 기준으로 읽고 오늘 운영. 개인·사업·직장별 지난 근거와 다음 한 건, 내가 결정할 것만 짧게 알려줘.
 
 ## 1월을 준비하는 첫 화면
 

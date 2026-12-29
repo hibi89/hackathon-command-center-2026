@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 해총 직보와 세 트랙 인계
+
+[현재 인계판](chief/NOW.md) · [최종 운영 체제](chief/ORGANIZATION.md) · [세 트랙 운영법](chief/THREE_TRACKS.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb)
+
+새 방은 최신 `hae-chief`에서 위 문서를 읽고 ‘오늘 운영’으로 시작한다. 개인은 A17 승인 판본의 판단 근거, 사업은 014 합성 검토표, 직장은 [WP01~WP02](https://github.com/hibi89/hackathon-command-center-2026/blob/hae/workplace/workplace/BUILD.md)의 목표와 계획 초안에서 잇는다. 각각 다음 행동을 한 건씩 보여 주고 지금 먼저 할 일을 추천한다. 제품 실행과 검수는 자동 재개하지 않는다.
+
+동료 간 협업과 해총 직보는 누구에게나 열려 있다. 짐머에게 모든 요청을 취합시키지 않는다. 기존 건의의 보완과 답변 이후 반례는 원문에서 확인한다. 두 기기가 같은 지점에 쓰려 할 때는 먼저 반영된 기록을 보존하고 달라진 부분만 대조한다. 아래는 당시의 인계 이력이다.
+
 ## 2026-12-29 KST · 모바일과 Codex 해총방 인계
 
 [해총 인계판](chief/NOW.md) · [투트랙 운영법](chief/TWO_TRACKS.md) · [첫 확인 기록](chief/sessions/2026-12-29.md)
