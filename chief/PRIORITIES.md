@@ -4,6 +4,12 @@
 
 기준은 하나다. **자동화가 틀렸을 때 사람이 그 이유를 알고, 안전하게 멈추고, 다시 시작할 수 있는가?** 아래 순서는 검토 제안이다. 각 팀의 기존 일정과 출품 규정은 그대로 유지한다.
 
+## 자동화 이후에 만들 것
+
+[2027~2031 전략](STRATEGY_2027_2031.md) · [설계 파일 한 번으로 시작하기](BRIEF_HANDOFF.md)
+
+첫 개발 순서는 설계 검사 → 부품 등록 → 로컬 조립 → 독립 인수다. 새 기능은 사람의 추가 지시 시간, 외부 요금, 실제 완주와 오승인으로 비교한다. 코덱스 없는 7일 관찰과 병행하되 운영 권한은 늘리지 않는다.
+
 ## 12월 말 공통 우선순위 · 연속성
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
