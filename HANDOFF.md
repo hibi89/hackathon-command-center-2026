@@ -1,5 +1,9 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 개인 연구와 IL LABS 사업 분리
+
+기준은 [분리 전 해총](https://github.com/hibi89/hackathon-command-center-2026/tree/f16c0b7b617f4002dc6a6b99d7964b91f90a4d8d)과 [사업 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/048c7407eb08ae9c6c022ed90eadcc6b18ba567f)이다. 다음 사업 검토에서는 [첫 유료 시험](https://github.com/hibi89/hackathon-command-center-2026/blob/hae/business/business/PILOT.md)의 합성 가격표와 보류 사유를 먼저 대조한다. 단기 주문 대조 수주와 014의 재구매를 구분한다. 가격·게시·연락은 창립자 판단을 거친다. 기술 과제는 [기존 연구 8단계](chief/STRATEGY_2027_2031.md)를 따른다. 기존 임무, 원본과 배포 상태는 그대로 유지한다.
+
 ## 2026-12-29 KST · 해총 인계 1.0
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
