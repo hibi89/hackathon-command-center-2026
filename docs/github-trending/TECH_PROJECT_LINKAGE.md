@@ -365,3 +365,14 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 ## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
 
 당시 제안 중 식별된 연결은 Reverse API Engineer → REA_WEB·EAI, Orca → HAE/LA, MinerU → DBVORA·RuleLens다. LangConfig의 대상은 확인 보류. 실행 NOT_RUN.
+
+## 2026-12-29 복구 자료에서 도출한 비교안
+
+당시 연계표 원문은 미확보다. 아래는 복구한 [일간 기록](2026-12/DAILY.md)을 이용한 후속 검증 제안이며 최신 제품 코드 비교·실행은 NOT_RUN이다.
+
+| 관측일 | 기술 | 적용 후보 | 확인할 항목 |
+|---|---|---|---|
+| 12/10 | context-mode·Hindsight | AXI·MLA | 합성 과제에서 검색 성공률과 토큰 수를 각각 기록 |
+| 12/14 | llmfit | AXI | 4GB GPU·16GB RAM 환경에서 추천과 실제 메모리 사용량 비교 |
+| 12/15~16 | HyperFrames | FFAX·IL LABS MOTION | 자체 원본의 자막 변경 시간과 프레임 오류 비교 |
+| 12/28 | 문서 구조화 | DBVORA·MatchDesk | 합성 문서의 필드 누락과 원본 행 추적률 측정 |
