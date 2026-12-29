@@ -1,3 +1,15 @@
+# IL LABS 총괄 · 해총
+
+[전략본부](README.md) · [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+
+2026-12-29 KST · `hae-chief` · 분기 기준 `63c22334c6e1370ff495f55121ae59fa105208ce`
+
+해총을 호출하면 최신 원격에서 건의함과 답변함, 결정 요청함을 확인한다. [운영 안내](chief/RUNBOOK.md)에 따라 미답변과 보완 자료, 결정 대기 건을 구분한다. [검토 목록](chief/PRIORITIES.md)과 [연구 방향](chief/RESEARCH.md)은 새 근거가 있을 때 갱신한다. 기존 단독 ㄱ 임무는 유지한다.
+
+---
+
+## 이전 운영 기록 · 아래 항목은 작성 당시 기준
+
 > 2026-12-26 · [SOVIA와 향후 출품 구성](projects/SOVIA.md) · 자체 ML·QE 제외, 기제출본 유지.
 
 > **2026-12-26** · [해커톤 영상 제작 기준](docs/VIDEO_PRODUCTION_STANDARD.md) · 영문 더빙, 제목, 설명, 공개 검수
