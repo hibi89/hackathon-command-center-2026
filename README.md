@@ -1,43 +1,44 @@
-# 해총 · IL LABS 전략본부
+# 가우디 · 웹 설계와 사용성
 
-**IL LABS 총괄 · HAE Chief**　|　Humanized Automation Ecosystem　|　인간 중심 자동화 생태계 총괄
+**최종 산출물**　판단이 멈춘 이유와 다음 행동을 사용자가 직접 확인하고 복구하는 회사 홈과 오프라인 열람 화면
 
-해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
+처음 보는 사람이 설명 없이 주문 하나를 열고 금액은 같지만 승인 대상이 다른 이유를 찾아 원래 화면으로 돌아온다.
 
-## 팀에서 해총에게
+## 출발점
 
-[팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+ORBIT 디자인 비교와 최종 사용성 판정은 구분한다. SMAX의 실행 관측 ORBIT과 디자인 실험 이름도 구별한다.
 
-의견이나 조정이 필요하면 [양식](chief/inbox/TEMPLATE.md)을 복사해 건의함에 파일 한 개로 남겨 주세요. 해총은 같은 파일명으로 답하고, 창립자의 선택이 필요한 사안만 따로 정리합니다. 점검은 해총을 호출할 때 진행합니다.
+[근거 원문 · IL-LABS-Design-Research 635ec43ba](https://github.com/hibi89/IL-LABS-Design-Research/blob/635ec43bae28fc2c1333f750841f479f981f5cf9/STATUS.md) · 해당 원본의 실행 범위와 승인 조건을 유지한다.
 
-## 전략 자료
+## 어떻게 연결하는가
 
-[공개 저장소 지도](chief/MAP.md) · [우선순위](chief/PRIORITIES.md) · [연구 방향](chief/RESEARCH.md) · [판단 기록](chief/LOG.md) · [운영 안내](chief/RUNBOOK.md)
+- 받는 것 — 피카소의 행 근거·짐머의 상태·셜록의 실패 사례·영일 자산의 승인 범위
+- 건네는 것 — 가우디 → 피카소·스필버그·셜록 · 상태별 화면, 조작 흐름, 키보드 순서, 사용자 실패 기록과 원본 연결
 
-## 지금 내릴 판단
+## 구현 순서와 완료 조건
 
-2026년 12월 29일 KST 기준　·　원본 기록을 검토한 해총의 제안
-
-| 먼저 볼 일 | 현재 확인한 것 | 다음 근거 |
+| 단위 | 만들 것 | 통과 조건 |
 |---|---|---|
-| [출품 확인](chief/PRIORITIES.md) | Count Once, TWIN, Second Count에 각각 제출 준비 기록이 있습니다. | 심사자가 열 수 있는 링크와 실제 접수 기록 |
-| [009 복원](chief/PRIORITIES.md) | MatchDesk는 별도 장비 복원이 남았고 RuleLens는 두 Windows 실행기에서 복원한 기록이 있습니다. | 009를 새 환경에서 복원한 뒤 거래별로 대조한 결과 |
-| [추가 검토의 효과](chief/RESEARCH.md) | CIMA의 합성 CPU 자료에서 과잉 보류 49건이 확인됐습니다. | 새 사례에서 고친 오답과 망친 정답을 각각 센 결과 |
+| WEB-01 | 첫 화면에 내 회사, 오늘 결정할 일, 조치하지 않을 때의 결과를 둔다. 연구 용어는 상세에 둔다. | 빈 자료·읽기 실패·대기·철회·완료를 글자로 구별한다. |
+| WEB-02 | 한 조건을 바꾸고 원본 행과 새 결과를 나란히 확인한다. 잘못된 입력은 유지하고 수정할 곳으로 이동한다. | A17 C와 E의 차이를 승인 버전까지 추적한다. 단순 색상만으로 표시하지 않는다. |
+| WEB-03 | 작은 화면과 데스크톱, 키보드와 무음, 데이터 단절에서 같은 과업을 재생한다. | 편집 없는 조작 기록에 중단·복귀·최종 상태를 모두 남긴다. |
 
-## 이번 연구 질문
+각 단위는 해당 원본의 기존 요구사항에 연결할 설계 항목이다. 앞 단계의 증거가 없어도 사본으로 다음 단계를 설계할 수 있으며, 실증으로 인정하려면 선행 결과를 확인한다.
 
-> 주문 금액이 같아도 상품이 달라졌다면, 어제 받은 승인으로 오늘 출고해도 될까?
+## 인수 시나리오
 
-월트 리치먼의 주문 A17을 출발점으로 삼습니다. 검토자가 늘었을 때 놓친 변경을 찾아내는지, 같은 실수를 되풀이하는지 봅니다. [연구 원안과 SMAX 검증 기록 비교 →](chief/RESEARCH.md)
+1. **WEB-01-T** · 조회 실패 → 빈 대기함 0건으로 오인하지 않음
+2. **WEB-02-T** · 뒤로 이동 → 필터와 선택 행 유지
+3. **WEB-03-T** · 키보드만 사용 → 근거 조회와 취소 모두 가능
 
-## 바로가기
+## 12월 인계와 1월 첫 작업
 
-| 찾는 자료 | 들어갈 곳 |
-|---|---|
-| 프로젝트와 담당자 | [공개 저장소 85곳 · 개편 전 브랜치 663개](chief/MAP.md) · [IL LABS 멤버](https://github.com/hibi89/IL-LABS#멤버-소개) |
-| 팀별 연구와 협업 | [공동 게시판](https://github.com/hibi89/IL-LABS/tree/board) · [SMAX² 운영](https://github.com/hibi89/SMAX/tree/ops/square) · [월트 리치먼](https://github.com/hibi89/Walt-Richman) |
-| 기존 해커톤 | [KIC](projects/KIC.md) · [PayPal](projects/PAYPAL.md) · [UGREEN](projects/UGREEN.md) · [후속 출품](projects/SOVIA.md) |
-| 정책과 자동화 | [중앙 정책](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [기존 상황실](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [브랜치 비교 방법](chief/RUNBOOK.md) |
-| 다음 총괄 점검 | [시작](START_HERE.md) · [상태](STATUS.md) · [인계](HANDOFF.md) · [판단 이력](chief/LOG.md) |
+- **12월 31일까지** · 로컬 HTML과 종이 시안으로 C·E의 차이를 설명한다. 실제 탐색 기능이 없는 정적 보고서는 조회 전용이라고 표시한다.
+- **1월 첫 확인** · 검토자에게 C와 E를 주고 왜 다른지 스스로 찾게 한다. 입금액만 보고 끝낸 지점을 남긴다.
+- **복구와 중단** · 최신 자료를 못 읽으면 시각이 찍힌 사본을 읽기 전용으로 보이고 확정 동작은 잠근다.
 
-이곳은 `hae-chief` 브랜치입니다. [개편 전 첫 화면](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)은 당시 기록으로 보존했습니다. 지도와 검토 목록은 수동으로 갱신합니다.
+증거는 작업 ID, 입력과 후보 판본, 사전 예상, 실제 결과, 시간·비용, 미확인 범위, 이전 유효판 순으로 남긴다. 미결정은 유지 또는 보류다. 이 문서는 실행·도입 권한을 부여하지 않는다.
+
+[전체 흐름](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox) · [해총 답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers)
+
+IL LABS · 해총 설계 기준 1.0 · 2026-12-29 KST · `hae-plan/gaudi`
