@@ -1,0 +1,1128 @@
+{
+  "version": "2.0",
+  "as_of": "2026-12-29 KST",
+  "base": "a5a364b5c1347df95c466a8a494e9d8d58d64b8f",
+  "status": "설계. 검수 보류. 실행 권한 없음.",
+  "units": {
+    "WORK-01": {
+      "path": "roles/poorman.md",
+      "title": "합성 주문 한 판본에 위임 범위 표시",
+      "owner": "창립자",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "WP01",
+        "RESUME-01",
+        "BRIEF-01"
+      ],
+      "next": [
+        "WORK-02",
+        "SQ-01",
+        "BUY-01"
+      ],
+      "home": "창립자 결정은 본부 chief/decisions, 개인 위임은 비공개. Walt-Poorman 노트는 승인 근거로 쓰지 않는다.",
+      "objective": "어떤 일을 맡기고 어떤 결정은 직접 내릴지 한 장에 표시한 위임표와, 언제든 멈출 수 있는 결정함",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/f282b83dbb3b8fa8b5e6f555bf796aa09fd89b5b/README.md"
+    },
+    "WORK-02": {
+      "path": "roles/poorman.md",
+      "title": "결정 한 건이 바꾸는 결과물 비교",
+      "owner": "창립자",
+      "track": "사업 IL LABS",
+      "requires": [
+        "WORK-01"
+      ],
+      "related": [
+        "WP07",
+        "PF-03",
+        "PF-04"
+      ],
+      "next": [
+        "WORK-03"
+      ],
+      "home": "창립자 결정은 본부 chief/decisions, 개인 위임은 비공개. Walt-Poorman 노트는 승인 근거로 쓰지 않는다.",
+      "objective": "어떤 일을 맡기고 어떤 결정은 직접 내릴지 한 장에 표시한 위임표와, 언제든 멈출 수 있는 결정함",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/f282b83dbb3b8fa8b5e6f555bf796aa09fd89b5b/README.md"
+    },
+    "WORK-03": {
+      "path": "roles/poorman.md",
+      "title": "위임 철회와 미회수 사용처 추적",
+      "owner": "창립자",
+      "track": "직장 HAE",
+      "requires": [
+        "WORK-02",
+        "SQ-01"
+      ],
+      "related": [
+        "WP03"
+      ],
+      "next": [
+        "SQ-03"
+      ],
+      "home": "창립자 결정은 본부 chief/decisions, 개인 위임은 비공개. Walt-Poorman 노트는 승인 근거로 쓰지 않는다.",
+      "objective": "어떤 일을 맡기고 어떤 결정은 직접 내릴지 한 장에 표시한 위임표와, 언제든 멈출 수 있는 결정함",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/f282b83dbb3b8fa8b5e6f555bf796aa09fd89b5b/README.md"
+    },
+    "HQ-01": {
+      "path": "roles/chief.md",
+      "title": "건의 원문과 답변의 변경점 연결",
+      "owner": "해총",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "BRIEF-01",
+        "IA-01"
+      ],
+      "next": [
+        "HQ-02"
+      ],
+      "home": "hackathon-command-center-2026 · hae-chief · chief/",
+      "objective": "과제별 필요성·선행 조건·반대 증거·책임자·재검토일을 연결한 포트폴리오와 의사결정 원장",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/b88924fb8f77dec42a572c4eea3ee962542c2af9/README.md"
+    },
+    "HQ-02": {
+      "path": "roles/chief.md",
+      "title": "공통 장애와 중복 비용 구분",
+      "owner": "해총",
+      "track": "사업 IL LABS",
+      "requires": [
+        "HQ-01"
+      ],
+      "related": [
+        "PF-03",
+        "PF-04"
+      ],
+      "next": [
+        "HQ-03"
+      ],
+      "home": "hackathon-command-center-2026 · hae-chief · chief/",
+      "objective": "과제별 필요성·선행 조건·반대 증거·책임자·재검토일을 연결한 포트폴리오와 의사결정 원장",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/b88924fb8f77dec42a572c4eea3ee962542c2af9/README.md"
+    },
+    "HQ-03": {
+      "path": "roles/chief.md",
+      "title": "철회된 기술의 영향과 복구 판단 기록",
+      "owner": "해총",
+      "track": "직장 HAE",
+      "requires": [
+        "HQ-02",
+        "SQ-02"
+      ],
+      "related": [
+        "WP10"
+      ],
+      "next": [],
+      "home": "hackathon-command-center-2026 · hae-chief · chief/",
+      "objective": "과제별 필요성·선행 조건·반대 증거·책임자·재검토일을 연결한 포트폴리오와 의사결정 원장",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/b88924fb8f77dec42a572c4eea3ee962542c2af9/README.md"
+    },
+    "SQ-01": {
+      "path": "roles/zimmer.md",
+      "title": "공유 근거 탐색과 단일 작업 재개",
+      "owner": "한스 짐머",
+      "track": "개인 ICMA",
+      "requires": [
+        "WORK-01"
+      ],
+      "related": [
+        "WP03",
+        "WP06",
+        "RESUME-01",
+        "BUILD-01"
+      ],
+      "next": [
+        "WORK-03",
+        "SQ-02"
+      ],
+      "home": "SMAX · ops/square 및 해당 작업판. 음향은 IL-LABS-VOICE로 분리",
+      "objective": "연구실의 공유 기록, 회사별 업무 실행과 복구를 잇는 SMAX² 운영 환경과 장면별 음성 선택실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/68bfc73a3f621c9aba4737b8d5b465937f70fcdb/README.md"
+    },
+    "SQ-02": {
+      "path": "roles/zimmer.md",
+      "title": "기술 카드에 사용 조건과 출처 연결",
+      "owner": "한스 짐머",
+      "track": "사업 IL LABS",
+      "requires": [
+        "SQ-01"
+      ],
+      "related": [
+        "WP08",
+        "PART-01"
+      ],
+      "next": [
+        "HQ-03",
+        "SQ-03",
+        "BUY-03"
+      ],
+      "home": "SMAX · ops/square 및 해당 작업판. 음향은 IL-LABS-VOICE로 분리",
+      "objective": "연구실의 공유 기록, 회사별 업무 실행과 복구를 잇는 SMAX² 운영 환경과 장면별 음성 선택실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/68bfc73a3f621c9aba4737b8d5b465937f70fcdb/README.md"
+    },
+    "SQ-03": {
+      "path": "roles/zimmer.md",
+      "title": "두 회사의 마감 분리와 음성 대안 확인",
+      "owner": "한스 짐머",
+      "track": "직장 HAE",
+      "requires": [
+        "SQ-02",
+        "WORK-03"
+      ],
+      "related": [
+        "WP07",
+        "PF-02"
+      ],
+      "next": [],
+      "home": "SMAX · ops/square 및 해당 작업판. 음향은 IL-LABS-VOICE로 분리",
+      "objective": "연구실의 공유 기록, 회사별 업무 실행과 복구를 잇는 SMAX² 운영 환경과 장면별 음성 선택실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/68bfc73a3f621c9aba4737b8d5b465937f70fcdb/README.md"
+    },
+    "BUY-01": {
+      "path": "roles/picasso.md",
+      "title": "014 단가표 환산과 009 복구 증거 분리",
+      "owner": "피카소",
+      "track": "사업 IL LABS",
+      "requires": [
+        "WORK-01"
+      ],
+      "related": [
+        "WP04",
+        "BRIEF-01",
+        "BUILD-01",
+        "PF-01",
+        "PF-02"
+      ],
+      "next": [
+        "BUY-02"
+      ],
+      "home": "IL-LABS-PICASSO · products/014-priceflow 및 해당 제품 원본",
+      "objective": "단독 설치할 수 있는 구매·물류 도구와, 요청별 결과가 원본과 왜 달라졌는지 재구성하는 뢴트겐",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/e88c415572331146cad433d1bc5ab271ca1a9671/README.md"
+    },
+    "BUY-02": {
+      "path": "roles/picasso.md",
+      "title": "015 구매 조합과 016 운임 순액 검산",
+      "owner": "피카소",
+      "track": "사업 IL LABS",
+      "requires": [
+        "BUY-01"
+      ],
+      "related": [
+        "PF-04"
+      ],
+      "next": [
+        "BUY-03"
+      ],
+      "home": "IL-LABS-PICASSO · products/014-priceflow 및 해당 제품 원본",
+      "objective": "단독 설치할 수 있는 구매·물류 도구와, 요청별 결과가 원본과 왜 달라졌는지 재구성하는 뢴트겐",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/e88c415572331146cad433d1bc5ab271ca1a9671/README.md"
+    },
+    "BUY-03": {
+      "path": "roles/picasso.md",
+      "title": "요청 한 건에서 보류된 원인 역추적",
+      "owner": "피카소",
+      "track": "사업 IL LABS",
+      "requires": [
+        "BUY-02",
+        "SQ-02"
+      ],
+      "related": [
+        "WP05"
+      ],
+      "next": [],
+      "home": "IL-LABS-PICASSO · products/014-priceflow 및 해당 제품 원본",
+      "objective": "단독 설치할 수 있는 구매·물류 도구와, 요청별 결과가 원본과 왜 달라졌는지 재구성하는 뢴트겐",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/e88c415572331146cad433d1bc5ab271ca1a9671/README.md"
+    },
+    "AX-01": {
+      "path": "roles/von-neumann.md",
+      "title": "정산 행마다 재사용 범위 가르기",
+      "owner": "폰 노이만",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "WP02",
+        "PART-01"
+      ],
+      "next": [
+        "AX-02",
+        "PHY-03"
+      ],
+      "home": "AXI · AXNODE는 AXI의 해당 계약과 패키지",
+      "objective": "작은 PC에서 검증된 처리 절차를 재조합하는 AXI 실행기와 이동 가능한 AXNODE 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/69698598dec6d4c1d89a4eaed3dee3a72cd39804/README.md"
+    },
+    "AX-02": {
+      "path": "roles/von-neumann.md",
+      "title": "주문 변경 지점부터 처리 경로 다시 고르기",
+      "owner": "폰 노이만",
+      "track": "개인 ICMA",
+      "requires": [
+        "AX-01"
+      ],
+      "related": [
+        "WP04",
+        "PHY-03"
+      ],
+      "next": [
+        "AX-03"
+      ],
+      "home": "AXI · AXNODE는 AXI의 해당 계약과 패키지",
+      "objective": "작은 PC에서 검증된 처리 절차를 재조합하는 AXI 실행기와 이동 가능한 AXNODE 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/69698598dec6d4c1d89a4eaed3dee3a72cd39804/README.md"
+    },
+    "AX-03": {
+      "path": "roles/von-neumann.md",
+      "title": "새 폴더에서 AXNODE 복원 비용 재기",
+      "owner": "폰 노이만",
+      "track": "개인 ICMA",
+      "requires": [
+        "AX-02"
+      ],
+      "related": [
+        "WP09"
+      ],
+      "next": [],
+      "home": "AXI · AXNODE는 AXI의 해당 계약과 패키지",
+      "objective": "작은 PC에서 검증된 처리 절차를 재조합하는 AXI 실행기와 이동 가능한 AXNODE 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/69698598dec6d4c1d89a4eaed3dee3a72cd39804/README.md"
+    },
+    "PHY-01": {
+      "path": "roles/feynman.md",
+      "title": "분포와 표본이 처음 갈라지는 입력 찾기",
+      "owner": "리처드 파인만",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "ED-01"
+      ],
+      "next": [
+        "PHY-02"
+      ],
+      "home": "IL-LABS-Physical-Intelligence · QIA07 원본",
+      "objective": "물리 원리에서 추린 CPU 계산 후보와 강한 고전 방식의 교체 가능성을 재현하는 벤치마크",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/afcf1c3a78f7e674c5e19d9877a43b748969615e/README.md"
+    },
+    "PHY-02": {
+      "path": "roles/feynman.md",
+      "title": "초기화부터 판독까지 손익분기점 재기",
+      "owner": "리처드 파인만",
+      "track": "개인 ICMA",
+      "requires": [
+        "PHY-01"
+      ],
+      "related": [
+        "ED-02"
+      ],
+      "next": [
+        "PHY-03"
+      ],
+      "home": "IL-LABS-Physical-Intelligence · QIA07 원본",
+      "objective": "물리 원리에서 추린 CPU 계산 후보와 강한 고전 방식의 교체 가능성을 재현하는 벤치마크",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/afcf1c3a78f7e674c5e19d9877a43b748969615e/README.md"
+    },
+    "PHY-03": {
+      "path": "roles/feynman.md",
+      "title": "AXI 검색 사본에서 후보를 끄고 순위 복원하기",
+      "owner": "리처드 파인만",
+      "track": "개인 ICMA",
+      "requires": [
+        "PHY-02",
+        "AX-01"
+      ],
+      "related": [
+        "AX-02"
+      ],
+      "next": [],
+      "home": "IL-LABS-Physical-Intelligence · QIA07 원본",
+      "objective": "물리 원리에서 추린 CPU 계산 후보와 강한 고전 방식의 교체 가능성을 재현하는 벤치마크",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/afcf1c3a78f7e674c5e19d9877a43b748969615e/README.md"
+    },
+    "DEC-01": {
+      "path": "roles/peter.md",
+      "title": "같은 예산으로 주문 반례 조합 찾기",
+      "owner": "피터 빅셀",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "IA-01"
+      ],
+      "next": [
+        "DEC-02"
+      ],
+      "home": "DECALCO-LOGICAL · experiments/",
+      "objective": "무작위 결합과 논리적 선택을 같은 예산에서 겨루게 하는 실험집과 반례 목록",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a0da7aeadd84f5ce265939277771c18988edc58e/README.md"
+    },
+    "DEC-02": {
+      "path": "roles/peter.md",
+      "title": "조합의 효과를 부품과 순서로 나눠 보기",
+      "owner": "피터 빅셀",
+      "track": "개인 ICMA",
+      "requires": [
+        "DEC-01"
+      ],
+      "related": [
+        "ED-02"
+      ],
+      "next": [
+        "DEC-03"
+      ],
+      "home": "DECALCO-LOGICAL · experiments/",
+      "objective": "무작위 결합과 논리적 선택을 같은 예산에서 겨루게 하는 실험집과 반례 목록",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a0da7aeadd84f5ce265939277771c18988edc58e/README.md"
+    },
+    "DEC-03": {
+      "path": "roles/peter.md",
+      "title": "잘못된 추천에서 최초 가설까지 되짚기",
+      "owner": "피터 빅셀",
+      "track": "개인 ICMA",
+      "requires": [
+        "DEC-02"
+      ],
+      "related": [
+        "IA-03"
+      ],
+      "next": [],
+      "home": "DECALCO-LOGICAL · experiments/",
+      "objective": "무작위 결합과 논리적 선택을 같은 예산에서 겨루게 하는 실험집과 반례 목록",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a0da7aeadd84f5ce265939277771c18988edc58e/README.md"
+    },
+    "ED-01": {
+      "path": "roles/edison.md",
+      "title": "도구의 주장마다 확인할 대조쌍 만들기",
+      "owner": "에디슨",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "PHY-01"
+      ],
+      "next": [
+        "ED-02"
+      ],
+      "home": "test-lab · 실험 원본. 공동 게시판은 선택적 공유 창구",
+      "objective": "새 도구를 넣고 뺐을 때의 순효과를 재현할 수 있는 비교 실험실과 채택 의견서",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a4bd23afcdbd1aeb440323627667d4b962b2d5b2/README.md"
+    },
+    "ED-02": {
+      "path": "roles/edison.md",
+      "title": "검수기를 뺀 뒤에도 남는 효과 세기",
+      "owner": "에디슨",
+      "track": "개인 ICMA",
+      "requires": [
+        "ED-01"
+      ],
+      "related": [
+        "PF-02",
+        "IA-02",
+        "DEC-02",
+        "PHY-02"
+      ],
+      "next": [
+        "ED-03"
+      ],
+      "home": "test-lab · 실험 원본. 공동 게시판은 선택적 공유 창구",
+      "objective": "새 도구를 넣고 뺐을 때의 순효과를 재현할 수 있는 비교 실험실과 채택 의견서",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a4bd23afcdbd1aeb440323627667d4b962b2d5b2/README.md"
+    },
+    "ED-03": {
+      "path": "roles/edison.md",
+      "title": "다른 환경에서 후보 철회까지 재현하기",
+      "owner": "에디슨",
+      "track": "개인 ICMA",
+      "requires": [
+        "ED-02"
+      ],
+      "related": [
+        "WP09"
+      ],
+      "next": [],
+      "home": "test-lab · 실험 원본. 공동 게시판은 선택적 공유 창구",
+      "objective": "새 도구를 넣고 뺐을 때의 순효과를 재현할 수 있는 비교 실험실과 채택 의견서",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a4bd23afcdbd1aeb440323627667d4b962b2d5b2/README.md"
+    },
+    "IA-01": {
+      "path": "roles/richman.md",
+      "title": "검토 횟수와 역할 차이를 따로 비교하기",
+      "owner": "연구자 본인",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "RESUME-01",
+        "DEC-01",
+        "HQ-01"
+      ],
+      "next": [
+        "IA-02"
+      ],
+      "home": "Walt-Richman · 연구 노트. CIMA 실험은 SMAX 해당 연구판",
+      "objective": "질문·가설·반례·검토 중단선을 이어 보는 실험 노트와 협력 방식 선택 기준",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/0dc63c56a2ecbacffddf072e6ae111940538d0c8/README.md"
+    },
+    "IA-02": {
+      "path": "roles/richman.md",
+      "title": "처음부터 맞은 판단과 보호로 막은 오류 구별하기",
+      "owner": "연구자 본인",
+      "track": "개인 ICMA",
+      "requires": [
+        "IA-01"
+      ],
+      "related": [
+        "ED-02"
+      ],
+      "next": [
+        "IA-03"
+      ],
+      "home": "Walt-Richman · 연구 노트. CIMA 실험은 SMAX 해당 연구판",
+      "objective": "질문·가설·반례·검토 중단선을 이어 보는 실험 노트와 협력 방식 선택 기준",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/0dc63c56a2ecbacffddf072e6ae111940538d0c8/README.md"
+    },
+    "IA-03": {
+      "path": "roles/richman.md",
+      "title": "다른 과제에서 팀 선택 규칙 되돌려 보기",
+      "owner": "연구자 본인",
+      "track": "개인 ICMA",
+      "requires": [
+        "IA-02"
+      ],
+      "related": [
+        "DEC-03"
+      ],
+      "next": [],
+      "home": "Walt-Richman · 연구 노트. CIMA 실험은 SMAX 해당 연구판",
+      "objective": "질문·가설·반례·검토 중단선을 이어 보는 실험 노트와 협력 방식 선택 기준",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/0dc63c56a2ecbacffddf072e6ae111940538d0c8/README.md"
+    },
+    "WEB-01": {
+      "path": "roles/gaudi.md",
+      "title": "회사 홈에서 보류 건과 조회 실패 구별하기",
+      "owner": "가우디",
+      "track": "사업 IL LABS",
+      "requires": [],
+      "related": [
+        "WP01",
+        "BUILD-01",
+        "PF-01",
+        "YI-01"
+      ],
+      "next": [
+        "WEB-02"
+      ],
+      "home": "IL-LABS-Design-Research · 설계 연계. 화면 변경은 대상 제품의 허용 경로",
+      "objective": "판단이 멈춘 이유와 다음 행동을 사용자가 직접 확인하고 복구하는 회사 홈과 오프라인 열람 화면",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/783bdc9b3d771662fced8693b6751eca838447c0/README.md"
+    },
+    "WEB-02": {
+      "path": "roles/gaudi.md",
+      "title": "A17의 현재 주문과 승인받은 판본 비교하기",
+      "owner": "가우디",
+      "track": "사업 IL LABS",
+      "requires": [
+        "WEB-01"
+      ],
+      "related": [
+        "WP05"
+      ],
+      "next": [
+        "WEB-03"
+      ],
+      "home": "IL-LABS-Design-Research · 설계 연계. 화면 변경은 대상 제품의 허용 경로",
+      "objective": "판단이 멈춘 이유와 다음 행동을 사용자가 직접 확인하고 복구하는 회사 홈과 오프라인 열람 화면",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/783bdc9b3d771662fced8693b6751eca838447c0/README.md"
+    },
+    "WEB-03": {
+      "path": "roles/gaudi.md",
+      "title": "작은 화면과 키보드에서 중단 후 복귀하기",
+      "owner": "가우디",
+      "track": "직장 HAE",
+      "requires": [
+        "WEB-02"
+      ],
+      "related": [
+        "WP05",
+        "YI-02"
+      ],
+      "next": [],
+      "home": "IL-LABS-Design-Research · 설계 연계. 화면 변경은 대상 제품의 허용 경로",
+      "objective": "판단이 멈춘 이유와 다음 행동을 사용자가 직접 확인하고 복구하는 회사 홈과 오프라인 열람 화면",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/783bdc9b3d771662fced8693b6751eca838447c0/README.md"
+    },
+    "FILM-01": {
+      "path": "roles/spielberg.md",
+      "title": "한 가지 결정으로 C와 E 장면표 짜기",
+      "owner": "스필버그",
+      "track": "사업 IL LABS",
+      "requires": [],
+      "related": [
+        "PF-02"
+      ],
+      "next": [
+        "FILM-02"
+      ],
+      "home": "IL-Reel-Studio · IL-AD-Studio는 관련 제작실. 전담 저장소는 미확인",
+      "objective": "검증된 장면만 골라 어떤 조건이 결과를 바꿨는지 보여 주는 재편집 가능한 시연 제작 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/30f631e53a32d74572da71df03d8d3efa560bec4/README.md"
+    },
+    "FILM-02": {
+      "path": "roles/spielberg.md",
+      "title": "실패와 복구가 이어지는 무음 편집본 만들기",
+      "owner": "스필버그",
+      "track": "사업 IL LABS",
+      "requires": [
+        "FILM-01"
+      ],
+      "related": [
+        "PF-02"
+      ],
+      "next": [
+        "FILM-03"
+      ],
+      "home": "IL-Reel-Studio · IL-AD-Studio는 관련 제작실. 전담 저장소는 미확인",
+      "objective": "검증된 장면만 골라 어떤 조건이 결과를 바꿨는지 보여 주는 재편집 가능한 시연 제작 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/30f631e53a32d74572da71df03d8d3efa560bec4/README.md"
+    },
+    "FILM-03": {
+      "path": "roles/spielberg.md",
+      "title": "영상 승인본과 제출 후보의 차이 찾기",
+      "owner": "스필버그",
+      "track": "사업 IL LABS",
+      "requires": [
+        "FILM-02"
+      ],
+      "related": [
+        "PF-02",
+        "YI-03"
+      ],
+      "next": [],
+      "home": "IL-Reel-Studio · IL-AD-Studio는 관련 제작실. 전담 저장소는 미확인",
+      "objective": "검증된 장면만 골라 어떤 조건이 결과를 바꿨는지 보여 주는 재편집 가능한 시연 제작 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/30f631e53a32d74572da71df03d8d3efa560bec4/README.md"
+    },
+    "YI-01": {
+      "path": "roles/youngil.md",
+      "title": "영일 그림 없이도 읽히는 안내 만들기",
+      "owner": "가우디",
+      "track": "사업 IL LABS",
+      "requires": [],
+      "related": [
+        "WEB-01"
+      ],
+      "next": [
+        "YI-02"
+      ],
+      "home": "IL-LABS · assets/youngil-01.svg 및 허용된 매체",
+      "objective": "소리 없이도 쓰이고 원할 때만 반응하는 IL LABS의 안내 자산과 사용 규격",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/6ba9eaee74d564613d861a97e4ac33d40345e520/README.md"
+    },
+    "YI-02": {
+      "path": "roles/youngil.md",
+      "title": "영일 반응의 중복 재생과 자동 재생 막기",
+      "owner": "가우디",
+      "track": "사업 IL LABS",
+      "requires": [
+        "YI-01"
+      ],
+      "related": [
+        "WEB-03"
+      ],
+      "next": [
+        "YI-03"
+      ],
+      "home": "IL-LABS · assets/youngil-01.svg 및 허용된 매체",
+      "objective": "소리 없이도 쓰이고 원할 때만 반응하는 IL LABS의 안내 자산과 사용 규격",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/6ba9eaee74d564613d861a97e4ac33d40345e520/README.md"
+    },
+    "YI-03": {
+      "path": "roles/youngil.md",
+      "title": "철회한 영일 자산의 사용처 따라가기",
+      "owner": "가우디",
+      "track": "사업 IL LABS",
+      "requires": [
+        "YI-02"
+      ],
+      "related": [
+        "FILM-03"
+      ],
+      "next": [],
+      "home": "IL-LABS · assets/youngil-01.svg 및 허용된 매체",
+      "objective": "소리 없이도 쓰이고 원할 때만 반응하는 IL LABS의 안내 자산과 사용 규격",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/6ba9eaee74d564613d861a97e4ac33d40345e520/README.md"
+    },
+    "EDU-01": {
+      "path": "roles/academy.md",
+      "title": "A17 승인을 종이 한 장으로 추적하기",
+      "owner": "아카데미 교육 담당(실명 미배정)",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "RESUME-01"
+      ],
+      "next": [
+        "EDU-02"
+      ],
+      "home": "IL-LABS-Academy · 교육 원본과 별도 평가 자료",
+      "objective": "초보자가 실제 의사결정을 연습하고 자신의 설계를 반증하는 12단원 120강과 회사 시뮬레이션 실습실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/65b53a333d82a499cccf45b4fcecf193a1b47a5e/README.md"
+    },
+    "EDU-02": {
+      "path": "roles/academy.md",
+      "title": "중복 접수와 모델 중단을 세 경로로 비교하기",
+      "owner": "아카데미 교육 담당(실명 미배정)",
+      "track": "개인 ICMA",
+      "requires": [
+        "EDU-01"
+      ],
+      "related": [
+        "BUILD-01"
+      ],
+      "next": [
+        "EDU-03"
+      ],
+      "home": "IL-LABS-Academy · 교육 원본과 별도 평가 자료",
+      "objective": "초보자가 실제 의사결정을 연습하고 자신의 설계를 반증하는 12단원 120강과 회사 시뮬레이션 실습실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/65b53a333d82a499cccf45b4fcecf193a1b47a5e/README.md"
+    },
+    "EDU-03": {
+      "path": "roles/academy.md",
+      "title": "새 업종에서 정산과 시행일 판단 재현하기",
+      "owner": "아카데미 교육 담당(실명 미배정)",
+      "track": "개인 ICMA",
+      "requires": [
+        "EDU-02"
+      ],
+      "related": [
+        "WP10"
+      ],
+      "next": [],
+      "home": "IL-LABS-Academy · 교육 원본과 별도 평가 자료",
+      "objective": "초보자가 실제 의사결정을 연습하고 자신의 설계를 반증하는 12단원 120강과 회사 시뮬레이션 실습실",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/65b53a333d82a499cccf45b4fcecf193a1b47a5e/README.md"
+    },
+    "QA-01": {
+      "path": "roles/sherlock.md",
+      "title": "독립 평가용 입력 분리와 정답 기준 확정",
+      "owner": "셜록 홈즈",
+      "track": "사업 IL LABS",
+      "requires": [],
+      "related": [
+        "ACCEPT-01",
+        "PF-02"
+      ],
+      "next": [
+        "QA-02",
+        "ACCEPT-01"
+      ],
+      "home": "SMAX · team/sherlock 및 제품별 독립 검증 원본",
+      "objective": "후보 판본별 허용 범위와 반례, 복귀 조건을 담은 독립 인수시험 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/961e14dbb53a13e6ce7a1423beca2c7151a6764e/README.md"
+    },
+    "QA-02": {
+      "path": "roles/sherlock.md",
+      "title": "장애 직전과 복원 후 거래별 대조",
+      "owner": "셜록 홈즈",
+      "track": "사업 IL LABS",
+      "requires": [
+        "QA-01"
+      ],
+      "related": [
+        "WP06",
+        "WP08",
+        "ACCEPT-01"
+      ],
+      "next": [
+        "QA-03"
+      ],
+      "home": "SMAX · team/sherlock 및 제품별 독립 검증 원본",
+      "objective": "후보 판본별 허용 범위와 반례, 복귀 조건을 담은 독립 인수시험 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/961e14dbb53a13e6ce7a1423beca2c7151a6764e/README.md"
+    },
+    "QA-03": {
+      "path": "roles/sherlock.md",
+      "title": "수정판 재시험과 이전 판정 철회",
+      "owner": "셜록 홈즈",
+      "track": "직장 HAE",
+      "requires": [
+        "QA-02"
+      ],
+      "related": [
+        "WP10",
+        "ACCEPT-01"
+      ],
+      "next": [],
+      "home": "SMAX · team/sherlock 및 제품별 독립 검증 원본",
+      "objective": "후보 판본별 허용 범위와 반례, 복귀 조건을 담은 독립 인수시험 묶음",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/961e14dbb53a13e6ce7a1423beca2c7151a6764e/README.md"
+    },
+    "RESUME-01": {
+      "path": "tracks/personal.md",
+      "title": "A17을 다른 날 같은 지점에서 잇기",
+      "owner": "창립자",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "SQ-01",
+        "IA-01",
+        "WORK-01",
+        "EDU-01"
+      ],
+      "next": [],
+      "home": "hae/architecture · hae/ 연습기. 본인 기록은 로컬",
+      "objective": "설계 한 장으로 작업표와 검토 가능한 산출물을 만들고 중단 후 재개한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/OFFLINE.md"
+    },
+    "BRIEF-01": {
+      "path": "tracks/personal.md",
+      "title": "설계 한 장을 작업표로 바꾸기",
+      "owner": "해총",
+      "track": "개인 ICMA",
+      "requires": [],
+      "related": [
+        "WORK-01",
+        "HQ-01",
+        "BUY-01",
+        "WP02"
+      ],
+      "next": [
+        "PART-01",
+        "BUILD-01"
+      ],
+      "home": "hae-chief · chief/STRATEGY_2027_2031.md 설계. 구현 위치는 원본별 확인",
+      "objective": "설계 한 장으로 작업표와 검토 가능한 산출물을 만들고 중단 후 재개한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a5a364b5c1347df95c466a8a494e9d8d58d64b8f/chief/BRIEF_HANDOFF.md"
+    },
+    "PART-01": {
+      "path": "tracks/personal.md",
+      "title": "로컬 부품 세 개의 실제 범위 표시",
+      "owner": "폰 노이만",
+      "track": "개인 ICMA",
+      "requires": [
+        "BRIEF-01"
+      ],
+      "related": [
+        "AX-01",
+        "SQ-02"
+      ],
+      "next": [
+        "BUILD-01"
+      ],
+      "home": "hae-chief · chief/STRATEGY_2027_2031.md 설계. 구현 위치는 원본별 확인",
+      "objective": "설계 한 장으로 작업표와 검토 가능한 산출물을 만들고 중단 후 재개한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a5a364b5c1347df95c466a8a494e9d8d58d64b8f/chief/STRATEGY_2027_2031.md"
+    },
+    "BUILD-01": {
+      "path": "tracks/personal.md",
+      "title": "정해진 설계에서 제출 후보까지 조립",
+      "owner": "한스 짐머",
+      "track": "개인 ICMA",
+      "requires": [
+        "BRIEF-01",
+        "PART-01"
+      ],
+      "related": [
+        "SQ-01",
+        "WEB-01",
+        "BUY-01",
+        "EDU-02"
+      ],
+      "next": [
+        "ACCEPT-01"
+      ],
+      "home": "hae-chief · chief/STRATEGY_2027_2031.md 설계. 구현 위치는 원본별 확인",
+      "objective": "설계 한 장으로 작업표와 검토 가능한 산출물을 만들고 중단 후 재개한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a5a364b5c1347df95c466a8a494e9d8d58d64b8f/chief/STRATEGY_2027_2031.md"
+    },
+    "ACCEPT-01": {
+      "path": "tracks/personal.md",
+      "title": "새 요강 세 개로 제작 경로 판정",
+      "owner": "셜록 홈즈",
+      "track": "개인 ICMA",
+      "requires": [
+        "BUILD-01",
+        "QA-01"
+      ],
+      "related": [
+        "QA-01",
+        "QA-02",
+        "QA-03"
+      ],
+      "next": [],
+      "home": "hae-chief · chief/STRATEGY_2027_2031.md 설계. 구현 위치는 원본별 확인",
+      "objective": "설계 한 장으로 작업표와 검토 가능한 산출물을 만들고 중단 후 재개한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a5a364b5c1347df95c466a8a494e9d8d58d64b8f/chief/STRATEGY_2027_2031.md"
+    },
+    "PF-01": {
+      "path": "tracks/business.md",
+      "title": "한 공급사 네 행의 가격 검토표",
+      "owner": "피카소",
+      "track": "사업 IL LABS",
+      "requires": [],
+      "related": [
+        "BUY-01",
+        "WEB-01"
+      ],
+      "next": [
+        "PF-02"
+      ],
+      "home": "hae/business · business/ 및 IL-LABS-PICASSO의 014 해당 원본",
+      "objective": "담당자가 가격 변경과 보류를 추적한 뒤 다음 파일도 유료로 맡기는지 확인한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/a5a364b5c1347df95c466a8a494e9d8d58d64b8f/chief/sessions/2026-12-29.md#business"
+    },
+    "PF-02": {
+      "path": "tracks/business.md",
+      "title": "시연과 제품 시험을 분리해 구성",
+      "owner": "피카소",
+      "track": "사업 IL LABS",
+      "requires": [
+        "PF-01"
+      ],
+      "related": [
+        "BUY-01",
+        "ED-02",
+        "QA-01",
+        "FILM-01",
+        "FILM-02",
+        "SQ-03",
+        "FILM-03"
+      ],
+      "next": [
+        "PF-03"
+      ],
+      "home": "hae/business · business/ 및 IL-LABS-PICASSO의 014 해당 원본",
+      "objective": "담당자가 가격 변경과 보류를 추적한 뒤 다음 파일도 유료로 맡기는지 확인한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/048c7407eb08ae9c6c022ed90eadcc6b18ba567f/business/PILOT.md"
+    },
+    "PF-03": {
+      "path": "tracks/business.md",
+      "title": "첫 유료 검수의 범위와 원가",
+      "owner": "해총",
+      "track": "사업 IL LABS",
+      "requires": [
+        "PF-02"
+      ],
+      "related": [
+        "WORK-02",
+        "HQ-02"
+      ],
+      "next": [
+        "PF-04"
+      ],
+      "home": "hae/business · business/ 및 IL-LABS-PICASSO의 014 해당 원본",
+      "objective": "담당자가 가격 변경과 보류를 추적한 뒤 다음 파일도 유료로 맡기는지 확인한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/048c7407eb08ae9c6c022ed90eadcc6b18ba567f/business/EXECUTION.md"
+    },
+    "PF-04": {
+      "path": "tracks/business.md",
+      "title": "재구매와 지원 원가로 다음 투자 결정",
+      "owner": "해총",
+      "track": "사업 IL LABS",
+      "requires": [
+        "PF-03"
+      ],
+      "related": [
+        "HQ-02",
+        "WORK-02",
+        "BUY-02"
+      ],
+      "next": [],
+      "home": "hae/business · business/ 및 IL-LABS-PICASSO의 014 해당 원본",
+      "objective": "담당자가 가격 변경과 보류를 추적한 뒤 다음 파일도 유료로 맡기는지 확인한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/048c7407eb08ae9c6c022ed90eadcc6b18ba567f/business/EXECUTION.md"
+    },
+    "WP01": {
+      "path": "tracks/workplace.md",
+      "title": "한 문장에서 목적물과 발송 금지 분리하기",
+      "owner": "해총",
+      "track": "직장 HAE",
+      "requires": [],
+      "related": [
+        "WEB-01",
+        "WORK-01"
+      ],
+      "next": [
+        "WP02"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP02": {
+      "path": "tracks/workplace.md",
+      "title": "열린 행 추출 계획과 미지원 출력 구분하기",
+      "owner": "해총",
+      "track": "직장 HAE",
+      "requires": [
+        "WP01"
+      ],
+      "related": [
+        "AX-01",
+        "BRIEF-01"
+      ],
+      "next": [
+        "WP03"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP03": {
+      "path": "tracks/workplace.md",
+      "title": "사전 확인 뒤 바뀐 자료와 철회된 위임 차단하기",
+      "owner": "미배정(LA 실행 담당)",
+      "track": "직장 HAE",
+      "requires": [
+        "WP02"
+      ],
+      "related": [
+        "WORK-03",
+        "SQ-01"
+      ],
+      "next": [
+        "WP04",
+        "WP08"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP04": {
+      "path": "tracks/workplace.md",
+      "title": "담당과 목표가 빈 행 보존하기",
+      "owner": "미배정(LA 계산 담당)",
+      "track": "직장 HAE",
+      "requires": [
+        "WP03"
+      ],
+      "related": [
+        "AX-02",
+        "BUY-01"
+      ],
+      "next": [
+        "WP05",
+        "WP08"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP05": {
+      "path": "tracks/workplace.md",
+      "title": "한 쪽 보고서와 근거 통합문서 다시 열기",
+      "owner": "피카소",
+      "track": "직장 HAE",
+      "requires": [
+        "WP04"
+      ],
+      "related": [
+        "WEB-02",
+        "BUY-03",
+        "WEB-03"
+      ],
+      "next": [
+        "WP06",
+        "WP09"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP06": {
+      "path": "tracks/workplace.md",
+      "title": "정렬 변경 뒤 중단된 파일 한 번만 확정하기",
+      "owner": "미배정(LA 복구 담당)",
+      "track": "직장 HAE",
+      "requires": [
+        "WP05"
+      ],
+      "related": [
+        "SQ-01",
+        "QA-02"
+      ],
+      "next": [
+        "WP07",
+        "WP09"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP07": {
+      "path": "tracks/workplace.md",
+      "title": "금요일 반복과 쉬는 회차를 달력에 표시하기",
+      "owner": "한스 짐머",
+      "track": "직장 HAE",
+      "requires": [
+        "WP06"
+      ],
+      "related": [
+        "SQ-03",
+        "WORK-02"
+      ],
+      "next": [
+        "WP10"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP08": {
+      "path": "tracks/workplace.md",
+      "title": "두 가상 회사의 같은 접수 번호를 분리해 복원하기",
+      "owner": "미배정(DBVORA 담당)",
+      "track": "직장 HAE",
+      "requires": [
+        "WP03",
+        "WP04"
+      ],
+      "related": [
+        "SQ-02",
+        "QA-02"
+      ],
+      "next": [
+        "WP09"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP09": {
+      "path": "tracks/workplace.md",
+      "title": "새 업종의 미지 요청에 기존 부품 맞춰 보기",
+      "owner": "폰 노이만",
+      "track": "직장 HAE",
+      "requires": [
+        "WP05",
+        "WP06",
+        "WP08"
+      ],
+      "related": [
+        "AX-03",
+        "ED-03"
+      ],
+      "next": [
+        "WP10"
+      ],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    },
+    "WP10": {
+      "path": "tracks/workplace.md",
+      "title": "첫 사용자 관점에서 파일과 복구 근거 대조하기",
+      "owner": "셜록 홈즈",
+      "track": "직장 HAE",
+      "requires": [
+        "WP07",
+        "WP09"
+      ],
+      "related": [
+        "QA-03",
+        "HQ-03",
+        "EDU-03"
+      ],
+      "next": [],
+      "home": "hae/workplace · workplace/BUILD.md 설계 원본. 실제 실행기는 HAE의 LA 별도 작업판",
+      "objective": "한 문장으로 맡긴 결과 파일과 근거를 다시 열고, 금지 동작 없이 정정·복구한다.",
+      "source": "https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md"
+    }
+  }
+}

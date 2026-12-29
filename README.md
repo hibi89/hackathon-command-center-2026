@@ -1,5 +1,9 @@
 # 해총 · IL LABS 전략본부
 
+**2026-12-29 · [통합 최종설계 2.0](chief/blueprint/README.md) · [한 건의 지시 초안](chief/blueprint/direct.md) · [오프라인 작업대 2.0](chief/blueprint/offline-2.0.html)**
+
+멤버별 목표와 세 트랙의 선행·전달·중단 조건을 연결했다. High는 카드 한 장, Medium은 PF-01.1처럼 단계 하나를 선택한다. 실제 상태는 [인계판](chief/NOW.md)에서 다시 확인한다. 아래의 1.0 작업대와 합성 연습기는 그대로 유지한다.
+
 ## 해총방과 모바일에서 이어가기
 
 [**AI왕조실록**](chief/sillok/README.md) · [멤버별 기록 위치](chief/sillok/TEAM.md) · [공개 원본](chief/sillok/public.jsonl) · [해총 판단과 근거 기록 방법](chief/sillok/CONTRACT.md)

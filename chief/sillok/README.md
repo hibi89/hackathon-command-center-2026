@@ -2,6 +2,12 @@
 
 [실록 원본](public.jsonl) · [기록 방법](CONTRACT.md) · [멤버별 기록 위치](TEAM.md) · [해총 인계판](../NOW.md)
 
+## 2026-12-29 · hq-09
+
+**판단**　[통합 설계 2.0](../blueprint/README.md)에서 기존 역할 설계와 세 트랙을 잇고, 한 단계의 지시에도 전체 완료 기준과 중단 조건을 함께 보인다.
+
+**근거**　[역할별 작업](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9)과 [직장 분담안](https://github.com/hibi89/hackathon-command-center-2026/blob/460e754f955d25c8935bd427fa0f79045186ee86/workplace/BUILD.md)이 분리돼 있어 미배정과 미지원 구간, 중복 성과를 구별할 필요가 있다.
+
 ## 2026-12-29 · hq-08
 
 **판단**　멤버는 각자 작업한 저장소에 기록한다. 해총 실록에는 해총의 판단과 근거만 남기고 필요한 때에만 해당 원본을 조회한다.

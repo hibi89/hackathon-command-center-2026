@@ -1,5 +1,9 @@
 # 해총 인계판 · 지금 어디서 이어갈까
 
+[**통합 최종설계 2.0**](blueprint/README.md) · [지시 초안 작성법](blueprint/direct.md) · [오프라인 작업대](blueprint/offline-2.0.html) · [설계 인계 기록](sessions/2026-12-29-blueprint.md)
+
+**지시 초안을 요청받으면**　High는 한 카드, Medium은 한 단계만 읽는다. [개인 RESUME-01.1](blueprint/tracks/personal.md#resume-01) · [사업 PF-01.1](blueprint/tracks/business.md#pf-01) · [직장 WP01.1](blueprint/tracks/workplace.md#wp01)에서 시작한다. 기존 지시와 검수 보류는 유지한다. 설계의 분담안은 실행 배정과 구별한다.
+
 **IL LABS 총괄 해총** · HAE Chief · Humanized Automation Ecosystem  
 [최종 운영 체제](ORGANIZATION.md) · [세 트랙 운영법](THREE_TRACKS.md) · [판단 이력](LOG.md) · [AI왕조실록](sillok/README.md)
 
@@ -14,9 +18,9 @@
 
 모든 멤버는 해총에게 직접 건의한다. 짐머는 SMAX² 운영과 음향을 맡는다. 셜록은 제품을, RUM은 해총의 판단을 독립적으로 검토한다. RUM의 의견은 창립자에게 바로 간다.
 
-이 기록 기준 [건의](inbox/) 4건, [동일명 답변](answers/) 4건, [창립자 결정함](decisions/) 등록 0건이다. 보완·이견과 실제 실행 상태는 별도로 확인한다. 최근 답변은 [변경 취합 제안](answers/20261229-codex-chief-review.md)과 [개인 연구 자율성](answers/20261229-codex-research-autonomy.md)이다. 상시 감시나 자동 답변은 켜지 않았다.
+[본부 67b246ec](https://github.com/hibi89/hackathon-command-center-2026/tree/67b246ec6955e2088743a388b3315411a60e2bcc) 기준 [건의](inbox/) 5건, [동일명 답변](answers/) 4건, [창립자 결정함](decisions/) 등록 0건이다. [피카소의 SMAX² 구매 모듈 건의](inbox/20261229-picasso-smax-purchasing.md)는 미답변이다. 보완·이견과 실제 실행 상태는 별도로 확인한다. 최근 답변은 [변경 취합 제안](answers/20261229-codex-chief-review.md)과 [개인 연구 자율성](answers/20261229-codex-research-autonomy.md)이다. 상시 감시나 자동 답변은 켜지 않았다.
 
-**AI왕조실록**　[현재 기준 hq-08](sillok/README.md)부터 해총의 판단과 근거만 남긴다. 멤버들은 [각자 작업한 저장소](sillok/TEAM.md)에 기록한다. 원문은 필요할 때만 참조한다. 해총 판단의 독립 검수는 [RUM](https://github.com/hibi89/RUM/blob/review/hae-chief/STATUS.md)이 전담한다.
+**AI왕조실록**　[기록 방식 hq-08](sillok/README.md)부터 해총의 판단과 근거만 남긴다. 멤버들은 [각자 작업한 저장소](sillok/TEAM.md)에 기록한다. 원문은 필요할 때만 참조한다. 해총 판단의 독립 검수는 [RUM](https://github.com/hibi89/RUM/blob/review/hae-chief/STATUS.md)이 전담한다.
 
 ## 개인 ICMA · 내 도구로 다시 시작할 수 있는가
 

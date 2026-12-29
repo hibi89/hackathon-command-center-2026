@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 통합 최종설계 2.0
+
+[통합 최종설계 2.0](chief/blueprint/README.md) · [한 건의 지시 초안](chief/blueprint/direct.md) · [오프라인 작업대 2.0](chief/blueprint/offline-2.0.html)
+
+역할 원본 14개와 기존 작업 42개, 개인 5개·사업 4개·직장 10개를 연결했다. 번호 61개, 세부 단계 183개는 설계상 탐색 단위다. [작성·확인 기록](chief/sessions/2026-12-29-blueprint.md)에 범위와 미확인을 남겼다. 제품 인수·배포·실거래·실자료 연결과 RUM 판단은 미실시다. 아래는 과거 상태다.
+
 ## 2026-12-29 KST · 해총 판단과 프로젝트 기록 분리
 
 [해총 실록 hq-08](chief/sillok/README.md) · [멤버별 기록 위치](chief/sillok/TEAM.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/dde7244e0cd640ddeb71a34dc6e2c5bf2d4210be)

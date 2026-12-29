@@ -1,5 +1,15 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 통합 최종설계 2.0 인계
+
+[통합 최종설계 2.0](chief/blueprint/README.md) · [한 건의 지시 초안](chief/blueprint/direct.md) · [오프라인 작업대 2.0](chief/blueprint/offline-2.0.html)
+
+[변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/67b246ec6955e2088743a388b3315411a60e2bcc) · [판단 근거 hq-09](chief/sillok/public.jsonl)
+
+최신 원격과 [인계판](chief/NOW.md)을 먼저 대조한다. 지정한 카드의 선행과 입력, 기대값과 중단 조건을 확인하고 요청된 범위의 초안만 쓴다. 개인 RESUME-01.1, 사업 PF-01.1, 직장 WP01.1이 첫 진입점이다. 트랙을 지정하지 않았다면 기존 조회와 단독 ㄱ 규칙을 보존한다. 실제 작업은 해당 제품 원본과 위임 범위를 따른다. 검수는 별도 재개 전 보류한다.
+
+[피카소의 SMAX² 건의](chief/inbox/20261229-picasso-smax-purchasing.md)는 미결이다. 본 설계로 판매 단위나 담당자를 확정하지 않았다.
+
 ## 2026-12-29 KST · 해총 판단과 프로젝트 기록 분리
 
 [해총 실록 hq-08](chief/sillok/README.md) · [멤버별 기록 위치](chief/sillok/TEAM.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/dde7244e0cd640ddeb71a34dc6e2c5bf2d4210be)
