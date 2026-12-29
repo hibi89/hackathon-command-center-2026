@@ -1,0 +1,13 @@
+{
+ "contract":"smax.square.exchange.v1",
+ "scope":"SYNTHETIC_DESIGN_ONLY",
+ "permissions":[], "execution":"NOT_RUN", "independent":"NOT_RUN", "adoptions":[],
+ "study_id":"hae.practice.version",
+ "source":{"role":"founder","revision":1,"question":"주문 금액이 같아도 승인이 만료될 수 있나?"},
+ "offers":[
+  {"id":"a","role":"peter","uses":"source","idea":"변경 전 상품으로 되돌린다."},
+  {"id":"b","role":"edison","uses":"a","idea":"상품만 비교한 규칙과 버전까지 비교한 규칙을 대조한다."},
+  {"id":"c","role":"sherlock","uses":"b","idea":"다른 주문의 같은 버전 승인을 넣어 본다."}
+ ],
+ "expected":[], "observed":null
+}
