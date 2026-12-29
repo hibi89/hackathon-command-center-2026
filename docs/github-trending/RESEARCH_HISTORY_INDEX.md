@@ -152,3 +152,15 @@
 | https://github.com/n8n-io/n8n | 2026-12-21 | release 페이지 확인, README/LICENSE/commit NOT_RUN |
 
 forma는 sculta 이전명으로 별도 신규 수 제외. 실제 설치·상업권·종속물 미검증. 일간에 이미 등장한 원본이 포함될 수 있음.
+
+## WEEKLY-2026-12-28 — 통합 분석에 처음 인용한 원천
+
+기존 주간 색인과 URL 대조 후 추가. 일간 최초 발견일과 구분한다. meta/astryx는 기존 항목 재사용. 라이선스는 일간 조사 당시 표기이며 종속물·모델·재배포 권리는 별도 확인 필요.
+
+| 원천 | 일간 근거와 용도 |
+|---|---|
+| https://github.com/future-agi/future-agi | 12/27 공식 10위 · 추적 및 평가 · Apache-2.0 |
+| https://github.com/google/or-tools | 12/27 공식 4위 · 제약 최적화 · Apache-2.0 |
+| https://github.com/Abomination81/magic-scraper | 12/26 외부 후보 · 필드 출처와 재개 · MIT |
+| https://huggingface.co/spaces/harness-hub/harness-leaderboard | 12/22 HF Spaces 1위 · 평가 환경 비교 |
+| https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard | 12/23~27 HF Spaces 1위 · 로컬 모델 비교 |
