@@ -320,3 +320,22 @@
 ## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
 
 당시 선정표 전체를 확인할 수 없어 기존 후보와 순위를 보존했다. 신규 ID 없음. [당일 기술 기록](2026-12/DAILY.md).
+
+## 2026-12-29 과거 제안 복구 · PARTIAL
+
+[일간 조사](2026-12/DAILY.md)의 누락 회차에서 확인한 제안가 이력이다. 단위는 만원이고 모두 추정치다. 같은 후보의 재등장은 가격 이력으로만 처리한다. 신규 상품 ID 없음. 고객·기간·권리 근거가 없는 항목은 판매 HOLD.
+
+| 12월 | 당시 제안과 가격 |
+|---|---|
+| 06 | Design System Builder 10, Dynamic Dashboard 20, Local AI Setup 7.5 |
+| 07 | Redis Monitor, Agent Workflow Kit, Local AI Optimizer · 가격 미확인 |
+| 08 | Architecture Visualizer 15, Web Workflow Automator 20, Local AI Memory Optimizer 10 |
+| 09 | System Health Monitor 15, 3D Asset Optimizer 10, Agent Execution Kit 12.5 |
+| 10 | Context Optimizer 10, Business Chatbot Builder 20, Mini Game Studio 15 |
+| 11 | Intelligence Dashboard 20, Desktop UI Studio 15, Personal Agent Setup 15 |
+| 12 | Design System Builder 10, Local File Agent 15, Parametric 3D Studio 20 |
+| 13 | Code Security Audit 15, Architecture Visualizer 12.5, Agent Workflow Setup 20 |
+| 14 | Local LLM Advisor 5, Helpdesk Setup 20, Code Architecture Report 15 |
+| 15 | Video Studio 10, Helpdesk Setup 20, Private Agent 15 |
+| 16 | Workflow Bot 20, Video Studio 10, Browser QA Report 10 |
+| 28 | API 연동 구조 분석 15~40, 문서 데이터 구조화 가격 미확인. 나머지 원문 미확보 |
