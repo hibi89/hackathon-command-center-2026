@@ -351,3 +351,60 @@ Eight new IDs selected from official Dec 24 announcements https://arxiv.org/list
 - ARXIV-IDEA-WEB-AGENT-QA-01 / SVC-14 and SVC-10 adjacent EXTENSION: 2612.39766, 2612.39754; web agencies and authorized app owners; deliver multi-step browser workflow trace, persistence/permission checks and independent acceptance report; KRW 120k–350k / 2–5 days / medium-high. Functional behavior and policy, not screenshot similarity only.
 - ARXIV-RD-HARNESS-01 internal research only: 2612.39690, 2612.39739; persistent context budget, handoff, deterministic bounded skills; SVC-11/12/13 adjacent. No new customer problem or candidate ID.
 - All 19 ranked SKU packages compared against data/kmong_service_catalog_20261113.json blob 93da57450d009039591fdd656fdf2477ab650384 and existing product ledger; dated strategy only, not current live listing evidence. No new SKU or candidate ID. Prices/lead times unvalidated estimates. Authorized local/synthetic data only, original preservation, no secrets, independent acceptance, separate LICENSE/NOTICE/dependency/model/data/reference asset rights; no source reuse until rights cleared. NOT_BUILT / RELEASE HOLD.
+
+
+## ARXIV-2026-12-29
+
+run_id: ARXIV-2026-12-29-1130-KST
+
+Start HEAD eb47f98c95a96e841978d9e28bac2002825e2a1e. README/RUNBOOK and complete original ledgers fetched. Previous 12/25 section and run_id present in all three ledgers; 76 unique index rows; all five 12/04 recovery IDs already present, no reinsertion. Rechecked primary abstract and HTML v1 for 2612.02506 (11/30; 172/400 solved merge-ready), 2612.03914 (12/02; 2175 evaluations, scheduled vs complete-case distinction) and 2612.02524 (12/01; failure-specific effect-aware reductions). Official abs and HTML attempts for 2612.04234 and 2612.03740 failed this run; prior evidence retained, direct primary recheck PENDING for both. No missing stored ID. No independent reproduction.
+
+Focused selection of seven previously unindexed papers from official arXiv listings dated 2026-12-25, as displayed on 2026-12-29 KST: https://arxiv.org/list/cs.AI/new ; https://arxiv.org/list/cs.SE/new ; https://arxiv.org/list/cs.DB/new ; https://arxiv.org/list/cs.CL/new . Later announcement not confirmed; not exhaustive. Individual abstract and HTML accessed; selected evidence, not a full-paper audit. First ledger discovery 2026-12-29. All v1 dates UTC as shown on abs, two older works newly listed in December. TOP5 ranked by independent oracle, harness adaptation, local memory, safety and bug triage utility. CPU-first Windows/Python 3.11/GTX1050Ti 4GB/16GB estimates for first five total 44–88h, based on fixture creation, checker, negative tests and replay; product integration, independent audits and real environments excluded. Existing project mapping from catalog/design intent and previous ledger only, not audited current source or implementation. KIC/PayPal/UGREEN no verified direct application. No model calls, deployments or installations.
+
+### Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles
+- https://arxiv.org/abs/2612.40337 — official listing 2026-12-25; v1 2026-12-24 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.40337v1
+- Author evidence/limits: Defects4J: 501 methods across 336 bugs; 42 sound-and-complete specifications vs 6 and 14 for two baselines (Table 3). Soundness here means detecting at least one known bug-triggering test; completeness means accepting every supplied passing test. Not proof of full program correctness. PLDI publication June 2026; newly listed on arXiv Dec 25. Authors use GPT-4.1-mini and Ubuntu/64 cores/128GB artifact environment, not our PC.
+- Proposed application: REA_WEB/REA_APP/FFAX/HAE and AXI quality engine: 8–16h independent Python DSL for predicates, pre/postconditions, units and state transitions; freeze spec before candidate, separate oracle, mutation tests and ambiguous-spec abstention. No paid API, Docker or training. Expected fewer spec-derived false passes, unmeasured.
+- Code/rights: https://github.com/prosyslab/expecto-artifact README and MIT LICENSE original fetched via GitHub; blobs 32f3cf08aafeb6938417aaf97e946430b987086b and 8e0998dcccfb558791e275c7aa8b219d3e95bb55. NOTICE and full dependency/model/data rights unverified; artifact requires API key; reuse HOLD.
+
+### RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+- https://arxiv.org/abs/2612.41368 — official listing 2026-12-25; v1 2026-12-24 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.41368v1
+- Author evidence/limits: Fixed runtime and five modules (prompt, plan, tool, memory, compact); ReAct gains +6.33pp AutomationBench, +5.51pp MCPMark Verified, +4.79pp SkillsBench; Codex average +4.48pp. Training pool coverage 52.4%→79.5%, median successful trajectory turns 40→24; evolution and failed retries must count in end-to-end cost. 27B fine-tuning and sandbox scale not transferable to 4GB GPU; gains not proven for AXI/Qwen3-4B.
+- Proposed application: MLA/EAI/AXI and SWU: 12–24h offline versioned module variants, immutable runtime/approval, one variable per trial, held-out oracle and rollback, fixed budget with failed attempts counted. Compare local baseline with prompt/plan/memory variants, no autonomous alteration of authority or production.
+- Code/rights: Author-linked public source URL unverified; README/LICENSE/NOTICE/dependencies/model/data rights unverified. Paper CC BY 4.0 not software permission.
+
+### HandyMem: A Live Conversational Memory System for Edge Devices
+- https://arxiv.org/abs/2612.39825 — official listing 2026-12-25; v1 2026-12-23 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.39825v1
+- Author evidence/limits: Stores turns and resolves dates without LLM writes; cross-encoder reranking and one 1.7B reader call. Authors report outperforming at least 9/11 local configurations; median ingest 13ms OnePlus, 21ms Pi, 8ms idle iPhone; estimated 2.4J/session on OnePlus. Full-evidence small-reader setting; reranker latency, judge and language transfer limitations; no Windows reproduction.
+- Proposed application: MLA/EAI/AXI: 6–12h Python/SQLite FTS5 timestamped append-only memory and relative-date parser; baseline exact-ID retrieval, test correction/deletion/ACL and Korean dates, measure RAM/p95/answer correctness. No mandatory cross-encoder until measured; expected reduced write calls.
+- Code/rights: Author GitHub URL, README/LICENSE/NOTICE/dependencies unverified.
+
+### DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses
+- https://arxiv.org/abs/2612.39844 — official listing 2026-12-25; v1 2026-12-23 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.39844v1
+- Author evidence/limits: 50 synthetic scenarios, 10 harnesses, 2 fixed models, 10,000 runs; agreement on 9,974 determinate outcomes with manual labels. Observed scope violations 0.2–13.8% (Flash) and 5.8–17.0% (Luna); not a universal model failure rate. Container/syscall observability and scenario boundaries limit transfer.
+- Proposed application: HAE/SOVIA/EAI: 8–16h disposable local directory and simulated tool effects; compare allowed manifest vs actual hashes/state, negative authorization tests and blocked-vs-executed distinction, preserve originals, no real system action. Expected scope drift detection, unmeasured.
+- Code/rights: Author GitHub URL, README/LICENSE/NOTICE/dependencies unverified; references to evaluated tools are not study source.
+
+### Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS
+- https://arxiv.org/abs/2612.40654 — official listing 2026-12-25; v1 2026-12-24 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.40654v1
+- Author evidence/limits: 47 observational runs, 679 candidates, 372 confirmed defects, 166 filed High/Critical; 97/97 locally executable filed defects reproduced, 69 distributed defects validated differently. No controlled matched single-agent baseline; proprietary SQL Server source/telemetry not public. HTML title Regression Scout.
+- Proposed application: DBVORA/DATA2WEB/HAE: 10–20h synthetic SQLite event/incident fixtures, candidate→repro→dedup→severity state machine; severity requires replayable impact evidence; separate grader, no live DB access, no claims of production severity from mocks. Expected fewer duplicate/unproven findings.
+- Code/rights: Complete system not public per paper §8; author GitHub URL and README/LICENSE/NOTICE/dependencies unverified.
+
+### Operational Environment Boundary Testing for Infrastructure as Code
+- https://arxiv.org/abs/2612.40155 — official listing 2026-12-25; v1 2026-12-24 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.40155v1
+- Author evidence/limits: EnvScout: passing/failing configurations differing in one field; 13 Ansible playbooks, budget 100 executions per run. Fewer average executions to first boundary than five search baselines; reordered first 300 combinatorial cases yielded boundaries on 4/13 playbooks. Container experiments, not universal deployment guarantee.
+- Proposed application: FFAX/REA_WEB/HAE: offline configuration matrices varying one setting (locale, permissions or path) with mock effects; no IaC deployment, actual environment validation separate.
+- Code/rights: Author GitHub URL/README/LICENSE/NOTICE/dependencies unverified.
+
+### AutoPrepAI: Explainable Multi-Agent Data Preprocessing
+- https://arxiv.org/abs/2612.39776 — official listing 2026-12-25; v1 2026-06-08 UTC; first discovery 2026-12-29. HTML https://arxiv.org/html/2612.39776v1
+- Author evidence/limits: Reported semantic near-duplicate recall 83.3% vs 4.3% exact matching, multi-column 86.0%; 32 practitioner survey. Two UCI datasets, dataset-dependent gains, false-merge cost and local performance unverified. Older June submission newly announced Dec 25.
+- Proposed application: PREP/SMAX²/DATA2WEB/DBVORA/candle_scraper: synthetic dedup preview with no destructive writes, seeded near duplicates and hard negatives, separate precision/recall and reversibility checks.
+- Code/rights: Author GitHub URL/README/LICENSE/NOTICE/dependencies/data rights unverified.
+
+### Product review
+- ARXIV-IDEA-REQ-QA-01 / SVC-07 EXTENSION: 2612.40337, 2612.39844, 2612.40155; outsourcing clients/small teams; standalone executable acceptance contract, mutation and action-effect report with paired configuration fixtures; KRW 120k–350k / 2–5 days / medium-high. Independent oracle and false-pass detection, original unchanged.
+- ARXIV-IDEA-SQL-MEM-01 / SVC-08 and SVC-01/02 adjacent EXTENSION: 2612.40654, 2612.39776; DB operators/data preparation clients; standalone read-only evidence triage, near-duplicate preview, synthetic regression and recovery report; KRW 120k–350k / 2–5 days / medium-high. No production severity claim from synthetic tests.
+- ARXIV-RD-HARNESS-01 and ARXIV-RD-TREEMEM-01 internal research: 2612.41368, 2612.39825; local AI operators; hypothetical independent fixed-budget harness/memory benchmark and recall/recovery report; KRW 100k–300k / 2–5 days / medium-high; SVC-06/11/12/13 adjacent; no new SKU or candidate ID.
+- All 19 ranked services and packages in data/kmong_service_catalog_20261113.json (blob 93da57450d009039591fdd656fdf2477ab650384) and prior idea ledger compared. Dated catalog not current listing evidence. No new customer problem IDs. Estimates only; customer-authorized local inputs or synthetic data, originals preserved, no secrets, independent acceptance, separate commercial LICENSE/NOTICE/dependency/model/data rights review. NOT_BUILT / RELEASE HOLD.
