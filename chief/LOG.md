@@ -2,6 +2,16 @@
 
 [전략본부](../README.md) · [연구 방향](RESEARCH.md) · [원래 해커톤 상황실](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)
 
+## 2026년 12월 29일 · 1월 운영 기준을 모델 없이도 유지한다
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+- **결정** · 공식 명단 12개와 연구·교육 2개를 `hae-plan/*`로 나누고, `hae/architecture`에서 전체 흐름과 공개 연습기를 관리한다. 현재 브랜치는 건의·답변·결정의 원본이다.
+- **이유** · 한 도구의 이용 가능 여부 때문에 질문과 시험 기준이 사라지지 않도록 한다. 로컬 확인·검증·복구부터 확보하고 새 기능 통합은 별도 인수 뒤 진행한다.
+- **짐머의 두 건** · [질문·가설의 출처](answers/20261229-zimmer-cima-question.md)는 구분한다. [팀 구성 규칙](answers/20261229-zimmer-cima-team-policy.md)은 L6 심화 연구로 둔다. CIMA 실행 순서와 제품 권한은 유지한다.
+- **반대 위험** · 여러 브랜치와 오프라인 사본이 달라질 수 있다. 판본 대조가 끝나기 전 기존 고정판을 유지한다. 실제 PC에서 이어받지 못하면 텍스트 양식으로 돌아가고 원인을 기록한다.
+- **복귀** · 개편 전 전략본부 [41b997fa0](https://github.com/hibi89/hackathon-command-center-2026/tree/41b997fa0630f975ff55377026a478f95efcd3e1)를 보존한다. 원격 브랜치 삭제·강제 갱신 없이 필요한 파일만 비교한다.
+
 ## 2026년 12월 29일 · 이름은 해총 그대로
 
 ‘해커톤 총괄’을 줄여 해총이라고 불렀다. IL LABS라는 이름이 생기기 전부터 쓰던 이름이다. 지금은 **HAE Chief**로서 인간 중심 자동화 생태계(Humanized Automation Ecosystem) 전체를 살핀다. [해총이 들어간 판본](https://github.com/hibi89/IL-LABS/blob/e435c8ba0325f795643ac94ce7ce86d0c6187381/README.md)을 기록한다.
