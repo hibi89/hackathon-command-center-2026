@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 해총방과 모바일에서 이어가기
+
+[해총 인계판](chief/NOW.md) · [투트랙 운영법](chief/TWO_TRACKS.md) · [첫 확인 기록](chief/sessions/2026-12-29.md)
+
+개인 ICMA와 IL LABS 사업의 다음 행동은 인계판에서 확인합니다. 새 방에는 인계판 첫 문장을 복사하고, 이어지는 대화에서는 **오늘 운영**이라고 말합니다. 아래의 과거 일정은 기록 당시 기준입니다.
+
+> 해총아, https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md 를 최신 원격 기준으로 읽고 오늘 운영. 개인·사업 각각 지난 근거와 다음 한 건, 내가 결정할 것만 짧게 알려줘.
+
 ## 1월을 준비하는 첫 화면
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)

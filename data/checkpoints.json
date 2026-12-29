@@ -2,6 +2,7 @@
   "as_of_date_kst": "2026-10-25",
   "owner": "hibi89",
   "meta": {
+    "hae_chief": {"branch":"hae-chief","scope":"IL LABS two-track coordination","entry":"chief/NOW.md","guide":"chief/TWO_TRACKS.md","personal":"chief/STRATEGY_2027_2031.md","business_branch":"hae/business","architecture_branch":"hae/architecture","introduced_kst":"2026-12-29","auto_sync":false},
     "repository": "hibi89/hackathon-command-center-2026",
     "repository_state": "created_public_initial_docs_uploaded",
     "default_branch": "main",

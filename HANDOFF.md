@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 모바일과 Codex 해총방 인계
+
+[해총 인계판](chief/NOW.md) · [투트랙 운영법](chief/TWO_TRACKS.md) · [첫 확인 기록](chief/sessions/2026-12-29.md)
+
+분리 기준 [614423847](https://github.com/hibi89/hackathon-command-center-2026/tree/6144238478d89186ea403da67a7a3042559eb2cf). 최신 `hae-chief`에서 개인·사업의 마지막 근거와 다음 한 건을 각각 확인한다. 새 채팅은 [인계판](chief/NOW.md)의 문장으로 시작한다. 날짜나 대화방이 바뀌어도 이미 확인한 근거는 유지한다. 원격을 읽지 못하면 인계판 사본의 날짜와 미확인 범위를 명시한다. 두 기기가 같은 브랜치에 동시에 쓰지 않는다.
+
+개인과 사업의 실질적 변화는 인계판에 이어 적는다. 기술 실행은 해당 원본과 장비에서 확인하고 개인·고객 원본은 옮기지 않는다. 단독 ㄱ의 기존 중앙 원장 자동화 임무, 팀별 업무·승인, 제품 상태, 실제 운영 환경은 유지한다.
+
 ## 2026-12-29 KST · 개인 연구와 IL LABS 사업 분리
 
 기준은 [분리 전 해총](https://github.com/hibi89/hackathon-command-center-2026/tree/f16c0b7b617f4002dc6a6b99d7964b91f90a4d8d)과 [사업 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/048c7407eb08ae9c6c022ed90eadcc6b18ba567f)이다. 다음 사업 검토에서는 [첫 유료 시험](https://github.com/hibi89/hackathon-command-center-2026/blob/hae/business/business/PILOT.md)의 합성 가격표와 보류 사유를 먼저 대조한다. 단기 주문 대조 수주와 014의 재구매를 구분한다. 가격·게시·연락은 창립자 판단을 거친다. 기술 과제는 [기존 연구 8단계](chief/STRATEGY_2027_2031.md)를 따른다. 기존 임무, 원본과 배포 상태는 그대로 유지한다.
