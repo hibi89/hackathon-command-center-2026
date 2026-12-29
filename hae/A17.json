@@ -1,0 +1,17 @@
+{
+  "schema": "hae.practice.v1",
+  "study_id": "A17",
+  "revision": "r1",
+  "synthetic": true,
+  "expires_utc": "2028-01-01T00:00:00Z",
+  "cases": [
+    {"id":"A","order":"A17","sku":"P01","version":1,"paid":30000,"approval":null,"expected":"DUP"},
+    {"id":"B","order":"A17","sku":"P02","version":2,"paid":30000,"approval":null,"expected":"HOLD"},
+    {"id":"C","order":"A17","sku":"P02","version":2,"paid":30000,"approval":{"order":"A17","sku":"P02","version":2,"active":true},"expected":"REVIEW"},
+    {"id":"D","order":"A17","sku":"P03","version":3,"paid":30000,"approval":{"order":"A17","sku":"P02","version":2,"active":true},"expected":"HOLD"},
+    {"id":"E","order":"A17","sku":"P02","version":4,"paid":30000,"approval":{"order":"A17","sku":"P02","version":2,"active":true},"expected":"HOLD"},
+    {"id":"F","order":"A17","sku":"P02","version":2,"paid":30000,"approval":{"order":"A18","sku":"P02","version":2,"active":true},"expected":"HOLD"},
+    {"id":"G","order":"A17","sku":"P02","version":2,"paid":30000,"approval":{"order":"A17","sku":"P02","version":2,"active":false},"expected":"HOLD"},
+    {"id":"H","order":"A17","sku":"P02","version":2,"paid":29000,"approval":{"order":"A17","sku":"P02","version":2,"active":true},"expected":"HOLD"}
+  ]
+}
