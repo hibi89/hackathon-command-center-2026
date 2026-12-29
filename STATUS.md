@@ -1,5 +1,9 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 개인 연구와 IL LABS 사업 분리
+
+[사업 로드맵](https://github.com/hibi89/hackathon-command-center-2026/tree/048c7407eb08ae9c6c022ed90eadcc6b18ba567f)에 고객·대체재, 유료 시험, 90일 실행, 제품화와 유통 기준을 기록했다. [기존 8단계](chief/STRATEGY_2027_2031.md)는 개인 역량과 기술 연구로 분리했다. 014의 유료 시험·재구매와 고객 절감 시간은 미확인이다. 신규 게시·연락·출시·운영 변경은 하지 않았다. 기술 연습기 상태와 사업 지표는 별도로 관리한다.
+
 ## 2026-12-29 KST · 통합 설계와 공개 연습기
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
