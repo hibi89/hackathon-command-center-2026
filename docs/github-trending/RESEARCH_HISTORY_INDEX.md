@@ -522,3 +522,9 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 ## DAILY-2026-12-28 · PARTIAL · RECOVERED_FROM_CHAT
 
 공식 순위 및 URL 연결 미확정. 이름만으로 기존 저장소와 합치지 않는다. 신규 고유 저장소 집계 0건. [복구 메모](2026-12/DAILY.md).
+
+## 2026-12-29 과거 일간 대조 · PARTIAL
+
+12/06~16의 이름만 남은 외부 관측은 [날짜별 기록](2026-12/DAILY.md)을 참조한다. 소유자를 추정해 새 저장소로 집계하지 않는다.
+
+12/28 SrcLog 주간 추정 8개 중 기존 원장과 경로가 일치하는 7개는 중복 추가하지 않았다. https://github.com/serverless-stack/blood 는 당시 외부 표기이며 기존 anomalyco/blood와 동일한지 미확인이다. 독립 신규 건수에서 제외한다. 원본·라이선스·실행 미검증.
