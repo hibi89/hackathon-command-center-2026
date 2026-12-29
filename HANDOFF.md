@@ -1,3 +1,22 @@
+# 새 대화에서 이어갈 곳 · 2026-12-29 KST
+
+**개인 PC 범용 자동화 · hae/workplace**　[시작](README.md) · [자연어 사례](workplace/DAILY.md) · [LA 계약](workplace/CONTRACT.md) · [개발 순서](workplace/BUILD.md)
+
+## 모바일과 Codex에서 복사할 한 문장
+
+> 해총아, https://github.com/hibi89/hackathon-command-center-2026/tree/hae/workplace 최신 HEAD의 README와 HANDOFF 상단을 읽어. 한 사람이 개인 PC에서 자연어로 최종 목적물만 말하면 HAE가 목표를 정리하고 AI가 LA CLI로 흐름을 조립해 결과물까지 만드는 설계야. 현재 설계와 미구현 범위만 알려줘. 검수는 별도 요청 전까지 보류해.
+
+현재 지시는 설계 기록까지다. **개인 한 명이 자기 PC에서 자연어로 최종 목표를 맡긴다.** 사용자에게 업무 순서, 도구 선택, 노드 연결이나 매회 진행 명령을 요구하지 않는다. AI가 LA 기능을 조회해 실행 계획을 조립하고 LA가 허용된 일을 수행한다. 결과물 자체의 품질과 재개 지점까지 관리한다.
+
+- 설계 원본은 이 브랜치다. 일반 해총 투트랙 운영의 최신 위치는 [본부 인계판](https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md)이다. 아래에 보존한 본부 기록은 분기 당시 자료다.
+- [HAE 정본](https://github.com/hibi89/HAE/blob/d7e50d11a17328f45c6626a285378cbd0d1b0aab/docs/ECOSYSTEM_CANONICAL.md)과 [LA 전용 브랜치](https://github.com/hibi89/HAE/blob/0d9f9dbdab1087c109f0da4719bebe98aaa80734/packages/lightning-azent/README.md)의 역할을 구분한다. 현재 LA는 합성 실행 전용이다. 실제 업무 사용은 미확인이다.
+- 다음 구현 후보는 WP01~WP02다. 사용자 지시로 개발을 시작하는 경우에만 해당 저장소의 최신 HEAD, AGENTS, HANDOFF, STATUS, 요구사항, 실제 지원 기능부터 다시 읽는다.
+- 귀가 후 검수는 별도 요청을 기다린다. 본부 건의 처리와 RUM, 기존 업무 자동화는 이번 설계 브랜치에서 실행하지 않는다. 제품 원본·개인 PC·권한·서비스는 변경하지 않았다.
+
+## 분기 시점의 본부 기록
+
+---
+
 # IL LABS 총괄 · 해총
 
 ## 2026-12-29 KST · 모바일과 Codex 해총방 인계

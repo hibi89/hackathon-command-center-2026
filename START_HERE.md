@@ -1,3 +1,11 @@
+# 개인 PC용 범용 자동화
+
+**개인 PC 범용 자동화 · hae/workplace**　[시작](README.md) · [자연어 사례](workplace/DAILY.md) · [LA 계약](workplace/CONTRACT.md) · [개발 순서](workplace/BUILD.md)
+
+[이 브랜치 인계](HANDOFF.md)와 [상태](STATUS.md) 첫 단락부터 본다. 아래의 이전 본부 기록과 구분한다.
+
+---
+
 # IL LABS 총괄 · 해총
 
 ## 해총방과 모바일에서 이어가기

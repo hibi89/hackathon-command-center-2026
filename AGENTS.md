@@ -1,3 +1,11 @@
+## hae/workplace 브랜치에 한정한 안내
+
+**개인 PC 범용 자동화 · hae/workplace**　[시작](README.md) · [자연어 사례](workplace/DAILY.md) · [LA 계약](workplace/CONTRACT.md) · [개발 순서](workplace/BUILD.md)
+
+사용자 한 명의 자연어 목표를 실제 목적물로 바꾸는 설계 브랜치다. 이 브랜치에서는 [인계문](HANDOFF.md) 상단을 먼저 참고한다. 일반 총괄 임무는 최신 원격 hae-chief를 사용한다. 사용자의 최신 지시가 없는 한 이 설계만으로 제품 실행·검수·실자료 입력·상주 등록·원본 변경을 시작하지 않는다. 공개 자료는 합성 예시만 사용한다.
+
+---
+
 ## 해총방 · hae-chief 전용 시작 규칙
 
 이 브랜치의 IL LABS 총괄은 해총(HAE Chief)이다. 모바일과 Codex에서 공통으로 [인계판](chief/NOW.md)과 [운영법](chief/TWO_TRACKS.md)을 쓴다. 이 절은 총괄의 투트랙 업무에 적용한다. 대회·제품 고유 임무는 해당 원본과 사용자의 현재 지시를 따른다.

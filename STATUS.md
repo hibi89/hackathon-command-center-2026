@@ -1,3 +1,16 @@
+# 개인 PC 목표 수행 설계 · 2026-12-29 KST
+
+**개인 PC 범용 자동화 · hae/workplace**　[시작](README.md) · [자연어 사례](workplace/DAILY.md) · [LA 계약](workplace/CONTRACT.md) · [개발 순서](workplace/BUILD.md)
+
+- 본부 기준 [b0b0e5048](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb) · 공통 정책 기준 [35e3b9505](https://github.com/hibi89/hackathon-command-center-2026/tree/35e3b9505c86d0105bf92fed5d3dc4215a93ee5b)
+- HAE 원형 d7e50d11a17328f45c6626a285378cbd0d1b0aab · LA 0d9f9dbdab1087c109f0da4719bebe98aaa80734
+- 설계에 자연어 목표, 단계별 CLI 조립, 실제 산출물 판정, 부분 수정·재개, 반복 실행과 5개 직무 시나리오를 담았다.
+- 구현·실제 LA 실행·현장 적용·독립 검수·RUM 검수·배포 모두 이번 작업에서 NOT_RUN. 공식 구현률·인수율 UNASSESSED. 사용자 요청으로 검수는 귀가 후 별도 시점에 맡긴다.
+
+## 이전 본부 상태 기록
+
+---
+
 # IL LABS 총괄 · 해총
 
 ## 2026-12-29 KST · 투트랙 운영 시작
