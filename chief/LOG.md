@@ -2,6 +2,10 @@
 
 [전략본부](../README.md) · [연구 방향](RESEARCH.md) · [원래 해커톤 상황실](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)
 
+## 2026년 12월 29일 · 개인 연구와 사업의 판단 기준을 나눈다
+
+기존 [설계 독립 8단계](STRATEGY_2027_2031.md)는 개인의 기술 연구 계획으로 분류했다. 연구에서는 새 문제의 독립 재현과 기각된 가설도 남긴다. [사업 기준판](https://github.com/hibi89/hackathon-command-center-2026/tree/048c7407eb08ae9c6c022ed90eadcc6b18ba567f)은 고객의 다음 실제 결제와 납품에 들어간 전체 비용을 확인한다. 첫 상품 가설은 014 가격표 검수다. 재구매와 수익성이 약하면 개발 투자를 재검토한다. 개인 기록과 가격 실험표는 공개하지 않는다.
+
 ## 2026년 12월 29일 · 1월 운영 기준을 모델 없이도 유지한다
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
