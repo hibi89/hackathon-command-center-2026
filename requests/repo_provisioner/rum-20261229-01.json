@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "rum-20261229-01",
+  "owner": "hibi89",
+  "names": [
+    "RUM"
+  ],
+  "project": "RUM | 해총의 의사결정과 근거를 독립적으로 검수하고 기록하는 공간",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
