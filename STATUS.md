@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 통합 설계와 공개 연습기
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+멤버 12개와 트랙 2개의 설계 본문을 각 브랜치에서 확인했다. 42개 단위는 구현 목표다. Python 연습기 자체 시험은 Linux 3.12·3.13 각 11건 통과. Windows 3.11·브라우저 상호작용·실제품 연동·운영 승인은 미확인이다. [짐머 답변 1](chief/answers/20261229-zimmer-cima-question.md) · [답변 2](chief/answers/20261229-zimmer-cima-team-policy.md)
+
 [전략본부](README.md) · [팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
 
 2026-12-29 KST · `hae-chief` · 분기 기준 `63c22334c6e1370ff495f55121ae59fa105208ce`
