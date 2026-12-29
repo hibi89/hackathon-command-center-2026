@@ -344,3 +344,19 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.0.2 iPhone 검은 건물 렌더 결함 회귀 | 모바일 합성 자산 비교 | README·LICENSE 일부·HEAD 확인; 제품 코드/Windows/비용 NOT_RUN |
 
 8행 연구 제안; KIC·PayPal·UGREEN·candle_scraper NO_CHANGE. 제품 직접 비교·실행·비용 NOT_RUN/UNMEASURED.
+
+
+## 2026-12-29
+
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·LA·AXI | https://github.com/lymvista/DeskDive | 합성 데스크톱 화면 관찰·중단·확인 경계 | 비교시험 설계; 비서명 실행 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·ORBIT | https://github.com/lymvista/DeskDive | 화면 실행 전후 확인·실패 폐쇄 및 사용자 개입 | 비교시험 설계; 권한 변경 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| IL LABS MOTION·AXI | https://github.com/dkaraush/tinyasr | CPU 음성인식·자막·타임스탬프 | Whisper 대조; GPL 재배포 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/fournarin/claymation | 권리 보유 장면의 코드 기반 애니메이션·웹 hero | 비교시험 설계 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| MLA·EAI·IAE_dev·AXI | https://github.com/colbymchenry/codegraph | 변경 영향·caller/callee 컨텍스트 선택 | 읽기 전용 대조; 훅 변경 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| DBVORA·SOVIA | https://github.com/opendatalab/MinerU | 4.5.6 그림/표·캡션 연결 및 bbox 회귀 | 스키마 호환·권리 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.1.3 프레임 숫자 정렬·PowerShell 5.1 인코딩 회귀 | 합성 입력 비교 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| HAE | https://github.com/Thysrael/Horizon | v2.1.0 공개 Trending 수집·중복 제거·웹훅 재시도 | 현재 조사 파이프라인과 비교; 외부 전송 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+
+8행 연구 제안. KIC·PayPal·UGREEN·candle_scraper NO_CHANGE. 제품 직접 비교·실행 UNMEASURED/NOT_RUN.

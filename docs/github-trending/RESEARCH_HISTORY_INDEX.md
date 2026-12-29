@@ -503,3 +503,17 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/opendatalab/MinerU | 2026-12-27 | 공식 Today; README·LICENSE Apache-2.0+추가 조건(LICENSE.md)·HEAD a59839375e15e946fe62fa9bf2e28b2e17b63f60·release 4.5.5; 실행 NOT_RUN |
 | https://github.com/agegr/pi-web | 2026-12-27 | 공식 Today; README·LICENSE MIT·HEAD 7e668475b98810b91d8ef0e86b1136018d30f837·release v0.25.0; 실행 NOT_RUN |
 | https://github.com/NVlabs/nanolize | 2026-12-27 | 별도 발굴; trendrepo #19, 총 3679 / Today +521 / 7d +2148, 22일령; README·LICENSE Apache-2.0·HEAD 940679f08ea7666a84a7cdf4b09557a5a0502dd7·release latest/API 접근 오류, 정확 생성일 미확인; 실행 NOT_RUN |
+
+
+## 2026-12-29 — 신규 원본 조사 이력
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/thisnick/agent-wechat | 2026-12-29 | 공식 Today +873, 총 3475; README·LICENSE 일부 MIT·HEAD 06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31·release v4.18.0; 실행 NOT_RUN |
+| https://github.com/NVIDIA/warp | 2026-12-29 | 공식 Today +680, 총 8673; README·LICENSE 일부 Apache-2.0·HEAD 39433fae3470d30b0de570652ebedbf2595583b2·release v1.20.1; 실행 NOT_RUN |
+| https://github.com/lusor-ai/lusor | 2026-12-29 | 공식 Today +922, 총 2580; README·LICENSE 일부 MIT·HEAD 27ac994dcb92f11088af0d63aa4163e28b9070fb·release v0.7.14; 실행 NOT_RUN |
+| https://github.com/yushui2022/Moltskin-Browser | 2026-12-29 | 공식 Today +532, 총 1675; README·LICENSE 일부 MIT·HEAD f7f3bffecd2aeb1c62d932d63a186bc09cb29802·release v1.0.20; 실행 NOT_RUN |
+| https://github.com/lymvista/DeskDive | 2026-12-29 | 공개 README·HEAD 50ff35c76e33451383e3ec1faee7a252f86c4093; LICENSE-MIT/Apache 앞부분 확인; v0.5.2 12/26; GitHub 총 약 6.8k, 외부 주간 3381 증가/총 6.5k(12/27 게시 자료, 기간 정확한 종료시각 미확인). 생성일 미확인(외부 open-source date 12/18은 12/17 discussion과 모순). Windows x64 비서명, 약 19.5MiB 실행물, 모델 RAM 별도. 로컬 화면 관찰·물리 입력 중지·확인 경계 비교, 모델 및 실행 NOT_RUN. |
+| https://github.com/dkaraush/tinyasr | 2026-12-29 | README·LICENSE GPL-3.0·HEAD 8bdecc4d2bdd3eb53f3c7961372f8b102ea86dd0; 모델 카드 GPL-3.0; releases 페이지 게시 릴리스 없음. TrendRepo #9, 총 3192 / Today +1465 / 7d +2690 / 30d +3108, 49일령(정확 생성일 미확인). Rust SIMD CPU/WASM, 모델당 30~38MiB README 주장. 한국어 정확도·CPU 호환·메모리 NOT_RUN. |
+| https://github.com/fournarin/claymation | 2026-12-29 | README·LICENSE MIT·HEAD 2d72aa3e17947acc6191364746fe877ed7275f57; releases 접근 오류, README npm 예시 1.5.0. 외부 12/11 생성(미확정 API), TrendRepo #7 총865 / Today +814 / 7d +821 / 30d +865all. GitHub 별도 스냅샷 829. Node 22.20+, three.js, FFmpeg; WebGL/네이티브 gl 호환·실행 NOT_RUN. |
+| https://github.com/colbymchenry/codegraph | 2026-12-29 | README·LICENSE MIT·HEAD c0cf8180a8b519dff4b5ffdc075dd1e5fff50f9b; 11/30 v1.6.7 Codex prompt hook과 구조 탐색 개선. 생성일/총 스타/증가 미확인. Windows x64 번들 Node 지원 문서; 자동 hook·설치 금지. 토큰·탐색 정확도 NOT_RUN. |

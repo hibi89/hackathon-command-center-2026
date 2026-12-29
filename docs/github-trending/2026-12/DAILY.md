@@ -1242,3 +1242,67 @@ README 15/15, LICENSE 원문 일부 14/15(MinerU LICENSE.md 별도 확인), HEAD
 | MEDIA-03 보강 | https://github.com/NVlabs/nanolize · 2026-12-27 | 소형 영상 제작자·개발팀 | 자체 권리 소재 15초 영상 소스·렌더 전후 비교·수정 가이드 | 6만~18만원 / 2~4일 / 상 | Apache-2.0 코드; 모델·폰트·소재 별도; GPU/유료 harness 제외 | 기존 FFmpeg 대비 프레임·음성 일치·총시간·메모리; CPU-only 검증 전 판매 HOLD |
 
 추정 가격·기간, 실제 수요/실행/상업권 검증 NOT_RUN. 제품 수정·배포·권한·CI·유료 호출 없음. 공식 15/20 관측, 후보별 메타데이터 일부 누락으로 조사 PARTIAL.
+
+
+## 2026-12-29 — DAILY-2026-12-29 (10:00 KST 시작)
+
+### 사실 — 공식 Today 11개 표시 / 12~20 미확인
+https://github.com/trending?since=daily 는 도구 Internal Error, 기본 https://github.com/trending 에서 Date range Today 및 11개 실제 표시 순서 확인. 조회 분 단위 별도 미기록, 12/29 오전 KST. 전 항목 README 앞부분, LICENSE 원문 일부, HEAD SHA 및 releases/latest 확인. 실제 실행 및 커밋 상세 검토 NOT_RUN.
+
+| 표시 순위 | 원본 URL | 총 스타 | Today 증가 | 기능/사례 | LICENSE | HEAD | 최신 릴리스 |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/0x0funky/agent-sprite-forge | 10681 | +1490 | 2D 게임 자산·프레임 검수 | MIT | 76e432ef1901038731ef4404508fe63ab9468342 | v1.1.3 |
+| 2 | https://github.com/Thysrael/Horizon | 22624 | +1851 | 뉴스/기술 브리핑 | MIT | 746636a825e737408178eb0a34d0ce55a13e160c | v2.1.0 |
+| 3 | https://github.com/thisnick/agent-wechat | 3475 | +873 | 메신저 인터페이스 | MIT | 06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31 | v4.18.0 |
+| 4 | https://github.com/BitterSecurity/Decepticon | 28179 | +1547 | 보안 평가 연구; 허가된 격리 환경 한정 | Apache-2.0 | 5c8c0ca5a8cc2da9c822f9180546588c262974ed | v2.2.2 |
+| 5 | https://github.com/NVIDIA/warp | 8673 | +680 | 물리 시뮬레이션 | Apache-2.0 | 39433fae3470d30b0de570652ebedbf2595583b2 | v1.20.1 |
+| 6 | https://github.com/lusor-ai/lusor | 2580 | +922 | 모바일 앱 테스트 인프라 | MIT | 27ac994dcb92f11088af0d63aa4163e28b9070fb | v0.7.14 |
+| 7 | https://github.com/google/or-tools | 16514 | +604 | 제약 일정 최적화 | Apache-2.0 | b85fcd789ad87c853a9c558ace1eec7e05dddf11 | v9.15 |
+| 8 | https://github.com/yushui2022/Moltskin-Browser | 1675 | +532 | 브라우저 프로필 격리 연구; 탐지 회피 기능 도입 제외 | MIT | f7f3bffecd2aeb1c62d932d63a186bc09cb29802 | v1.0.20 |
+| 9 | https://github.com/Panniantong/Agent-Reach | 128593 | +2228 | 공개 자료 수집 | MIT | 6b0b283ef90c6078ba1e49d84bfd8b1b24b05722 | v1.6.3 |
+| 10 | https://github.com/opendatalab/MinerU | 88287 | +1076 | 문서 표·그림·캡션 구조화 | Apache-2.0+추가 조건 | 61a9969cc6090da503be4c00dd91b761ae31cad3 | 4.5.6 |
+| 11 | https://github.com/sergebulaev/linkedin-skills | 8906 | +911 | LinkedIn 콘텐츠 초안 | MIT | 690673a8f3a35af334ce5b816dce40d533bad9fe | v1.1.33 |
+| 12~20 | 미확인 | — | — | — | — | — | — |
+
+### 외부 교차 조사 (공식 순위 아님)
+- https://trending.ddewhurst.com/ 12/29 09:00 KST: GitHub Today 증가량 정렬, 11개. 1 Agent-Reach +2228, 2 Horizon +1851, 3 Decepticon +1547, 4 agent-sprite-forge +1490, 5 MinerU +1076, 6 lusor +922, 7 linkedin-skills +911, 8 agent-wechat +873, 9 warp +680, 10 or-tools +604, 11 Moltskin +532. 동일 공식 원천이므로 독립 증거 아님.
+- https://trendrepo.dev/ 12/29 08:20 KST, 12/28 미국 태평양 자정 이후 부분 일간, Above pace 정렬. #7 claymation +814 (초과 +813), #9 tinyasr +1465 (초과 +750), #11 keypaste +669 (초과 +663, 12/26 기존 후보). 상단 다수는 권리/실체 불확실한 배포·게임 관련 항목이라 도입 제외.
+- https://ghtrends.dev/daily/ 12/29 게시, 실제 12/27 UTC 전체(12/27 09:00~12/28 09:00 KST), stargazer history 별도 집계: #1 blood +3245 #2 HeyPuter/everything +2674 #3 orca +2627 #4 smooth +2569 #5 mmrt +2258 #6 Agent-Reach +2079 #7 superdesk +2034 #8 dsh-Go +1813 #9 Horizon +1740 #10 WinRust +1650. 최신 12/28 UTC 집계는 아직 미정. 시각이 다른 수치를 합산하지 않음.
+
+### 순위 밖 발굴 (우선순위)
+1. https://github.com/lymvista/DeskDive — 공개 README·HEAD 50ff35c76e33451383e3ec1faee7a252f86c4093; LICENSE-MIT/Apache 앞부분 확인; v0.5.2 12/26; GitHub 총 약 6.8k, 외부 주간 3381 증가/총 6.5k(12/27 게시 자료, 기간 정확한 종료시각 미확인). 생성일 미확인(외부 open-source date 12/18은 12/17 discussion과 모순). Windows x64 비서명, 약 19.5MiB 실행물, 모델 RAM 별도. 로컬 화면 관찰·물리 입력 중지·확인 경계 비교, 모델 및 실행 NOT_RUN.
+2. https://github.com/dkaraush/tinyasr — README·LICENSE GPL-3.0·HEAD 8bdecc4d2bdd3eb53f3c7961372f8b102ea86dd0; 모델 카드 GPL-3.0; releases 페이지 게시 릴리스 없음. TrendRepo #9, 총 3192 / Today +1465 / 7d +2690 / 30d +3108, 49일령(정확 생성일 미확인). Rust SIMD CPU/WASM, 모델당 30~38MiB README 주장. 한국어 정확도·CPU 호환·메모리 NOT_RUN.
+3. https://github.com/fournarin/claymation — README·LICENSE MIT·HEAD 2d72aa3e17947acc6191364746fe877ed7275f57; releases 접근 오류, README npm 예시 1.5.0. 외부 12/11 생성(미확정 API), TrendRepo #7 총865 / Today +814 / 7d +821 / 30d +865all. GitHub 별도 스냅샷 829. Node 22.20+, three.js, FFmpeg; WebGL/네이티브 gl 호환·실행 NOT_RUN.
+4. https://github.com/colbymchenry/codegraph — README·LICENSE MIT·HEAD c0cf8180a8b519dff4b5ffdc075dd1e5fff50f9b; 11/30 v1.6.7 Codex prompt hook과 구조 탐색 개선. 생성일/총 스타/증가 미확인. Windows x64 번들 Node 지원 문서; 자동 hook·설치 금지. 토큰·탐색 정확도 NOT_RUN.
+
+검색 범위: GitHub repo 검색 created:>=2026-11-29 stars:>200 / topic:mcp / workflow automation / codegraph / visual testing / local llm / data extraction, 웹 AI 개발 자동화·MCP·재구현/역공학·n8n·UI/UX·시각 회귀·보안 테스트·로컬 LLM/데이터. 검색 응답에 생성일/스타 필드가 없어 필터 충족을 독립 확인하지 못한 결과는 확정 급성장 후보로 세지 않음. 공개 API 개별 metadata 접근 오류, 일부 후보 누락 가능. 4개 신규 원본 및 공식 신규 4개는 기존 이력에서 중복 없음 확인.
+
+### 변화 근거와 연구 제안
+- Horizon v2.1.0 12/28: 공개 Trending 수집·중복 제거·재시도 개선. 기존 수집과 동일 입력 30건에서 정확도·중복·실패 기록 대조. https://github.com/Thysrael/Horizon/releases/tag/v2.1.0
+- MinerU 4.5.6: 캡션/각주 연결 및 Middle JSON 2.1, SDK/서버/UI 동시 호환 점검 필요. Apache-2.0 추가 조건(월간 활성 1억 초과 또는 월 매출 2천만 USD 초과 별도 라이선스, 온라인 서비스 표시 의무). https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released
+- agent-sprite-forge v1.1.3: 숫자 프레임 정렬·PowerShell 5.1 편집 파일 개선; 외부 모델 호출 제외. https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.3
+- OR-Tools는 기존 test-lab trend/v1 T01과 중복. 추가 시험 신설 없음.
+- TOP3: DeskDive(권한/비서명 HOLD, 안전한 합성 화면 20개에서 기존 관찰·중지·승인 비교), tinyasr(우선 시험, 한국어 30개 음성 CER·시간·RSS·타임스탬프), claymation(비교시험, 자체 3장면에서 수정 시간·품질·렌더 실패 비교). 모두 실측 전 UNMEASURED, 설치/도입/실행 NOT_RUN.
+
+### 기존 프로젝트 연계 — 제안
+공개 README 확인: HAE d7e50d11, AXI f472a4f4, REA_Web f90d717f, DBVORA b8c00a64, IL-LABS-SOVIA 60ae141b, test-lab trend/v1 23e2a86a. 문서상 기능과 후보를 비교한 것이며 코드 검수·실행 아님. FFAX/MLA/EAI/IAE_dev 개별 최신 설계 미확인. KIC·PayPal·UGREEN·candle_scraper 새로운 근거 없음(NO_CHANGE).
+| 적용 프로젝트 | 기술 원본 URL | 구체적 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| HAE·LA·AXI | https://github.com/lymvista/DeskDive | 합성 데스크톱 화면 관찰·중단·확인 경계 | 비교시험 설계; 비서명 실행 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| SOVIA/BOA·ORBIT | https://github.com/lymvista/DeskDive | 화면 실행 전후 확인·실패 폐쇄 및 사용자 개입 | 비교시험 설계; 권한 변경 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| IL LABS MOTION·AXI | https://github.com/dkaraush/tinyasr | CPU 음성인식·자막·타임스탬프 | Whisper 대조; GPL 재배포 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/fournarin/claymation | 권리 보유 장면의 코드 기반 애니메이션·웹 hero | 비교시험 설계 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| MLA·EAI·IAE_dev·AXI | https://github.com/colbymchenry/codegraph | 변경 영향·caller/callee 컨텍스트 선택 | 읽기 전용 대조; 훅 변경 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| DBVORA·SOVIA | https://github.com/opendatalab/MinerU | 4.5.6 그림/표·캡션 연결 및 bbox 회귀 | 스키마 호환·권리 HOLD | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.1.3 프레임 숫자 정렬·PowerShell 5.1 인코딩 회귀 | 합성 입력 비교 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+| HAE | https://github.com/Thysrael/Horizon | v2.1.0 공개 Trending 수집·중복 제거·웹훅 재시도 | 현재 조사 파이프라인과 비교; 외부 전송 금지 | README·LICENSE 일부·HEAD 확인; 제품 실제 코드/Windows/비용 NOT_RUN |
+전체 8행은 [TECH_PROJECT_LINKAGE.md](../TECH_PROJECT_LINKAGE.md) 참조.
+
+### 독립 상품 후보 TOP3 — 추정/기존 후보 보강, 신규 SKU 없음
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 추정 가격·기간·난이도 | 권리·위험 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| 기존 로컬 음성 녹취·자막 보강 | https://github.com/dkaraush/tinyasr · 2026-12-29 | 강의자·영상 제작자 | 권리 보유 오디오→SRT·텍스트·오류표 | 5만~15만원 / 1~3일 / 중 | GPL-3.0 코드·모델, 전달 시 해당 소스 제공 등 의무 및 종속물 검토; 영상 권리 | Whisper와 한국어 CER·타임스탬프·CPU/RSS 비교 |
+| MEDIA-03 보강 | https://github.com/fournarin/claymation · 2026-12-29 | 소형 웹 제작사·브랜드 | 자체 소재 6~15초 루프 MP4·편집 가능한 장면 코드 | 6만~18만원 / 2~4일 / 중상 | MIT 고지·THIRD_PARTY_NOTICES·폰트/소재/코덱 권리 | 동일 장면 3종, 수정 전후 프레임 품질·렌더 시간·WebGL 검증 |
+| 기존 코드/SQL 구조 분석 보강 | https://github.com/colbymchenry/codegraph · 2026-12-29 | 유지보수 팀 | 함수 관계·변경 영향 지도·근거 리포트 | 8만~20만원 / 2~4일 / 중상 | MIT 고지·종속물·소스 권한·텔레메트리 확인; 자동 설치 금지 | 20개 정답 질의에서 검색 대비 재현율·토큰·RAM 측정 |
+
+출처: 공식 Trending, 각 공개 원본 README·LICENSE·release, 위 외부 3곳, https://github.com/OpenGithubs/github-weekly-rank/blob/main/README.md, https://huggingface.co/TelegramMessenger/TinyASR, https://silentstars.dev/projects/fournarin--claymation/, https://github.com/colbymchenry/codegraph/releases. 조사 PARTIAL(공식 12~20 미표시, 일부 정확 생성일/조회 시각/증가량 미확인). 외부 호출·설치·제품 코드·배포·권한·CI 변경 없음. 12/28 미저장 보고는 소급하지 않음.
