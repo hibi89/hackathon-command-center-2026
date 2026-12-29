@@ -4,7 +4,7 @@
 
 > 공급사 단가표가 바뀔 때마다 상품 담당자가 전부 다시 검토하는 시간을 줄인다. 가격이 실제로 바뀐 행, 표기만 달라진 행, 근거가 없어 보류할 행을 나눠 원본 위치까지 보여 준다.
 
-[고객과 시장](business/MARKET.md) · [유료 시험 운영](business/PILOT.md) · [90일 실행과 판정](business/EXECUTION.md) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox)
+[고객과 시장](business/MARKET.md) · [유료 시험 운영](business/PILOT.md) · [90일 실행과 판정](business/EXECUTION.md) · [제품화와 유통](business/GROWTH.md) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox)
 
 ## 두 트랙의 경계
 
