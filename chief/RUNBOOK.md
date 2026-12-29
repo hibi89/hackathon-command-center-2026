@@ -17,6 +17,10 @@
 3. `python -X utf8 chief/queue_check.py`로 원문 누락을 확인한다. 실행할 수 없으면 현재 원격의 사건과 파일을 대조해 미확인 범위를 말한다. 쓰기 불가 시 미반영임을 알리고 다음에 재개한다. 조회만 하는 회차는 새 기록을 만들지 않는다.
 4. 개인 메모·원본·사적 근거는 공개하지 않는다. 로컬 기록을 원격에 자동 복사하지 않는다. 독립 근거와 창립자 동의가 없는 자료는 모델에 넘기지 않는다.
 
+## 멤버 참여와 검수
+
+[참여 방법](sillok/TEAM.md)에서 지정한 형식으로 본부의 공개 가능한 변경을 표시한다. 일반 보고의 누락·중복·모순은 해총, 기술 판본과 재현은 셜록이 담당한다. 해총 결정의 검수는 [RUM 검수판](https://github.com/hibi89/RUM/blob/review/hae-chief/STATUS.md)에서만 확인한다. 다른 사람의 승인이나 이전 판본의 판정을 가져오지 않는다. 반론을 지우지 않는다. 로컬 장부가 있을 때 `python -X utf8 chief/sillok/team.py report`는 네트워크 없이 읽는다. 조회 실패는 미확인으로 표시한다.
+
 ## 설계 판본 관리
 
 [통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)

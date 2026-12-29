@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 
 def decision(case="practice-01", **changes):
     e = app.read_event(HERE / "example-decision.json")
-    return dict(dict(e, case=case, id=case + "-d"), **changes)
+    return dict(dict(e, case=case, id=case + "-d", actor="picasso"), **changes)
 
 
 def event(kind, case="practice-01", **changes):
@@ -112,7 +112,7 @@ class Offline(unittest.TestCase):
         self.add(event("action"))
         self.assertRaises(ValueError, self.add, event("outcome", calls=-1))
         self.add(event("outcome"))
-        for actor in ("chief", "tester", "owner"):
+        for actor in ("picasso", "tester", "owner"):
             self.assertRaises(ValueError, self.add, event("review", actor=actor))
         self.assertRaises(ValueError, self.add, event("review", proof=event("outcome")["proof"]))
         self.assertRaises(ValueError, self.add, event("action", id="late"))

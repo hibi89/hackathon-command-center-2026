@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 참여형 기록과 RUM 전담 검수
+
+[참여형 실록](chief/sillok/TEAM.md) · [본부 변경 전 판본](https://github.com/hibi89/hackathon-command-center-2026/tree/a01bfa5880cafca6cb18c00d690437f8081df756) · [RUM 검수 기준판](https://github.com/hibi89/RUM/tree/23190ac04d6cb0424697f5e9b61d3e2b95daf058)
+
+일반 작업의 근거 누락과 충돌은 해총이 정리한다. 해총의 판단에 대한 독립 검수는 RUM만 수행한다. 셜록의 기술 판정과 창립자의 허용 범위는 별개다. 해총은 RUM의 검수 요청이나 결론을 대신 작성하지 않는다. RUM-0001은 이전 본부 판본에 대한 기록이다.
+
+해총은 중요한 결정과 행동을 같은 사건으로 연결하고 공개 가능한 커밋에 역할·사건·유형·근거 분류 한 줄을 남긴다. 다른 멤버도 참여할 수 있다. 공개 관찰은 로컬에서 직접 실행할 때만 수집된다. 멤버 표시가 없는 SHA는 미확인이다. 기본 조회로 감시 창을 켜거나 다른 방의 지침을 수정하지 않는다. 본부에서 다음에 확인할 대상은 기록이 누락된 사건, 반례와 출처 조회 실패다.
+
 ## 2026-12-29 KST · 해총의 결정과 후속 결과
 
 [AI왕조실록](chief/sillok/README.md) · [로컬 기록·AXI 인계](chief/sillok/CONTRACT.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5)

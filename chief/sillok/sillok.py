@@ -91,7 +91,7 @@ def receipt(book, event, added):
 
 def record(home, event, *, approved=False):
     """Callers receive an instruction only after durable commit. A retry never reissues it."""
-    require(isinstance(event, dict) and event.get("kind") != "noticed", "reserved scan")
+    require(isinstance(event, dict) and event.get("kind") not in {"noticed", "work", "cursor"}, "reserved scan")
     require((event.get("kind") == "grant") == approved, "use separate grant command")
     with opened(home, write=True) as book:
         if approved:

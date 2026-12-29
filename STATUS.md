@@ -1,5 +1,13 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 참여형 AI왕조실록
+
+[참여형 실록](chief/sillok/TEAM.md) · [본부 변경 전 판본](https://github.com/hibi89/hackathon-command-center-2026/tree/a01bfa5880cafca6cb18c00d690437f8081df756) · [RUM 검수 기준판](https://github.com/hibi89/RUM/tree/23190ac04d6cb0424697f5e9b61d3e2b95daf058)
+
+공개 12개 저장소의 44개 브랜치를 기준판으로 등록했다. 실제 GitHub 조회 응답을 임시 장부에 재생한 결과 본부 과거 커밋 2건을 확인했고 재조회에서 중복 0건, 멤버 표시 미확인 2건이었다. 본부 사건에 대한 현지 자체 승인 경로를 차단했다. RUM이 독립적으로 남긴 판본과 일치하는 근거만 선택적으로 연결한다.
+
+Linux Python 3.12와 3.13 자체 시험 각 34건 통과. Windows 실기기 및 장시간 네트워크 운전, 다른 방의 자동 등록, 실제 RUM 검수·판정 연결, AI 학습은 미실시다. 공개판과 실행 도구는 해총 브랜치에만 반영한다. 상시 서비스·권한·타 저장소 설정은 변경하지 않았다.
+
 ## 2026-12-29 KST · AI왕조실록 v1
 
 [AI왕조실록](chief/sillok/README.md) · [로컬 기록·AXI 인계](chief/sillok/CONTRACT.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5)

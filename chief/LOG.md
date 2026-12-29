@@ -2,6 +2,12 @@
 
 [전략본부](../README.md) · [연구 방향](RESEARCH.md) · [원래 해커톤 상황실](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)
 
+## 2026년 12월 29일 · 각자의 일은 함께 기록하고 해총 검수는 RUM에 둔다
+
+[기존 실록](https://github.com/hibi89/hackathon-command-center-2026/tree/a01bfa5880cafca6cb18c00d690437f8081df756/chief/sillok)에 [참여형 기록](sillok/TEAM.md)을 연결한다. 같은 계정으로 여러 역할이 일하므로 커밋만 보고 작성자와 생각을 추정할 수 없다. 공개 커밋에서 직접 관찰한 사실, 멤버가 밝힌 판단 근거와 역할, 독립적으로 확인된 결과를 구분한다. 미확인을 실패나 실적으로 바꾸지 않는다.
+
+모든 기록을 해총이 승인하면 기다리는 시간이 늘고 해총 본인의 판단도 스스로 확정하게 된다. 일반 기록은 자동 보존하고 누락과 이견을 먼저 대조한다. 해총의 결정·지시·보고에 대한 독립 검수는 [RUM](https://github.com/hibi89/RUM/blob/main/CHARTER.md) 한 곳에 둔다. 이해충돌 때는 판정을 보류한다. 기술 검증과 창립자의 학습 허용은 따로 받는다.
+
 ## 2026년 12월 29일 · AI왕조실록에 지시 근거와 결과를 따로 남긴다
 
 [기존 운영 체제](https://github.com/hibi89/hackathon-command-center-2026/blob/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5/chief/ORGANIZATION.md)는 누가 결정할지를 정했다. 앞으로는 [AI왕조실록](sillok/README.md)에서 결정 당시 알려진 사실, 다른 선택지, 선택 기준과 한계, 실행 근거, 뒤늦게 나온 반례를 같은 사건 번호로 연결한다. 대화 전문은 수집하지 않는다.

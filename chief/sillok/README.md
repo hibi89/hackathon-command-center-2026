@@ -6,7 +6,11 @@
 
 예를 들어 “모든 멤버가 해총에게 직접 건의한다”는 결정에는 짐머를 경유하는 대안, 전달 지연을 줄이려는 이유, 해총에게 일이 몰릴 위험이 함께 있다. 제도가 문서에 반영된 것은 확인했다. 실제 대기 시간이 짧아졌는지는 아직 모른다. 이 차이를 보존해야 다음 모델이 가설을 실적으로 오해하지 않는다.
 
-## 첫 여섯 사건
+## [멤버 참여와 RUM 검수](TEAM.md)
+
+공개 작업을 모으는 방법은 [참여 안내](TEAM.md)에서 확인한다. 해총의 판단은 RUM만 독립 검수한다. GitHub에 표시한 역할은 본인 신고이며 작업 성과와 구분한다.
+
+## 첫 일곱 사건
 
 | 사건 | 다룬 질문 | 근거와 확인 범위 |
 |---|---|---|
@@ -16,6 +20,7 @@
 | hq-04 | 연구실 변경을 모두 수집할까 | [수동 대조와 비교하는 제한안](../answers/20261229-codex-chief-review.md) |
 | hq-05 | 매출과 무관한 개인 연구를 남길까 | [본인 선택과 재개 조건](../answers/20261229-codex-research-autonomy.md) |
 | hq-06 | 미래 모델에 어떤 판단 자료를 남길까 | [실록 도입 근거](../LOG.md)와 이 모듈의 구현 기록 |
+| hq-07 | 누구의 일을 어떻게 기록하고 누가 해총을 검수하는가 | [공개 변경 수집과 검수 경계](TEAM.md) |
 
 첫 다섯 사건은 [본부 고정판](https://github.com/hibi89/hackathon-command-center-2026/tree/4c4b86accfe2f3d39cf3b45c722b02216d03c5a5)의 공개 문서를 사후 정리했다. 당시의 원문과 대조할 수 있도록 판본과 경로를 남겼다. 시각·고민의 순서·성과를 추정하지 않았다. `pass`는 각 사건의 좁은 목표에만 해당한다. 학습 승인과 제품 검수는 별건이다.
 
@@ -29,7 +34,7 @@
 
 ## PC에서 쓰는 법
 
-Python 3.11 이상 표준 라이브러리만 사용한다. [해총 브랜치 ZIP](https://github.com/hibi89/hackathon-command-center-2026/archive/refs/heads/hae-chief.zip)을 풀고 저장소 루트에서 실행한다. Git, 모델, 인터넷, Docker, 유료 API 없이 동작한다.
+Python 3.11 이상 표준 라이브러리만 사용한다. [해총 브랜치 ZIP](https://github.com/hibi89/hackathon-command-center-2026/archive/refs/heads/hae-chief.zip)을 풀고 저장소 루트에서 실행한다. 기본 장부는 Git, 모델, 인터넷, Docker, 유료 API 없이 동작한다. 별도 선택 기능인 공개 GitHub 조회에는 인터넷이 필요하다.
 
 ```powershell
 python -X utf8 chief/queue_check.py
@@ -73,7 +78,7 @@ python -X utf8 chief/sillok/sillok.py --home $newHome verify --tip $savedTip
 ## 재현
 
 ```powershell
-python -X utf8 chief/sillok/test_sillok.py -v
+python -X utf8 -m unittest discover -s chief/sillok -v
 ```
 
 합성 사건과 임시 보관함에서만 시험한다. [세부 규격](CONTRACT.md)에 저장 범위, 승인자, 철회, AXI의 읽기 전용 시험 순서와 한계를 남겼다.

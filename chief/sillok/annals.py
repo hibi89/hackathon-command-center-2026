@@ -27,6 +27,8 @@ FIELDS = {
     "challenge": "reason",
     "withdraw": "reason",
     "noticed": "artifacts",
+    "work": "repo revision member topic phase basis",
+    "cursor": "repo branch revision",
 }
 ROUTES = {"memory", "train", "eval"}
 
@@ -75,6 +77,30 @@ def routing(gates):
     return "ready"
 
 
+MEMBERS = {"chief", "picasso", "spielberg", "zimmer", "gaudi", "edison", "peter",
+           "sherlock", "von-neumann", "feynman", "owner"}
+CHIEF = {"chief", "hae-chief", "hae.chief", "haechong", "hae", "hae_chief"}
+GIT_SHA = re.compile("[a-f0-9]{40}")
+RUM_PROOF = re.compile(r"hibi89/RUM@[0-9a-f]{40}:reviews/RUM-[0-9]{4,}\.md#[0-9a-f]{64}")
+PHASES = {"decide", "hold", "work", "test", "fail", "correct", "object"}
+BASES = {"evidence", "risk", "cost", "quality", "scope", "recovery", "deadline", "other"}
+
+
+def chief_case(state):
+    d = state["decision"]
+    return bool(CHIEF & {d["actor"], d["owner"], state.get("outcome", {}).get("actor")})
+
+
+def subject(state):
+    # Stable across machines whose unrelated local history and chain tip differ.
+    return fingerprint({k: state[k] for k in ("decision", "actions", "outcome")})
+
+
+def rum_reference(state, review):
+    return (review.get("actor") == "rum" and RUM_PROOF.fullmatch(review.get("proof", ""))
+            and review["proof"].endswith("#" + subject(state)))
+
+
 def validate(e):
     require(isinstance(e, dict), "expected event object")
     kind = e.get("kind")
@@ -102,6 +128,15 @@ def validate(e):
         require(date.fromisoformat(e["at"]).isoformat() == e["at"], "expected ISO date")
     else:
         require(datetime.fromisoformat(e["at"]).utcoffset() is not None, "time needs zone")
+    if kind in {"work", "cursor"}:
+        require(e["actor"] == "scribe" and e["case"] == "team-log" and GIT_SHA.fullmatch(e["revision"])
+                and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,99}", e["repo"]), "bad team observation")
+        if kind == "work":
+            require((e["member"] in MEMBERS and ID.fullmatch(e["topic"]) and e["phase"] in PHASES
+                     and e["basis"] in BASES) or all(e[k] == "unknown" for k in
+                     ("member", "topic", "phase", "basis")), "bad member declaration")
+        else:
+            require(re.fullmatch(r"[a-z0-9][a-z0-9./_-]{0,120}", e["branch"]), "bad source ref")
     if kind == "decision":
         require(e["track"] in {"personal", "business", "workplace", "shared"}, "track")
         require(e["visibility"] in {"public", "synthetic", "local"}, "visibility")
@@ -119,7 +154,7 @@ class Book:
         self.rows, self.ids, self.cases, self.uses = [], {}, {}, {}
         self.tip = ZERO
 
-    def append(self, event, *, expected=None, public=False):
+    def append(self, event, *, expected=None, public=False, rum_checked=False):
         e = parse(canonical(event))
         validate(e)
         key, case, kind = e["id"], e["case"], e["kind"]
@@ -131,13 +166,15 @@ class Book:
         if expected is not None:
             require(canonical(row) == canonical(expected), "sequence or digest mismatch")
         if public:
-            require(kind not in {"noticed", "grant"} and e.get("visibility", "public") == "public",
+            require(kind not in {"noticed", "grant", "work", "cursor"} and e.get("visibility", "public") == "public",
                     "private or learning record in public book")
         state = self.cases.get(case, {})
-        if kind == "noticed":
+        if kind in {"work", "cursor"}:
+            pass  # Passive facts never issue instructions or become training cases.
+        elif kind == "noticed":
             require(case == "scan" and e["actor"] == "scribe" and e["artifacts"], "invalid scan")
         elif kind == "decision":
-            require(case != "scan" and not state, "case already exists or reserved")
+            require(case not in {"scan", "team-log"} and not state, "case already exists or reserved")
             if e["replaces"]:
                 old = self.cases.get(e["replaces"], {})
                 require(("withdraw" in old or "challenge" in old)
@@ -162,8 +199,7 @@ class Book:
                         and e["actor"] == d["owner"], "no active order for this actor")
                 if kind == "start":
                     state["pending"] = e
-                else:
-                    state.setdefault("actions", []).append(e)
+                state.setdefault("actions", []).append(e)
             elif kind == "outcome":
                 require("pending" not in state, "unclosed attempt")
                 require("actions" in state and "outcome" not in state, "need actions before one outcome")
@@ -171,11 +207,19 @@ class Book:
                     require(state["actions"][-1].get("exit", "returned") == "returned", "unresolved error")
             elif kind == "review":
                 require("outcome" in state and "review" not in state, "need outcome before one review")
+                if expected is None:
+                    if chief_case(state):
+                        require(rum_checked and not public and rum_reference(state, e),
+                                "chief decisions require the independent RUM source")
+                    else:
+                        require(e["actor"] != "rum", "RUM is reserved for chief oversight")
                 involved = {d["actor"], d["owner"], state["outcome"]["actor"]}
                 require(e["actor"] not in involved | {"owner", "scribe"}, "self-review or reserved actor")
                 require(e["proof"] not in {d["proof"], state["outcome"]["proof"],
                                             *(a["proof"] for a in state["actions"])}, "need review evidence")
             elif kind == "grant":
+                if expected is None and chief_case(state):
+                    require(rum_reference(state, state.get("review", {})), "RUM evidence missing")
                 self._grant(e, state)
             if kind not in {"action", "start", "finish"}:
                 state[kind] = e
@@ -209,6 +253,8 @@ class Book:
             g = state.get("grant")
             if not g or g["use"] != use or "withdraw" in state or "challenge" in state:
                 continue
+            if chief_case(state) and not rum_reference(state, state.get("review", {})):
+                continue  # Legacy rows stay readable but carry no new permission.
             d = state["decision"]
             yield {"schema": "hae.sillok.v1", "case": key, "family": d["family"],
                    "track": d["track"], "source": d["visibility"], "use": use,
