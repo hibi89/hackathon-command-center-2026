@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 해총 판단과 프로젝트 기록 분리
+
+[해총 실록 hq-08](chief/sillok/README.md) · [멤버별 기록 위치](chief/sillok/TEAM.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/dde7244e0cd640ddeb71a34dc6e2c5bf2d4210be)
+
+새 공개 행은 해총 판단과 근거만 허용한다. hq-01~07의 22행은 그대로 보존했다. 자동 조회와 커밋 표식 의무를 해제했다. 건의함 점검은 실록에 업무별 기록을 요구하지 않는다. 다른 저장소, PC의 기존 사본이나 실행 중인 프로세스, RUM의 검수 원문은 변경하지 않았다. Linux Python 3.12와 3.13에서 기존 이력 보존, 본부와 프로젝트 분리, 읽기 전용 대조 등 자체 시험을 각각 32건 통과했다. Windows 실기기와 실제 RUM 검수는 미실시다. 아래 항목은 과거 상태다.
+
 ## 2026-12-29 KST · 참여형 AI왕조실록
 
 [참여형 실록](chief/sillok/TEAM.md) · [본부 변경 전 판본](https://github.com/hibi89/hackathon-command-center-2026/tree/a01bfa5880cafca6cb18c00d690437f8081df756) · [RUM 검수 기준판](https://github.com/hibi89/RUM/tree/23190ac04d6cb0424697f5e9b61d3e2b95daf058)

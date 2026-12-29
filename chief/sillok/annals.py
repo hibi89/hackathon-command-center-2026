@@ -1,4 +1,4 @@
-"""AI왕조실록 v1. Offline event contract, replay, and governed projections."""
+"""Chief judgments, replay of historical records and separate offline project books."""
 import hashlib
 import json
 import re
@@ -6,6 +6,10 @@ from datetime import date, datetime
 from pathlib import Path
 
 ZERO = "0" * 64
+# Freeze the old public prefix. It is readable but no longer a template for new records.
+HQ_FIRST = "dfcbd755039779d10e69695214df016bf31fafda5202f455bb49afc866f361be"
+LEGACY_SIZE = 22
+LEGACY_TIP = "853fd89c54d2fe0709238524fafcc009322706de669cdf023e5fe72e7abe011c"
 ID = re.compile(r"[a-z][a-z0-9._-]{0,79}")
 SHA = re.compile("[a-f0-9]{64}")
 ARTIFACT = re.compile(r"(?:LOG|ORGANIZATION|(?:answers|decisions)/[a-zA-Z0-9._-]+)\.md")
@@ -17,6 +21,7 @@ SENSITIVE = re.compile(
 )
 BASE = "id case kind at actor proof".split()
 FIELDS = {
+    "judgment": "judgment reason",
     "decision": "track visibility family question facts alternative reason risk gates mode owner instruction expected revisit replaces",
     "start": "summary",
     "finish": "start_id exit",
@@ -87,12 +92,16 @@ BASES = {"evidence", "risk", "cost", "quality", "scope", "recovery", "deadline",
 
 
 def chief_case(state):
+    if "judgment" in state:
+        return True
     d = state["decision"]
     return bool(CHIEF & {d["actor"], d["owner"], state.get("outcome", {}).get("actor")})
 
 
 def subject(state):
     # Stable across machines whose unrelated local history and chain tip differ.
+    if "judgment" in state:
+        return fingerprint(state["judgment"])
     return fingerprint({k: state[k] for k in ("decision", "actions", "outcome")})
 
 
@@ -128,6 +137,9 @@ def validate(e):
         require(date.fromisoformat(e["at"]).isoformat() == e["at"], "expected ISO date")
     else:
         require(datetime.fromisoformat(e["at"]).utcoffset() is not None, "time needs zone")
+    if kind == "judgment":
+        require(e["actor"] == "chief" and re.fullmatch(r"hq-[0-9]{2,}", e["case"]),
+                "expected a chief judgment with an hq case ID")
     if kind in {"work", "cursor"}:
         require(e["actor"] == "scribe" and e["case"] == "team-log" and GIT_SHA.fullmatch(e["revision"])
                 and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,99}", e["repo"]), "bad team observation")
@@ -153,11 +165,21 @@ class Book:
     def __init__(self):
         self.rows, self.ids, self.cases, self.uses = [], {}, {}, {}
         self.tip = ZERO
+        self.public_only = False
 
-    def append(self, event, *, expected=None, public=False, rum_checked=False):
+    @property
+    def headquarters(self):
+        return bool(self.rows and self.rows[0]["sha256"] == HQ_FIRST)
+
+    def append(self, event, *, expected=None, public=False):
+        public = public or self.public_only
         e = parse(canonical(event))
         validate(e)
         key, case, kind = e["id"], e["case"], e["kind"]
+        if expected is None:
+            require(kind not in {"noticed", "work", "cursor"}, "collection retired")
+        if public and (expected is None or len(self.rows) >= LEGACY_SIZE):
+            require(kind == "judgment", "the public chronicle accepts chief judgments only")
         if key in self.ids:
             require(expected is None and self.ids[key]["event"] == e, "duplicate ID conflict")
             return None
@@ -169,20 +191,24 @@ class Book:
             require(kind not in {"noticed", "grant", "work", "cursor"} and e.get("visibility", "public") == "public",
                     "private or learning record in public book")
         state = self.cases.get(case, {})
-        if kind in {"work", "cursor"}:
-            pass  # Passive facts never issue instructions or become training cases.
+        if kind == "judgment":
+            require(not state, "use a new case for a revised judgment")
+            self.cases[case] = {"judgment": e}
+        elif kind in {"work", "cursor"}:
+            pass  # Historical backups only.
         elif kind == "noticed":
             require(case == "scan" and e["actor"] == "scribe" and e["artifacts"], "invalid scan")
         elif kind == "decision":
             require(case not in {"scan", "team-log"} and not state, "case already exists or reserved")
             if e["replaces"]:
                 old = self.cases.get(e["replaces"], {})
-                require(("withdraw" in old or "challenge" in old)
+                require("decision" in old and ("withdraw" in old or "challenge" in old)
                         and old["decision"]["family"] == e["family"]
                         and old["decision"]["visibility"] == e["visibility"], "close predecessor, keep family")
             self.cases[case] = {"decision": e}
         else:
-            require(state and ("withdraw" not in state or kind == "finish"), "unknown or withdrawn case")
+            require(state and "decision" in state and ("withdraw" not in state or kind == "finish"),
+                    "not an open project case")
             d = state["decision"]
             if public:
                 require(d["visibility"] == "public", "local case")
@@ -208,11 +234,8 @@ class Book:
             elif kind == "review":
                 require("outcome" in state and "review" not in state, "need outcome before one review")
                 if expected is None:
-                    if chief_case(state):
-                        require(rum_checked and not public and rum_reference(state, e),
-                                "chief decisions require the independent RUM source")
-                    else:
-                        require(e["actor"] != "rum", "RUM is reserved for chief oversight")
+                    require(not chief_case(state), "chief oversight stays in RUM")
+                    require(e["actor"] != "rum", "RUM is reserved for chief oversight")
                 involved = {d["actor"], d["owner"], state["outcome"]["actor"]}
                 require(e["actor"] not in involved | {"owner", "scribe"}, "self-review or reserved actor")
                 require(e["proof"] not in {d["proof"], state["outcome"]["proof"],
@@ -267,7 +290,8 @@ class Book:
         states = list(self.cases.values())
         results = [s["outcome"] for s in states if "outcome" in s]
         return {"events": len(self.rows), "tip": self.tip, "cases": len(states),
-                "awaiting_outcome": sum(s["decision"]["mode"] == "issue"
+                "judgments": sum("judgment" in s for s in states),
+                "awaiting_outcome": sum("decision" in s and s["decision"]["mode"] == "issue"
                                         and not {"withdraw", "challenge", "outcome"} & s.keys() for s in states),
                 "unfinished": [s["pending"]["id"] for s in states if "pending" in s],
                 "contested": sum("challenge" in s for s in states),
@@ -290,33 +314,7 @@ class Book:
 def load_public(path):
     with Path(path).open(encoding="utf-8") as f:
         book = Book().replay(f, public=True)
-    require(book.rows, "empty archive")
+    require(len(book.rows) >= LEGACY_SIZE and book.rows[LEGACY_SIZE - 1]["sha256"] == LEGACY_TIP,
+            "different or incomplete historical archive")
+    book.public_only = True
     return book
-
-
-def watched(root):
-    """Only changed publication fingerprints. No free-form document text is imported."""
-    docs = [root / filename for filename in ("LOG.md", "ORGANIZATION.md")]
-    for folder in ("answers", "decisions"):
-        parent = root / folder
-        require(parent.is_dir() and not parent.is_symlink(), "missing or linked publication directory")
-        docs.extend(p for p in sorted(parent.glob("*.md")) if p.name not in {"README.md", "TEMPLATE.md"})
-    found = {}
-    for path in docs:
-        key = path.relative_to(root).as_posix()
-        require(ARTIFACT.fullmatch(key) and path.is_file() and not path.is_symlink(),
-                "missing or unsafe publication")
-        found[key] = digest(path.read_bytes().replace(b"\r\n", b"\n"))
-    return found
-
-
-def differences(root, *books, include_noticed=False):
-    prior = {}
-    for book in books:
-        for r in book.rows:
-            event = r["event"]
-            if event["kind"] == "action" or include_noticed and event["kind"] == "noticed":
-                prior.update(event["artifacts"])
-    now = watched(root)
-    return {k: now.get(k, "deleted") for k in sorted(prior.keys() | now.keys())
-            if prior.get(k, "deleted") != now.get(k, "deleted")}

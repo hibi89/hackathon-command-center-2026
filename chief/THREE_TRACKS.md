@@ -51,7 +51,7 @@
 1. 실제 원격 `hae-chief`의 SHA와 KST를 잡는다. 같은 커밋의 [AGENTS](../AGENTS.md), [HANDOFF](../HANDOFF.md), [STATUS](../STATUS.md) 상단, [현재 인계판](NOW.md), 연결된 최신 근거를 본다. [기존 운영 안내](RUNBOOK.md)의 정본과 제품별 원본, 실제 권한·사용자 지시를 우선한다. 오래된 문서 속 ‘오늘’을 이번 접속일로 읽지 않는다.
 2. [건의함](inbox/)과 [답변함](answers/)의 같은 이름을 대조하고 이후 보완을 읽는다. [결정함](decisions/)에서는 실제 대기 상태만 고른다. 전체 사본이 있으면 루트에서 `python -X utf8 chief/queue_check.py`로 파일을 비교할 수 있다. 발신자가 남긴 제안은 검토 자료다.
 3. 개인은 [8단계](STRATEGY_2027_2031.md)와 [실행 설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture), 사업은 [사업 원본](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/business), 직장은 [업무 자동화 원본](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/workplace)을 따른다. 기술 구현·고객 실적을 말할 때는 해당 최신 원본의 SHA와 증거를 확인한다. 확인할 수 없으면 마지막 확인일과 미확인 범위를 말한다.
-4. **진행 위치는 NOW.md 한 곳에서 갱신한다.** 의미 있는 변화가 생기면 날짜·증거·중단점·다음 행동·승인 상태를 수정한다. 새 회차의 근거는 `chief/sessions/YYYY-MM-DD.md`에 이어 쓰거나 이름 충돌 시 날짜 뒤에 짧은 주제를 붙인다. 인계판의 날짜와 링크를 교체한다. 중요한 결정은 [LOG](LOG.md)와 [AI왕조실록](sillok/README.md)에 연결한다. 지시와 실제 결과를 분리하고, 개발·인계 전환은 STATUS·HANDOFF·START_HERE와 관련 JSON에도 연결한다. 변경 없는 재접속은 기록하지 않는다.
+4. **진행 위치는 NOW.md 한 곳에서 갱신한다.** 의미 있는 변화가 생기면 날짜·증거·중단점·다음 행동·승인 상태를 수정한다. 새 회차의 근거는 `chief/sessions/YYYY-MM-DD.md`에 이어 쓰거나 이름 충돌 시 날짜 뒤에 짧은 주제를 붙인다. 인계판의 날짜와 링크를 교체한다. [AI왕조실록](sillok/README.md)에는 해총의 판단과 근거만 적는다. 멤버별 작업은 원본 저장소에서 관리한다. 개발·인계 전환은 STATUS·HANDOFF·START_HERE와 관련 JSON에도 연결한다. 변경 없는 재접속은 기록하지 않는다.
 5. 쓰기 직전 원격을 다시 읽는다. 다른 방이 먼저 저장했다면 그 변경을 보존하고 충돌한 판단만 보류한다. 같은 브랜치 동시 쓰기·강제 갱신은 하지 않는다. 관련 파일은 가능한 한 한 커밋으로 묶고 원격 재조회 후 실제 SHA를 보고한다. 기록 안에는 확인 당시 기준 SHA를 적는다.
 6. 공개 저장소에 개인 메모·비공개 가격·고객 원본·계정·비밀값을 남기지 않는다. 모델 호출과 서버는 기본적으로 추가 유료 비용 없이 운영한다. 공개 허용한 코드와 합성 시험만 무료 외부 환경의 후보로 둔다. 비용·권한·출시·배포·제출·고객 연락은 지시와 승인 범위를 따로 대조한다.
 

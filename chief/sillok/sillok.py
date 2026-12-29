@@ -6,13 +6,12 @@ import os
 from pathlib import Path
 import sqlite3
 import sys
-import time
 
 if __package__:
-    from .annals import (Book, ROUTES, RuleError, SHA, canonical, differences, digest,
+    from .annals import (Book, ROUTES, RuleError, SHA, canonical, digest,
                          load_public, parse, require, routing)
 else:
-    from annals import (Book, ROUTES, RuleError, SHA, canonical, differences, digest,
+    from annals import (Book, ROUTES, RuleError, SHA, canonical, digest,
                         load_public, parse, require, routing)
 
 HERE = Path(__file__).resolve().parent
@@ -94,6 +93,14 @@ def record(home, event, *, approved=False):
     require(isinstance(event, dict) and event.get("kind") not in {"noticed", "work", "cursor"}, "reserved scan")
     require((event.get("kind") == "grant") == approved, "use separate grant command")
     with opened(home, write=True) as book:
+        if book.headquarters:
+            # Keep withdrawal available for formerly approved local examples.
+            require(event.get("kind") == "judgment" or
+                    (event.get("kind") in {"challenge", "withdraw"} and
+                     event.get("case") not in load_public(PUBLIC).cases),
+                    "keep work and results in the original project")
+        else:
+            require(event.get("kind") != "judgment", "chief records belong in the chief book")
         if approved:
             current(book)
         added = book.append(event)
@@ -110,6 +117,7 @@ def tracked_action(home, *, case, actor, action_id, proof, summary):
     status = "error"
     finish_id = action_id + ".finish"
     with opened(home, write=True) as book:
+        require(not book.headquarters, "use the original project book")
         require(finish_id not in book.ids and book.append(start), "replayed action")
     try:
         yield
@@ -123,33 +131,26 @@ def sync(home):
     """Replay missing curated events only. A conflict rolls back the entire import."""
     public = load_public(PUBLIC)
     with opened(home, write=True) as book:
+        require(book.headquarters, "project books do not import HQ records")
         count = len(book.rows)
+        # load_public already authenticates the historical prefix against the pinned tip.
         for r in public.rows:
-            book.append(r["event"], public=True)
+            book.append(r["event"], public=r["event"]["kind"] == "judgment")
         return {"imported": len(book.rows) - count, "tip": book.tip}
 
 
 def current(book):
+    if not book.headquarters:
+        return
     public = load_public(PUBLIC)
-    require(not differences(ROOT, public), "unlinked public change")
     for row in public.rows:
         e = row["event"]
         require(e == book.ids.get(e["id"], {}).get("event"), "reconcile current public book with sync")
 
 
-def capture(home, root=ROOT):
-    with opened(home, write=True) as book:
-        delta = differences(root, book, include_noticed=True)
-        if delta:
-            book.append({"kind": "noticed", "id": "scan-" + str(len(book.rows) + 1) + "-" + book.tip[:12],
-                         "case": "scan", "actor": "scribe", "at": datetime.now(KST).isoformat(timespec="seconds"),
-                         "proof": "local-hq-snapshot", "artifacts": delta})
-        return {"noticed": len(delta), "still_needs_evidence": differences(root, book), "tip": book.tip}
-
-
 def check_public(root=ROOT):
     book = load_public(root / "sillok" / "public.jsonl")
-    return dict(book.stats(), unlinked=differences(root, book))
+    return book.stats()
 
 
 def encoding(rows):
@@ -168,6 +169,7 @@ def snapshot(home, use, check=False, name=None):
     home = local_home(home)
     with opened(home) as book:
         if use == "backup":
+            require(book.rows, "empty book has no backup data")
             rows = book.rows
         else:
             current(book)
@@ -185,7 +187,12 @@ def snapshot(home, use, check=False, name=None):
         return {"name": expected, "tip": book.tip, "sha256": digest(data), "rows": len(rows), "use": use}
 
 
-def init(home, source=None, tip=None):
+def init(home, source=None, tip=None, *, project=False):
+    if project:
+        require(source is None and local_home(home) != local_home(DEFAULT_HOME),
+                "choose a separate project home")
+        with opened(home, new=True) as book:
+            return book.stats()
     if source is None:
         seed = load_public(PUBLIC)
     else:
@@ -193,6 +200,8 @@ def init(home, source=None, tip=None):
         with Path(source).open(encoding="utf-8") as f:
             seed = Book().replay(f)
         require(seed.rows and seed.tip == tip, "backup and trusted tip differ")
+        require(seed.headquarters or local_home(home) != local_home(DEFAULT_HOME),
+                "restore project backups to a separate home")
     with opened(home, new=True) as book:
         book.replay(map(canonical, seed.rows))
         return book.stats()
@@ -210,8 +219,6 @@ def stage_public(home, file, expected, reviewed):
         e = parse(line)
         book.append(e, public=True)
     require(len(book.rows) > count, "nothing new")
-    changes = differences(ROOT, book)
-    require(not changes, "unlinked public documents")
     path = safe_file(home, "candidate-" + book.tip + ".jsonl")
     write_once(path, encoding(book.rows))
     return {"candidate": path.name, "new_events": len(book.rows) - count, "tip": book.tip}
@@ -221,9 +228,9 @@ def cli():
     parser = argparse.ArgumentParser(description="AI왕조실록 · 오프라인 기록과 승인된 사례")
     parser.add_argument("--home", default=DEFAULT_HOME, type=Path)
     sub = parser.add_subparsers(dest="cmd", required=True)
-    for name in ("init", "public", "sync", "capture", "backup"):
+    sub.add_parser("init").add_argument("--project", action="store_true")
+    for name in ("public", "sync", "backup"):
         sub.add_parser(name)
-    sub.add_parser("watch").add_argument("--seconds", type=int, default=60)
     for name in ("record", "grant", "stage-public"):
         p = sub.add_parser(name)
         p.add_argument("file")
@@ -249,7 +256,7 @@ def cli():
     if cmd == "public":
         return check_public()
     if cmd == "init":
-        return init(home)
+        return init(home, project=args.project)
     if cmd == "restore":
         return init(home, args.file, args.tip)
     if cmd == "stage-public":
@@ -258,18 +265,6 @@ def cli():
         return record(home, read_event(args.file), approved=cmd == "grant" and args.owner_confirmed)
     if cmd == "sync":
         return sync(home)
-    if cmd == "watch":
-        require(args.seconds >= 5, "minimum interval 5s")
-        try:
-            while True:
-                notice = capture(home)
-                if notice["noticed"]:
-                    print(canonical(notice), flush=True)
-                time.sleep(args.seconds)
-        except KeyboardInterrupt:
-            return {"watch": "stopped"}
-    if cmd == "capture":
-        return capture(home)
     if cmd == "backup":
         return snapshot(home, "backup")
     if cmd in {"export", "check-export"}:
@@ -293,8 +288,6 @@ if __name__ == "__main__":
             os.umask(0o077)
         result = cli()
         print(canonical(result))
-        if isinstance(result, dict) and result.get("unlinked"):
-            sys.exit(2)
     except (ValueError, OSError, sqlite3.Error, TypeError, OverflowError, RecursionError) as err:
         print("HOLD", type(err).__name__, str(err) if isinstance(err, RuleError) else "입력 또는 보관함 확인",
               file=sys.stderr)

@@ -4,7 +4,6 @@
 *.json
 !example-decision.json
 !example-action.json
-!sources.json
 *.jsonl
 !public.jsonl
 private/

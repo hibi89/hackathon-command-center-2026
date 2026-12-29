@@ -1,6 +1,8 @@
-"""Synthetic GitHub snapshots and temporary local books only."""
+"""Check separation of project records, the HQ decision archive and RUM."""
 import base64
 from pathlib import Path
+import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -12,24 +14,19 @@ else:
 
 a, db = team.a, team.db
 A, B, C, D = (c * 40 for c in "abcd")
-SOURCE = {"AXI": {"main": A}}
 
 
 def heads(**branches):
     return [{"name": name, "commit": {"sha": sha}} for name, sha in branches.items()]
 
 
-def comparison(parent, *shas, tag="Sillok: picasso demo-7 test evidence"):
-    return {"status": "ahead", "total_commits": len(shas), "base_commit": {"sha": parent},
-            "commits": [{"sha": sha, "commit": {"message": "hidden@example.org\n\n" + tag}}
-                        for sha in shas]}
+def note(case="hq-908", **changes):
+    return dict(dict(id=case, case=case, actor="chief", kind="judgment", at="2026-12-29",
+                     judgment="해당 적용을 보류한다.", reason="합성 자료에서 판본이 다르다.",
+                     proof="fixture-A/r2"), **changes)
 
 
-def fixture(branches, diff=None):
-    return lambda path: branches if "/branches?" in path else diff
-
-
-class Team(unittest.TestCase):
+class Boundaries(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -40,68 +37,118 @@ class Team(unittest.TestCase):
         with db.opened(self.home) as book:
             return book.cases[name]
 
-    def scan(self, sha, diff=None):
-        return team.collect(self.home, fixture(heads(main=sha), diff), SOURCE)
+    def test_history_pinned_and_project_changes_independent(self):
+        rows = db.PUBLIC.read_bytes().splitlines(keepends=True)
+        self.assertEqual(a.parse(rows[21])["sha256"], a.LEGACY_TIP)
+        mirror = self.home / "sillok"
+        mirror.mkdir()
+        p = mirror / "public.jsonl"
+        p.write_bytes(b"".join(rows))
+        before = db.check_public(self.home)
+        (self.home / "LOG.md").write_text("member log", encoding="utf-8")
+        self.assertEqual(db.check_public(self.home), before)
+        p.write_bytes(b"".join(rows[:21]))
+        self.assertRaises(ValueError, db.check_public, self.home)
 
-    def test_first_run_and_no_repeat(self):
-        self.assertEqual(self.scan(A)["added"], 0)
-        self.assertEqual(self.scan(C, comparison(A, B, C))["added"], 2)
-        self.assertEqual(self.scan(C)["unchanged"], 1)
-        self.assertEqual(team.overview(self.home)["observations"], 2)
-        self.assertEqual(len(team.overview(self.home, "demo-7")["work"]), 2)
-        with db.opened(self.home) as book:
-            self.assertNotIn("hidden@example.org", a.canonical(book.rows))
+    def test_public_rejects_worker_logs_and_extra_fields(self):
+        archive = a.load_public(db.PUBLIC)
+        for e in (note(actor="picasso"), note(reason=""), note(proof=""),
+                  note(work="member commit"), note(actor="rum"), note(case="project-01"),
+                  db.read_event(db.HERE / "example-action.json"),
+                  db.read_event(db.HERE / "example-decision.json")):
+            self.assertRaises(ValueError, archive.append, e, public=True)
+            self.assertRaises(ValueError, db.record, self.home, e)
+
+    def test_no_work_events_after_legacy_prefix_even_if_rehashed(self):
+        archive = a.load_public(db.PUBLIC)
+        fake = db.read_event(db.HERE / "example-decision.json")
+        self.assertRaises(ValueError, archive.append, dict(fake, visibility="public"))
+        archive = a.Book().replay(a.canonical(r) for r in archive.rows)
+        archive.append(dict(fake, visibility="public"))
+        path = self.home / "altered.jsonl"
+        path.write_bytes(db.encoding(archive.rows))
+        self.assertRaises(ValueError, a.load_public, path)
+
+    def test_minimal_judgment_is_not_a_directive_or_grant(self):
+        r = db.record(self.home, note())
+        self.assertTrue(r["inserted"])
+        self.assertNotIn("directive", r)
+        self.assertFalse(db.record(self.home, note())["inserted"])
+        self.assertRaises(ValueError, db.record, self.home, note(id="changed"))
+        self.assertRaises(ValueError, db.snapshot, self.home, "train")
+        self.assertEqual(team.case_digest(self.home, "hq-908"), a.fingerprint(note()))
+
+    def test_project_and_chief_never_sync_into_each_other(self):
+        other = self.home / "separate"
+        db.init(other, project=True)
+        db.record(other, db.read_event(db.HERE / "example-decision.json"))
+        self.assertRaises(ValueError, db.sync, other)
+        self.assertRaises(ValueError, db.record, other, note())
+        self.assertEqual(db.sync(self.home)["imported"], 0)
+        with db.opened(self.home) as hq, db.opened(other) as project:
+            self.assertNotIn("practice-01", hq.cases)
+            self.assertEqual(list(project.cases), ["practice-01"])
+
+    def test_existing_archive_upgrade_keeps_previous_22_rows(self):
+        old = db.PUBLIC.read_bytes().splitlines(keepends=True)[:a.LEGACY_SIZE]
+        path = self.home / "before.jsonl"
+        path.write_bytes(b"".join(old))
+        restored = self.home / "restored"
+        db.init(restored, path, a.LEGACY_TIP)
+        expected = len(db.PUBLIC.read_bytes().splitlines()) - a.LEGACY_SIZE
+        self.assertEqual(db.sync(restored)["imported"], expected)
+        with db.opened(restored) as book:
+            self.assertEqual(db.encoding(book.rows[:a.LEGACY_SIZE]), b"".join(old))
+            self.assertIn("judgment", book.cases["hq-08"])
             self.assertEqual(book.stats()["eligible"]["train"], 0)
 
-    def test_shared_sha_no_double_count(self):
-        table = {"AXI": {"main": A, "other": A}}
-        fetch = fixture(heads(main=B, other=B), comparison(A, B))
-        self.assertEqual(team.collect(self.home, fetch, table)["added"], 1)
-        self.assertEqual(team.overview(self.home)["tracked_refs"], 2)
-
-    def test_bad_data_stays_pending(self):
-        self.scan(A)
-        for raw in [None, {}, comparison(C, B), comparison(A, C), comparison(A, B, B),
-                    dict(comparison(A, B), status="diverged"), dict(comparison(A, B), total_commits=2)]:
-            self.assertEqual(self.scan(B, raw)["unconfirmed"], ["AXI/main"])
-        self.assertEqual(self.scan(B, comparison(A, B))["added"], 1)
-
-    def test_outage_does_not_hide_other_sources(self):
+    def test_rum_check_new_decision_read_only(self):
+        tip = self.seed["tip"]
+        target = team.case_digest(self.home, "hq-08")
         def fetch(path):
-            if path.startswith("SMAX/"):
-                raise OSError("private error text")
-            return fixture(heads(main=B), comparison(A, B))(path)
-        r = team.collect(self.home, fetch, dict(SOURCE, SMAX={"main": A}))
-        self.assertEqual((r["added"], r["unconfirmed"]), (1, ["SMAX/main"]))
-        self.assertNotIn("private error", a.canonical(r))
+            if "branches?" in path:
+                return heads(**{"review/hae-chief": B})
+            return {"type": "file", "path": "reviews/RUM-9999.md", "encoding": "base64",
+                    "content": base64.b64encode(("Sillok-Review: hq-08 " + target + " uncertain").encode()).decode()}
+        result = team.rum_link(self.home, "hq-08", "RUM-9999", fetch)
+        self.assertEqual(result["verdict"], "uncertain")
+        with db.opened(self.home) as book:
+            self.assertEqual(book.tip, tip)
+            self.assertEqual(set(book.cases["hq-08"]), {"judgment"})
 
-    def test_more_than_one_page(self):
-        def fetch(path):
-            return dict(comparison(A, B if path.endswith("page=1") else C), total_commits=2)
-        self.assertEqual(len(team.commits(fetch, "AXI", A, C)), 2)
+    def test_legacy_observations_replay_only(self):
+        work = dict(kind="work", case="team-log", actor="scribe", at="2026-12-29",
+                    proof="old", repo="SMAX", revision=A, member="unknown", phase="unknown",
+                    basis="unknown", topic="unknown", id="old-1")
+        old = {"seq": 1, "prev": a.ZERO, "event": work, "v": 1}
+        row = dict(old, sha256=a.fingerprint(old))
+        self.assertEqual(a.Book().replay([a.canonical(row)]).tip, row["sha256"])
+        self.assertRaises(ValueError, db.record, self.home, work)
+        self.assertRaises(ValueError, a.Book().append, work)
 
-    def test_no_identity_from_repository_or_freeform_text(self):
-        cases = ["", "Sillok: rum hq-03 pass verified", "Sillok: chief test test x@example.org",
-                 "Sillok: edison q1 test risk\nSillok: peter q1 test risk"]
-        for m in cases:
-            self.assertEqual(team.declaration(m), ["unknown"] * 4)
-        self.assertEqual(self.scan(B, comparison(A, B, tag=""))["unknown_member"], 1)
-        self.assertEqual(team.overview(self.home)["unattributed"], 1)
+    def test_retired_polling_commands(self):
+        for script, cmd in [("team.py","scan"), ("team.py","watch"),
+                            ("sillok.py","watch"), ("sillok.py","capture")]:
+            call = subprocess.run([sys.executable, str(db.HERE / script), "--home", str(self.home), cmd],
+                                  timeout=5, capture_output=True)
+            self.assertEqual(call.returncode, 2)
+        with db.opened(self.home) as hq:
+            self.assertEqual(hq.tip, self.seed["tip"])
 
-    def test_all_member_labels(self):
-        for who in a.MEMBERS:
-            self.assertEqual(team.declaration(f"Sillok: {who} q1 hold scope")[0], who)
-        self.assertNotIn("rum", a.MEMBERS)
-        self.assertNotIn("RUM", team.sources())
-        self.assertRaises(ValueError, team.collect, self.home, None, {"other": {"main": A}})
-
-    def test_team_log_backup_restore(self):
-        self.scan(B, comparison(A, B))
-        back = db.snapshot(self.home, "backup")
-        other = self.home / "restored"
-        db.init(other, self.home / back["name"], back["tip"])
-        self.assertEqual(team.overview(self.home), team.overview(other))
-        self.assertEqual(team.collect(other, fixture(heads(main=B)), SOURCE)["added"], 0)
+    def test_new_public_judgment_and_offline_sync(self):
+        path = self.home / "draft.jsonl"
+        path.write_text(a.canonical(note()), encoding="utf-8")
+        before = db.PUBLIC.read_bytes()
+        self.assertRaises(ValueError, db.stage_public, self.home, path, self.seed["tip"], False)
+        self.assertRaises(ValueError, db.stage_public, self.home, path, a.ZERO, True)
+        result = db.stage_public(self.home, path, self.seed["tip"], True)
+        candidate = self.home / result["candidate"]
+        self.assertTrue(candidate.read_bytes().startswith(before))
+        self.assertEqual(db.PUBLIC.read_bytes(), before)
+        with patch.object(db, "PUBLIC", candidate):
+            self.assertEqual(db.sync(self.home)["imported"], 1)
+            self.assertEqual(db.sync(self.home)["imported"], 0)
+            self.assertEqual(self.read("hq-908")["judgment"], note())
 
     def test_cannot_register_manual_chief_verdict(self):
         target = a.subject(self.read())
@@ -111,7 +158,7 @@ class Team(unittest.TestCase):
                      actor=actor, verdict="confirm", proof=proof, finding="synthetic")
             self.assertRaises(ValueError, db.record, self.home, e)
             self.assertRaises(ValueError, self._public_review, e)
-        self.assertEqual(team.overview(self.home)["review_routing"]["hq-03"], "rum-only")
+        self.assertNotIn("review", self.read())
 
     def _public_review(self, e):
         a.load_public(db.PUBLIC).append(e, public=True)
@@ -135,9 +182,10 @@ class Team(unittest.TestCase):
     def test_external_reference_does_not_grant_use(self):
         marker = f"Sillok-Review: hq-03 {a.subject(self.read())} reject"
         self.assertEqual(self.rum(marker)["verdict"], "reject")
-        self.assertEqual(self.read()["review"]["actor"], "rum")
+        self.assertNotIn("review", self.read())
         self.assertRaises(ValueError, db.snapshot, self.home, "train")
-        self.assertRaises(ValueError, self.rum, marker)
+        with db.opened(self.home) as book:
+            self.assertEqual(self.seed["tip"], book.tip)
 
     def test_chief_any_responsible_role(self):
         for key in ("actor", "owner", "reporter"):
@@ -148,14 +196,6 @@ class Team(unittest.TestCase):
             else:
                 s["decision"][key] = "chief"
             self.assertTrue(a.chief_case(s))
-
-    def test_watch_is_opt_in(self):
-        with patch.object(team, "collect", return_value={"added": 0}) as collect, \
-                patch.object(team.time, "sleep", side_effect=KeyboardInterrupt), \
-                patch.object(team.sys, "argv", ["team.py", "--home", str(self.home), "watch", "--github"]), \
-                patch("builtins.print"):
-            self.assertEqual(team.cli(), {"watch": "stopped"})
-            collect.assert_called_once()
 
 
 if __name__ == "__main__":

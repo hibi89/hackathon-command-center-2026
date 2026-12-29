@@ -1,5 +1,11 @@
 # IL LABS 총괄 · 해총
 
+## 2026-12-29 KST · 해총 판단과 프로젝트 기록 분리
+
+[해총 실록 hq-08](chief/sillok/README.md) · [멤버별 기록 위치](chief/sillok/TEAM.md) · [변경 전 본부](https://github.com/hibi89/hackathon-command-center-2026/tree/dde7244e0cd640ddeb71a34dc6e2c5bf2d4210be)
+
+최신 `hae-chief`에서 [인계판](chief/NOW.md)을 확인한다. 실록에는 해총이 내린 판단과 근거만 남긴다. 각 멤버의 시험·작업 기록은 해당 프로젝트의 원본에서 필요할 때 확인한다. 아래 이전 지침의 커밋 꼬리표와 수집기는 사용하지 않는다. 해총 판단을 독립적으로 검수하는 곳은 RUM 한 곳이다. 실제 검수는 별도 요청을 기다린다.
+
 ## 2026-12-29 KST · 참여형 기록과 RUM 전담 검수
 
 [참여형 실록](chief/sillok/TEAM.md) · [본부 변경 전 판본](https://github.com/hibi89/hackathon-command-center-2026/tree/a01bfa5880cafca6cb18c00d690437f8081df756) · [RUM 검수 기준판](https://github.com/hibi89/RUM/tree/23190ac04d6cb0424697f5e9b61d3e2b95daf058)
