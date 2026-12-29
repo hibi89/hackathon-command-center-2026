@@ -4,7 +4,13 @@
 
 해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
 
-## 2027~2031 · 연구소가 향하는 곳
+## IL LABS 사업 · 첫 유료 검수에서 구매팀의 월 마감까지
+
+[IL LABS 사업 로드맵](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/business) · [첫 90일](https://github.com/hibi89/hackathon-command-center-2026/blob/hae/business/business/EXECUTION.md) · [제품화와 유통](https://github.com/hibi89/hackathon-command-center-2026/blob/hae/business/business/GROWTH.md)
+
+도매·유통사의 공급사 가격표를 검토합니다. 담당자가 원본에서 변경 근거를 찾는 시간과 다음 회차의 실제 재구매를 확인합니다. 014는 첫 상품 가설이고 기존 주문·결제 대조 수주는 별도 집계합니다.
+
+## 개인 역량과 기술 연구 · 2027~2031
 
 [**설계 한 장에서 독립 연구소까지 · 8단계**](chief/STRATEGY_2027_2031.md)　·　[**해커톤 설계 인계 양식과 예시**](chief/BRIEF_HANDOFF.md)
 
