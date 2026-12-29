@@ -4,6 +4,12 @@
 
 기준은 하나다. **자동화가 틀렸을 때 사람이 그 이유를 알고, 안전하게 멈추고, 다시 시작할 수 있는가?** 아래 순서는 검토 제안이다. 각 팀의 기존 일정과 출품 규정은 그대로 유지한다.
 
+## 12월 말 공통 우선순위 · 연속성
+
+[통합 최종설계](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [고정판 d7db157d9](https://github.com/hibi89/hackathon-command-center-2026/tree/d7db157d9daf28d8d4b6544f5adb9c0d96855df9) · [인계 일정](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/ROADMAP.md) · [검증 기록](https://github.com/hibi89/hackathon-command-center-2026/blob/d7db157d9daf28d8d4b6544f5adb9c0d96855df9/hae/QUALITY.md)
+
+연구·개발 공통 과제는 오프라인에서 과제를 찾아 근거를 보존하고 중단 뒤 다시 여는 것이다. 12월 30~31일 실기기 인계는 미확인이다. 확정된 제출 마감은 따로 확인하고, 신규 AI 의존성을 추가하기 전에 1월 기본 경로가 유지되는지 점검한다.
+
 ## 01　출품 직전의 공백부터 확인한다
 
 | 작품 | 저장소에서 확인한 기록 | 다음 판단에 필요한 증거 |
