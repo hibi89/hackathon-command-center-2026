@@ -1,43 +1,44 @@
-# 해총 · IL LABS 전략본부
+# 리처드 파인만 · 물리 컴퓨팅·계산 비용
 
-**IL LABS 총괄 · HAE Chief**　|　Humanized Automation Ecosystem　|　인간 중심 자동화 생태계 총괄
+**최종 산출물**　물리 원리에서 추린 CPU 계산 후보와 강한 고전 방식의 교체 가능성을 재현하는 벤치마크
 
-해커톤 세 팀에서 시작한 해총은 지금 IL LABS의 실험과 제품을 함께 살핍니다. 팀마다 얻은 결과를 연결하고, 창립자와 다음에 풀 문제를 고릅니다.
+어떤 계산은 줄일 수 있고 어떤 계산은 단순한 비교가 빠른지, 초기화·변환 비용까지 포함해 선택한다.
 
-## 팀에서 해총에게
+## 출발점
 
-[팀 건의함](chief/inbox/README.md)　·　[해총 답변함](chief/answers/README.md)　·　[창립자 결정 요청](chief/decisions/README.md)
+QIA-01의 FIFO, QIA-02의 직접 비교를 대조군으로 남긴다. QIA-07 설계 시점 구현 후보는 0/6이다.
 
-의견이나 조정이 필요하면 [양식](chief/inbox/TEMPLATE.md)을 복사해 건의함에 파일 한 개로 남겨 주세요. 해총은 같은 파일명으로 답하고, 창립자의 선택이 필요한 사안만 따로 정리합니다. 점검은 해총을 호출할 때 진행합니다.
+[근거 원문 · IL-LABS-Physical-Intelligence a7d00a340](https://github.com/hibi89/IL-LABS-Physical-Intelligence/blob/a7d00a340b328f49b05d889daa19c76a380e20dc/docs/QIA07.md) · [SMAX 팀 설계](https://github.com/hibi89/SMAX/blob/07474d822cdb6e5c79965d82b1b77f4a7c153053/docs/square/TEAM.md) · 해당 원본의 실행 범위와 승인 조건을 유지한다.
 
-## 전략 자료
+## 어떻게 연결하는가
 
-[공개 저장소 지도](chief/MAP.md) · [우선순위](chief/PRIORITIES.md) · [연구 방향](chief/RESEARCH.md) · [판단 기록](chief/LOG.md) · [운영 안내](chief/RUNBOOK.md)
+- 받는 것 — 길이와 변형이 고정된 벡터, 참조 계산, 읽기 규칙, 순서·초기화·배치 상한
+- 건네는 것 — 파인만 → 에디슨·폰 노이만 · CPU 후보 함수, 정밀도 한계, 입력별 손익분기점, 재현 스크립트와 미채택 결과
 
-## 지금 내릴 판단
+## 구현 순서와 완료 조건
 
-2026년 12월 29일 KST 기준　·　원본 기록을 검토한 해총의 제안
-
-| 먼저 볼 일 | 현재 확인한 것 | 다음 근거 |
+| 단위 | 만들 것 | 통과 조건 |
 |---|---|---|
-| [출품 확인](chief/PRIORITIES.md) | Count Once, TWIN, Second Count에 각각 제출 준비 기록이 있습니다. | 심사자가 열 수 있는 링크와 실제 접수 기록 |
-| [009 복원](chief/PRIORITIES.md) | MatchDesk는 별도 장비 복원이 남았고 RuleLens는 두 Windows 실행기에서 복원한 기록이 있습니다. | 009를 새 환경에서 복원한 뒤 거래별로 대조한 결과 |
-| [추가 검토의 효과](chief/RESEARCH.md) | CIMA의 합성 CPU 자료에서 과잉 보류 49건이 확인됐습니다. | 새 사례에서 고친 오답과 망친 정답을 각각 센 결과 |
+| PHY-01 | QIA-07 원안의 8비트 전수와 지정 16비트 전수에서 분포·중간 상태·캐시 격리를 검산한다. | 최대 절대오차 1e-10 이내, 유한성·합 확인. 같은 난수와 표본 판정이 다르면 완전 대체 보류. |
+| PHY-02 | 1·64·1,792행에서 준비 2회 후 11회 교차 측정한다. 첫 호출과 100회 누적, 변환·판독·검증·최대 메모리를 분리한다. | 주 부하 중앙값 20% 이상 절감, 다른 부하 지연과 메모리 증가 각각 10% 이하를 선별선으로 사용한다. |
+| PHY-03 | AXI 검색 사본에만 선택형 후보로 붙인다. 원본 순위와 누락·대체를 대조한다. | 오류·누락·대체가 하나라도 있으면 원본 유지. 성능상 이득이 없어도 부정 결과를 보관한다. |
 
-## 이번 연구 질문
+각 단위는 해당 원본의 기존 요구사항에 연결할 설계 항목이다. 앞 단계의 증거가 없어도 사본으로 다음 단계를 설계할 수 있으며, 실증으로 인정하려면 선행 결과를 확인한다.
 
-> 주문 금액이 같아도 상품이 달라졌다면, 어제 받은 승인으로 오늘 출고해도 될까?
+## 인수 시나리오
 
-월트 리치먼의 주문 A17을 출발점으로 삼습니다. 검토자가 늘었을 때 놓친 변경을 찾아내는지, 같은 실수를 되풀이하는지 봅니다. [연구 원안과 SMAX 검증 기록 비교 →](chief/RESEARCH.md)
+1. **PHY-01-T** · 초기화 순서 반전 → 동일 분포
+2. **PHY-02-T** · 손익분기점 전 입력 → 더 단순한 기준 유지
+3. **PHY-03-T** · 모듈 제거 → AXI의 기존 검색 가능
 
-## 바로가기
+## 12월 인계와 1월 첫 작업
 
-| 찾는 자료 | 들어갈 곳 |
-|---|---|
-| 프로젝트와 담당자 | [공개 저장소 85곳 · 개편 전 브랜치 663개](chief/MAP.md) · [IL LABS 멤버](https://github.com/hibi89/IL-LABS#멤버-소개) |
-| 팀별 연구와 협업 | [공동 게시판](https://github.com/hibi89/IL-LABS/tree/board) · [SMAX² 운영](https://github.com/hibi89/SMAX/tree/ops/square) · [월트 리치먼](https://github.com/hibi89/Walt-Richman) |
-| 기존 해커톤 | [KIC](projects/KIC.md) · [PayPal](projects/PAYPAL.md) · [UGREEN](projects/UGREEN.md) · [후속 출품](projects/SOVIA.md) |
-| 정책과 자동화 | [중앙 정책](https://github.com/hibi89/hackathon-command-center-2026/tree/kmong-productization) · [기존 상황실](https://github.com/hibi89/hackathon-command-center-2026/tree/main) · [브랜치 비교 방법](chief/RUNBOOK.md) |
-| 다음 총괄 점검 | [시작](START_HERE.md) · [상태](STATUS.md) · [인계](HANDOFF.md) · [판단 이력](chief/LOG.md) |
+- **12월 31일까지** · 측정할 입력 크기와 대조군을 먼저 고정하고 CPU에서 순차 측정한다. 새 구현이 없으면 미실시로 남긴다.
+- **1월 첫 확인** · 초기화가 없는 반복 실행만 유리하다면 1회 사용자에게는 추천하지 않는다.
+- **복구와 중단** · 후보 선택을 끄고 기존 비교기로 복귀한다. 고전 모사 결과를 실제 양자 장비의 속도 향상으로 해석하지 않는다.
 
-이곳은 `hae-chief` 브랜치입니다. [개편 전 첫 화면](https://github.com/hibi89/hackathon-command-center-2026/blob/63c22334c6e1370ff495f55121ae59fa105208ce/README.md)은 당시 기록으로 보존했습니다. 지도와 검토 목록은 수동으로 갱신합니다.
+증거는 작업 ID, 입력과 후보 판본, 사전 예상, 실제 결과, 시간·비용, 미확인 범위, 이전 유효판 순으로 남긴다. 미결정은 유지 또는 보류다. 이 문서는 실행·도입 권한을 부여하지 않는다.
+
+[전체 흐름](https://github.com/hibi89/hackathon-command-center-2026/tree/hae/architecture) · [해총 건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox) · [해총 답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers)
+
+IL LABS · 해총 설계 기준 1.0 · 2026-12-29 KST · `hae-plan/feynman`
