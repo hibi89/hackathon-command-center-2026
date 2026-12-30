@@ -1393,3 +1393,84 @@ PARTIAL · KST · 37831b4d-37f4-8321-9ff3-f0a2a5716e32
 PARTIAL · KST · 0dedc76c-a2ec-832d-aee4-24ca081be162
 
 공식 GitHub Trending은 `Internal Error`로 TOP20·공식 증가량 미확인. 외부 Trending(2026-12-16 09:00 KST)은 11개 식별, 전체 +12,732. 1위 HyperFrames +3,193, 2위 Hentai-Park +2,654, 3위 Decepticon +1,685, 4위 Horizon +1,216, 5위 context-mode +968, 6위 Hermes Agent +953, 7위 skills +672, 8위 rusty-teams +621, 9위 superpowers +588, 10위 OpenAI Plugins +106, 11위 Kronos 증가량 미확인.
+
+
+## DAILY-2026-12-30
+
+조사 시작 2026-12-30 10:00 KST; 조회 회차 내 개별 서버 시각 미표시. 상태 PARTIAL (공식 11개 표시, 12~20 미표시; 전체 실행·권리 검증 NOT_RUN). 기준 대상 HEAD ffd58a0dd261aa1a8c4c4a0d385c206f62076758. 중앙 정책/상태/상품 마스터의 12/30 조회 HEAD 35e3b9505c86d0105bf92fed5d3dc4215a93ee5b, 정본 §0J·SWU §0E·AGENTS 및 일간 정책/BRANCH_README 확인. 제품별 최신 실제 소스와 실기기 비교는 NOT_RUN. 기존 30 후보·69 원본 및 이전 기록 보존.
+
+### 사실 — 공식 Today 표시 그대로
+
+출처 https://github.com/trending (Date range Today; 언어 필터 없음). 검색 스니펫과 직접 페이지 총수가 달라 직접 페이지 단일 표 채택. 표시 합계 +12,648. 순위는 표시 순서, 증가량은 GitHub 표시값으로 KST 24h 직접 측정 아님. 원본 README 앞부분, LICENSE 원문 일부, HEAD commit 11/11 조회; latest release 링크 10/11 태그 확인, everything은 릴리스 없음 표시. HEAD 조회 시점과 웹 릴리스 스냅샷 시점은 다를 수 있다. LICENSE/NOTICE/종속물 전수·실행 모두 NOT_RUN.
+
+| 순위 | 원본 repo | 총 stars | stars today | 기능/실용 사례 | LICENSE 확인 범위 | HEAD commit | latest release |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/0x0funky/agent-sprite-forge | 12964 | +2028 | 게임 스프라이트·프레임·지도 제작 | MIT | b04eff2879d7197150dc0cc62ced638d3f0ddeb8 | v1.2.1 |
+| 2 | https://github.com/BitterSecurity/Decepticon | 30344 | +2514 | 보안 평가 에이전트; 허가된 방어 평가만, 실제 실행 제외 | Apache-2.0 | 4a2fe170dc0569b2229fe95cee30b06531297c57 | v2.2.2 |
+| 3 | https://github.com/Thysrael/Horizon | 23742 | +1223 | 뉴스 선별·정리 자동화 | MIT | 746636a825e737408178eb0a34d0ce55a13e160c | v2.1.0 |
+| 4 | https://github.com/thisnick/agent-wechat | 5103 | +1875 | 메시지 클라이언트·CLI; 자체 합성 메시지 계약 연구 | MIT | 06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31 | v4.18.0 |
+| 5 | https://github.com/shinyobjectz/raea | 7745 | +222 | React/TS 기반 GPU 렌더·영상/3D·게임 | FSL-1.1-ALv2; 경쟁 용도 제한 | 5f761ae65c7e409565887e58dceea9791af5322e | v0.2.0 (12/13) |
+| 6 | https://github.com/infiniflow/ragflow | 96653 | +273 | 문서 파싱·근거 검색·업무 지식 질의 | Apache-2.0 | a14bbb40cd8f6eacf50d60d7b4f78a60b74514e9 | v1.1.0 (12/07) |
+| 7 | https://github.com/Panniantong/Agent-Reach | 130212 | +1682 | 공개 자료 검색·수집; 약관과 접근권 제한 | MIT | 6b0b283ef90c6078ba1e49d84bfd8b1b24b05722 | v1.6.3 |
+| 8 | https://github.com/mattpocock/skills | 360758 | +1073 | 개발 스킬·요구사항/테스트 절차 | MIT | 558baad362af1352fb24c7998d758ba15ed8d581 | v1.3.2 |
+| 9 | https://github.com/pbakaus/impeccable | 132984 | +528 | UI 디자인 검토·품질 기준 | Apache-2.0 | 98b3a9d307d5e2477bac5fba66b557c8728bf3ad | engine-v0.1.58 (12/29) |
+| 10 | https://github.com/HeyPuter/everything | 17423 | +865 | 업무 소프트웨어 대체 구현 모음; 자체 요구사항 비교 | MIT | 29453aee8ca22aa6128d7eb7a5e91353de000631 | GitHub 릴리스 없음 표시 |
+| 11 | https://github.com/NousResearch/hermes-agent | 277492 | +365 | 개인 에이전트·기억·예약 UX | MIT; OAuth 클라이언트/제3자 자격증명 별도 | f223df8517064b0de196b200baca8951f400c3d4 | v1.1.2 (12/27 notes, 12/28 페이지) |
+
+12~20위 미표시/미확인. 12/29 기록과 비교하면 agent-sprite-forge/Horizon/agent-wechat 재등장; v1.2.1 스프라이트 프레임·타일 회귀, raea와 ragflow의 렌더/검색 기능이 주목된다. 전체 전일 순위가 부분 조사라 정확한 순위 변동 전수 산출 안 함.
+
+### 독립 외부 보드 — 공식과 분리
+
+A https://trending.ddewhurst.com/ 12/30 00:00 UTC = 09:00 KST; stars today 내림차순, 11개 +12,696. GitHub Trending/API 기반 추적기라 공식과 원천 일부 공유, 독립 측정으로 과장하지 않음. 순위/총/증가: 1 Decepticon 30350/+2508; 2 agent-sprite-forge 12964/+2086; 3 agent-wechat 5106/+1877; 4 Agent-Reach 130214/+1676; 5 Horizon 23744/+1197; 6 skills 360760/+1134; 7 everything 17431/+692; 8 impeccable 132986/+561; 9 hermes-agent 277495/+390; 10 raea 7748/+295; 11 ragflow 96653/+280. A와 공식 11개 공통, 숫자/순서는 별도.
+
+B https://trendrepo.dev/ 12/30 00:20 UTC = 09:20 KST; Today는 미국 Pacific 자정부터, 기본 Above pace(전일 페이스 초과) 순서. https://trendrepo.dev/about 는 별도 오래된 랭킹 사례도 표시하므로 오늘 보드 기준시각 사용. 관심 행 순위/총/Today/above: 2 gflow4ai 2064/+2064/+2064; 3 plugins 30313/+1779/+1540; 6 tinyasr 6673/+2769/+1287(HTML 표시로 기존 dkaraush/tinyasr와 동일 경로 미확정); 8 ReadmeProof 1189/+1181/+1180; 9 idorbite 1951/+1103/+1104; 10 CIFirstAid 1012/+1003/+1002; 12 everything 17442/+1212/+646; 13 raea 7754/+793/+628; 16 co-op 547/+545/+545; 17 tinydroid 2234/+1217/+527; 22 mobile-runner 788/+524/+384. B는 GitHub star 이력과 독자 페이스 집계를 사용하며 A와 모집단/기간이 다름. B 순위는 일부 관심 행만 기록, bare name과 원본은 설명 일치로 식별한 잠정 매칭(별도 GitHub 원본 접근 확인); 정확 소유자 불명·위험 소프트웨어는 후보 제외. 총량/증가 합산 금지. 외부 값 자체의 신뢰성·급증 원인 미검증.
+
+### 순위 밖 독립 발굴 (중요도순, 분석/제안)
+
+GitHub 공개 repo 검색 8개 분야 created:>=2026-11-30 stars:>=50 is:public, 각 최대 3개: AI coding automation 3, coding agent MCP 3, reverse engineering codegraph 0, n8n workflow automation 1, UI visual regression screenshot 0, software testing security 2, local LLM inference 3, data automation SQL 0. 반환 메타데이터에 생성일/스타 수 없음; 이름만 보고 신규 고유 후보 확정 안 함. 별도 웹 검색 AI 자동화/MCP, 코드그래프·역공학, UI 시각 검증, n8n/워크플로, 보안/테스트, 로컬 추론, SQL/데이터 수행. 개별 후보 이름 검색 및 README/LICENSE/commit/release 검토. 누락 위험: 키워드/검색색인 지연, repo API 생성일 접근 실패, 외부 보드 bare name 매칭 한계. 정확 생성일 없는 것은 추정하지 않음. 3개 동일 제작자 도구의 급상승은 품질·독립성 보장 아님.
+
+| 후보 | 외부 수치/발견 근거 | LICENSE 확인 범위 | HEAD | release 확인 | 요구사항 | 활용·권고·최소 시험 |
+|---|---|---|---|---|---|---|
+| https://github.com/zuhairhalawa/ReadmeProof | B #8, 총 1,189 / Today +1,181 / above +1,180; 2개월령, 정확 생성일 미확인 | MIT | 3db27b86d24215a4e28de15673f037feeced9328 | README npm 0.1.0; GitHub latest Internal Error | Node CLI; 정적 검사 오프라인, 실행 검사는 Docker 전용 | 바로 비교시험: 해총·HAE·IAE_dev 납품 README/실행 지침 검증. 정상/오류 20개 합성 문서, 기존 체크리스트 대비 누락·오탐·시간. 정적 통과와 실제 실행 구분. Docker 경로 제외. |
+| https://github.com/zuhairhalawa/CIFirstAid | B #10, 총 1,012 / Today +1,003 / above +1,002; 2개월령, 정확 생성일 미확인 | MIT | a10308b25eea001f671b6cd36ba859b05ad99446 | README v0.1.0; latest Internal Error | Node/TypeScript; 로컬 저장 로그만, GH 자격증명 연결 불필요 | 바로 비교시험: 해총·HAE·IAE_dev·SOVIA 오류 원인과 근거 줄 압축. 합성 로그 20개, 원인 분류/근거 일치율/토큰/시간; 원인 미확인과 진단 성공 구별. |
+| https://github.com/zuhairhalawa/idorbite | B #9, 총 1,951 / Today +1,103 / above +1,104; 53일령, 정확 생성일 미확인 | MIT | e393baf7677e74ed1404f9b3eebe3790c4042b76 | latest Internal Error; npm 미게시 README | Node 20+; TS 정적 분석, API 키 불필요(저자) | 바로 비교시험: SOVIA/QE·HAE·DBVORA, 승인된 합성 코드 20개에서 권한 경계 누락 탐지율·오탐·시간; 결과는 후보 경고이지 취약점 확정 아님. 실제 대상 호출 금지. |
+| https://github.com/LeoBernazzoli/co-op | B #16, 총 547 / Today +545 / above +545; 14일령. 외부 SilentStars 12/15 14:48 생성(타임존 미표시, API 미확인) | MIT | 13c35a27051eb65eb5ba4b67e8bc183efda09c4f | v2.0.3 (12/28 페이지) | 팀 릴레이·플러그인; 비밀 공유 위험, 실제 환경 미확인 | HOLD: 해총·IAE_dev의 충돌 사전 예측. v2.0.3 이전 암호화 필터 파일 평문 공유 결함 공개; 합성 오프라인 diff 20쌍에서만 충돌 탐지 설계. 릴레이/훅/실코드 공유 금지. |
+| https://github.com/Plicerin/freecode | 웹 발견; 정확 생성일·총 stars·증가 미확인, 최근 12/13 commit | MIT | eae4c57334d2e11563e1d55d319c32f679c85d78 | README 0.1.20 (12/12), GitHub 릴리스 없음 표시(검색 스냅샷) | Node 20+ 또는 Bun; mock 및 Ollama 경로; Docker 실행 경계 제외 | 비교시험: AXI·MLA·EAI/HAE, 같은 합성 과제에서 검증 영수증, 권한 거부, 재시도 및 예산 처리 비교. mock 결과를 모델 성능으로 집계 금지; 기존 실행기 대체 미승인. |
+| https://github.com/zhinea/tinydroid | B #17, 총 2,234 / Today +1,217 / above +527; 1일령. 외부 GitDiscover 12/28 생성, 정확 API 미확인 | PolyForm Noncommercial 1.0.0; README의 개인 개발자 예외 문구와 LICENSE/릴리스 상업 제약 확인 필요 | 97f9aec16dd7eade85f2c5feaa5429af5eb84718 | v0.11.5 (12/29) | Android 11 호환 계층; Windows x64/브라우저; 미서명 및 텔레메트리 | HOLD: REA_APP·HAE 모바일 QA. 저자 Linux 368개 앱 중 169 정상 기능, 179 시작만 확인, 20 실패; 50MB 주장 독립 미검증. 권리·공급망·네트워크 검토 전 설치/업무 적용 금지. |
+| https://github.com/andrew-babo/gflow4ai | B #2, 총 2,064 / Today +2,064 / above +2,064; new today. GitDiscover/Trend Tower 12/29 생성; API 미확인 | MIT 코드; Flow 서비스 약관·크레딧·미디어 권리 별도 | f59c14e683b7ba7df1412496f8bebc94b6df58d5 | README 0.5.15 (12/29); GitHub 릴리스 없음 표시 | Windows 10/11 x64 Chrome, Node 22+/Bun 빌드; 미서명·외부 계정 의존 | HOLD: FFAX·IL LABS Motion 큐 복구/중복 제출 방지 설계 참고. 무료 코드가 무료 생성 의미 아님. 계정·터널·로고 제거·실서비스 자동화 미실행. 합성 작업 큐만 검토. |
+| https://github.com/nassim-arifette/mobile-runner | B #22, 총 788 / Today +524 / above +384; 11일령, 정확 생성일 미확인 | README MIT OR Apache-2.0; LICENSE 경로 404, 전문 미확인 | 461a6ff2cf907197a244971711efe88de84f6c19 | v0.2.0 | Android/iOS 모의 장치; RAM 검사 안내, Windows/iOS 실제 호환 미확인 | HOLD: REA_APP·HAE. 현 PC VM 금지·iOS 환경 제약. 문서 수준 검토만, 승인된 자체 앱의 동일 테스트 계약 비교. |
+| https://github.com/n8n-io/n8n | 공개 12/29 릴리스 별도 발굴; 생성일·총 stars·증가 이번 미확인 | Sustainable Use License / Enterprise 별도 | a6ba875f7f6535e0b5022702e6a98b2edcc4edd3 | n8n@2.50.21 (12/29, ca72e16) | 자체 호스팅·워크플로; 모델과 sandbox 비용 별도 | 비교시험: HAE·UGREEN·DBVORA·PayPal. MCP로 저장된 워크플로 버전도 정리 대상에 포함하는 변경. 합성 버전/복구/보존 계약 시험 제안. 운영 DB·CI 변경 금지. |
+
+추가 원천: https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21 ; https://github.com/LeoBernazzoli/co-op/releases/tag/v2.0.3 ; https://github.com/zhinea/tinydroid/releases/tag/v0.11.5 ; https://github.com/shinyobjectz/raea/releases/tag/v0.2.0 ; https://silentstars.dev/projects/leobernazzoli--co-op/ ; https://gitdiscover.org/repositories/andrew-babo/gflow4ai ; https://gitdiscover.org/repositories/zhinea/tinydroid ; 각 원본 README/LICENSE/releases/latest. README 앞부분/HEAD 9/9, LICENSE 8/9(모바일 404), 4종 latest 태그( co-op, tinydroid, mobile-runner, n8n 특정 릴리스), 2종 GitHub 릴리스 없음, 3종 latest 접근 오류. ReadmeProof/CIFirstAid/idorbite는 CPU-first 후보; Node 요구 버전 일부만 확인. 4GB VRAM/16GB RAM/Windows 환경 적합성 및 개발시간/토큰 절감 UNMEASURED, 직접 실행·설치·외부 계정 연결 금지. raea API 생성 2026-10-18 18:08:48 UTC, API 총 7795는 공식 목록 7745와 별도; FSL 내부 사용/허용 전문 서비스와 경쟁 제공 제한 구분, 제품 대체 HOLD. RAGFlow v1.1.0 단일 프로세스 모드 저자 설명만, 현 PC 호환 미확인. Hermes v1.1.2 기억 변경 리뷰·파일 버전 복구 참고. 사용자 승인 전 권한/운영 변경 없음.
+
+### 기존 프로젝트 연계 분석
+
+| 적용 프로젝트 | 정확한 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| 해총·HAE·IAE_dev | https://github.com/zuhairhalawa/ReadmeProof | README 계약의 파일·스크립트·링크 정적 검증 | 비교시험; Docker 실행 제외 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| 해총·HAE·IAE_dev·SOVIA/QE | https://github.com/zuhairhalawa/CIFirstAid | 로컬 CI 로그 원인·근거 추적·토큰 절감 검증 | 비교시험; 비식별 합성 로그 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| SOVIA/QE·HAE·DBVORA | https://github.com/zuhairhalawa/idorbite | JS/TS API 권한 계약 누락 후보 | 방어적 합성 정적 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| 해총·IAE_dev | https://github.com/LeoBernazzoli/co-op | 변경 충돌 사전 감지·분리 작업 조율 | 공유/릴레이 HOLD; 2.0.3 보안 수정 확인 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| AXI·MLA·EAI·HAE | https://github.com/Plicerin/freecode | 검증 영수증·로컬 모델 어댑터·실행 거부 | mock/실모델 구분 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_APP·HAE | https://github.com/zhinea/tinydroid | 가벼운 Android 호환성·앱 검수 | 권리/텔레메트리/미서명 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_APP·HAE | https://github.com/nassim-arifette/mobile-runner | 모바일 테스트 그룹 및 자원 한도 | 환경·권리 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·IL LABS MOTION | https://github.com/andrew-babo/gflow4ai | 작업 큐 중단 후 중복 없는 재개 | 계정/과금/권리 HOLD; 합성만 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·REA_WEB·IL LABS MOTION | https://github.com/shinyobjectz/raea | 편집 코드·프레임·GPU 렌더 비교 | FSL 경쟁 용도 및 4GB 호환 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| MLA·EAI·DBVORA·SOVIA | https://github.com/infiniflow/ragflow | 문서 검색·인용·단일 프로세스 배치 개념 | 기존 검색 보완; 실제 자원/권리 검증 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| HAE·IAE_dev·MLA | https://github.com/NousResearch/hermes-agent | 기억 변경 검토·파일 복구 UX | 합성 비교; 외부 OAuth/예약 변경 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/pbakaus/impeccable | UI 비평·감사·접근성 기준 | 비교시험; 자동 설치 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_WEB·REA_APP·IAE_dev | https://github.com/HeyPuter/everything | 자체 앱 요구사항/기능 동등성 검수 | 소스·상표·자산 권리 별도; 직접 복제 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.2.1 프레임 순서·끝 상태·타일 좌표 회귀 | 권리 보유 합성 장면 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| HAE·UGREEN·DBVORA·PayPal | https://github.com/n8n-io/n8n | v2.50.21 MCP 저장 버전 정리·보존/복구 검증 | 합성 비교; 실DB·실결제 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+
+KIC·candle_scraper 이번 직접 신규 연계 NO_CHANGE. 이미 있는 Trend Lab 등 다른 repo에 쓰지 않음. [연계 원장](../TECH_PROJECT_LINKAGE.md). 
+
+### 독립 납품 TOP3 — 제안, 기존 후보 보강
+
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 추정 제안가·기간·난이도 | 권리/위험 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| 기존 DEV-06/개발 검수 보강 | https://github.com/zuhairhalawa/ReadmeProof · 2026-12-30 | 소형 개발팀·외주 인수자 | README 3개·설치 계약·파일/줄 근거·정적 검사 보고서 | 4만~12만원 / 1~2일 / 중 | MIT 고지·종속물; 정적 검사만, 명령 자동 실행 금지 | 정상/결함 20개, 실제 설치 검증 별도; 누락·오탐·시간 |
+| 기존 CI 장애 진단 후보(2026-11-20 opensre) 보강 | https://github.com/zuhairhalawa/CIFirstAid · 2026-12-30 | 소형 SaaS·개발팀 | 비밀 제거 로그 최대 5개·원인/근거 줄·재현 계획 | 6만~18만원 / 1~3일 / 중 | MIT 고지·종속물·로그 권리; 원격 GH 연동 제외 | 단순 요약보다 원인 증거, 합성 로그 20개와 비밀 마스킹·오탐 |
+| 기존 DEV-01 코드 보안 감사 보강 | https://github.com/zuhairhalawa/idorbite · 2026-12-30 | 자체 JS/TS API 운영팀 | 승인된 사본의 권한 일관성 검토표·근거·수정 권고 | 8만~25만원 / 2~4일 / 중상 | MIT 고지·종속물, 고객 코드 외부 전송/실서비스 호출 금지 | 정답 합성 권한 계약 20개 및 오탐 검수; 정적 후보와 확인된 결함 구분 |
+
+가격은 50% 정책 고려한 제안가 가설, 기간 추정. 제품 개발·고객 수요·권리/재배포 전문·실행 미검증, 사전 게이트 UNASSESSED/출시 HOLD. 새 SKU 0. 납품물은 기존 내부 repo 없이 별도 작성할 수 있는 보고서 가설이다. 오늘은 합성 시험 설계만, 코드/설치/실서비스/CI/배포/권한/유료 API 변경 없음. 사용자 개인정보·고객 코드 미기록.

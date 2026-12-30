@@ -376,3 +376,26 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | 12/14 | llmfit | AXI | 4GB GPU·16GB RAM 환경에서 추천과 실제 메모리 사용량 비교 |
 | 12/15~16 | HyperFrames | FFAX·IL LABS MOTION | 자체 원본의 자막 변경 시간과 프레임 오류 비교 |
 | 12/28 | 문서 구조화 | DBVORA·MatchDesk | 합성 문서의 필드 누락과 원본 행 추적률 측정 |
+
+
+## 2026-12-30
+
+| 적용 프로젝트 | 정확한 원본 URL | 활용 기능 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| 해총·HAE·IAE_dev | https://github.com/zuhairhalawa/ReadmeProof | README 계약의 파일·스크립트·링크 정적 검증 | 비교시험; Docker 실행 제외 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| 해총·HAE·IAE_dev·SOVIA/QE | https://github.com/zuhairhalawa/CIFirstAid | 로컬 CI 로그 원인·근거 추적·토큰 절감 검증 | 비교시험; 비식별 합성 로그 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| SOVIA/QE·HAE·DBVORA | https://github.com/zuhairhalawa/idorbite | JS/TS API 권한 계약 누락 후보 | 방어적 합성 정적 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| 해총·IAE_dev | https://github.com/LeoBernazzoli/co-op | 변경 충돌 사전 감지·분리 작업 조율 | 공유/릴레이 HOLD; 2.0.3 보안 수정 확인 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| AXI·MLA·EAI·HAE | https://github.com/Plicerin/freecode | 검증 영수증·로컬 모델 어댑터·실행 거부 | mock/실모델 구분 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_APP·HAE | https://github.com/zhinea/tinydroid | 가벼운 Android 호환성·앱 검수 | 권리/텔레메트리/미서명 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_APP·HAE | https://github.com/nassim-arifette/mobile-runner | 모바일 테스트 그룹 및 자원 한도 | 환경·권리 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·IL LABS MOTION | https://github.com/andrew-babo/gflow4ai | 작업 큐 중단 후 중복 없는 재개 | 계정/과금/권리 HOLD; 합성만 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·REA_WEB·IL LABS MOTION | https://github.com/shinyobjectz/raea | 편집 코드·프레임·GPU 렌더 비교 | FSL 경쟁 용도 및 4GB 호환 HOLD | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| MLA·EAI·DBVORA·SOVIA | https://github.com/infiniflow/ragflow | 문서 검색·인용·단일 프로세스 배치 개념 | 기존 검색 보완; 실제 자원/권리 검증 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| HAE·IAE_dev·MLA | https://github.com/NousResearch/hermes-agent | 기억 변경 검토·파일 복구 UX | 합성 비교; 외부 OAuth/예약 변경 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/pbakaus/impeccable | UI 비평·감사·접근성 기준 | 비교시험; 자동 설치 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| REA_WEB·REA_APP·IAE_dev | https://github.com/HeyPuter/everything | 자체 앱 요구사항/기능 동등성 검수 | 소스·상표·자산 권리 별도; 직접 복제 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| FFAX·REA_WEB | https://github.com/0x0funky/agent-sprite-forge | v1.2.1 프레임 순서·끝 상태·타일 좌표 회귀 | 권리 보유 합성 장면 비교 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+| HAE·UGREEN·DBVORA·PayPal | https://github.com/n8n-io/n8n | v2.50.21 MCP 저장 버전 정리·보존/복구 검증 | 합성 비교; 실DB·실결제 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
+
+15행 제안, KIC·candle_scraper NO_CHANGE. 제품 실제 코드·설치·실환경·비용 검증 NOT_RUN/UNMEASURED. 기존 원장과 다른 브랜치 보존.

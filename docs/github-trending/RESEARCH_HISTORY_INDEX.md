@@ -528,3 +528,23 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 12/06~16의 이름만 남은 외부 관측은 [날짜별 기록](2026-12/DAILY.md)을 참조한다. 소유자를 추정해 새 저장소로 집계하지 않는다.
 
 12/28 SrcLog 주간 추정 8개 중 기존 원장과 경로가 일치하는 7개는 중복 추가하지 않았다. https://github.com/serverless-stack/blood 는 당시 외부 표기이며 기존 anomalyco/blood와 동일한지 미확인이다. 독립 신규 건수에서 제외한다. 원본·라이선스·실행 미검증.
+
+
+## 2026-12-30 — 신규 원본 조사 이력
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/shinyobjectz/raea | 2026-12-30 | 공식 Today +222, 총 7745; README·LICENSE 원문 일부 FSL-1.1-ALv2; 경쟁 용도 제한; HEAD 5f761ae65c7e409565887e58dceea9791af5322e; v0.2.0 (12/13); 실행 NOT_RUN |
+| https://github.com/infiniflow/ragflow | 2026-12-30 | 공식 Today +273, 총 96653; README·LICENSE 원문 일부 Apache-2.0; HEAD a14bbb40cd8f6eacf50d60d7b4f78a60b74514e9; v1.1.0 (12/07); 실행 NOT_RUN |
+| https://github.com/HeyPuter/everything | 2026-12-30 | 공식 Today +865, 총 17423; README·LICENSE 원문 일부 MIT; HEAD 29453aee8ca22aa6128d7eb7a5e91353de000631; GitHub 릴리스 없음 표시; 실행 NOT_RUN |
+| https://github.com/NousResearch/hermes-agent | 2026-12-30 | 공식 Today +365, 총 277492; README·LICENSE 원문 일부 MIT; OAuth 클라이언트/제3자 자격증명 별도; HEAD f223df8517064b0de196b200baca8951f400c3d4; v1.1.2 (12/27 notes, 12/28 페이지); 실행 NOT_RUN |
+| https://github.com/zuhairhalawa/ReadmeProof | 2026-12-30 | B #8, 총 1,189 / Today +1,181 / above +1,180; 2개월령, 정확 생성일 미확인; README·LICENSE 확인 범위 MIT; HEAD 3db27b86d24215a4e28de15673f037feeced9328; README npm 0.1.0; GitHub latest Internal Error; 실행 NOT_RUN |
+| https://github.com/zuhairhalawa/CIFirstAid | 2026-12-30 | B #10, 총 1,012 / Today +1,003 / above +1,002; 2개월령, 정확 생성일 미확인; README·LICENSE 확인 범위 MIT; HEAD a10308b25eea001f671b6cd36ba859b05ad99446; README v0.1.0; latest Internal Error; 실행 NOT_RUN |
+| https://github.com/zuhairhalawa/idorbite | 2026-12-30 | B #9, 총 1,951 / Today +1,103 / above +1,104; 53일령, 정확 생성일 미확인; README·LICENSE 확인 범위 MIT; HEAD e393baf7677e74ed1404f9b3eebe3790c4042b76; latest Internal Error; npm 미게시 README; 실행 NOT_RUN |
+| https://github.com/LeoBernazzoli/co-op | 2026-12-30 | B #16, 총 547 / Today +545 / above +545; 14일령. 외부 SilentStars 12/15 14:48 생성(타임존 미표시, API 미확인); README·LICENSE 확인 범위 MIT; HEAD 13c35a27051eb65eb5ba4b67e8bc183efda09c4f; v2.0.3 (12/28 페이지); 실행 NOT_RUN |
+| https://github.com/Plicerin/freecode | 2026-12-30 | 웹 발견; 정확 생성일·총 stars·증가 미확인, 최근 12/13 commit; README·LICENSE 확인 범위 MIT; HEAD eae4c57334d2e11563e1d55d319c32f679c85d78; README 0.1.20 (12/12), GitHub 릴리스 없음 표시(검색 스냅샷); 실행 NOT_RUN |
+| https://github.com/zhinea/tinydroid | 2026-12-30 | B #17, 총 2,234 / Today +1,217 / above +527; 1일령. 외부 GitDiscover 12/28 생성, 정확 API 미확인; README·LICENSE 확인 범위 PolyForm Noncommercial 1.0.0; README의 개인 개발자 예외 문구와 LICENSE/릴리스 상업 제약 확인 필요; HEAD 97f9aec16dd7eade85f2c5feaa5429af5eb84718; v0.11.5 (12/29); 실행 NOT_RUN |
+| https://github.com/andrew-babo/gflow4ai | 2026-12-30 | B #2, 총 2,064 / Today +2,064 / above +2,064; new today. GitDiscover/Trend Tower 12/29 생성; API 미확인; README·LICENSE 확인 범위 MIT 코드; Flow 서비스 약관·크레딧·미디어 권리 별도; HEAD f59c14e683b7ba7df1412496f8bebc94b6df58d5; README 0.5.15 (12/29); GitHub 릴리스 없음 표시; 실행 NOT_RUN |
+| https://github.com/nassim-arifette/mobile-runner | 2026-12-30 | B #22, 총 788 / Today +524 / above +384; 11일령, 정확 생성일 미확인; README·LICENSE 확인 범위 README MIT OR Apache-2.0; LICENSE 경로 404, 전문 미확인; HEAD 461a6ff2cf907197a244971711efe88de84f6c19; v0.2.0; 실행 NOT_RUN |
+
+신규 고유 URL 12개(기존 원장의 URL 문자열 기준 중복 제거); 기존 URL 8개 재관찰 상세는 [일간 조사](2026-12/DAILY.md#daily-2026-12-30). 외부 bare name 중 원본 불확실한 항목은 신규 집계 제외. 69개 역사 원장 보존.
