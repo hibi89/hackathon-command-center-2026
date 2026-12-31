@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "rentmaru-20270101-01",
+  "owner": "hibi89",
+  "names": [
+    "RentMaru"
+  ],
+  "project": "RentMaru | 렌트마루 · 독립 상가 임대 전략 및 공백상권 분석 프로젝트",
+  "visibility": "public",
+  "approval": "owner-requested-create-and-bootstrap-only"
+}
