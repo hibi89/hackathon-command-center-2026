@@ -548,3 +548,20 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/nassim-arifette/mobile-runner | 2026-12-30 | B #22, 총 788 / Today +524 / above +384; 11일령, 정확 생성일 미확인; README·LICENSE 확인 범위 README MIT OR Apache-2.0; LICENSE 경로 404, 전문 미확인; HEAD 461a6ff2cf907197a244971711efe88de84f6c19; v0.2.0; 실행 NOT_RUN |
 
 신규 고유 URL 12개(기존 원장의 URL 문자열 기준 중복 제거); 기존 URL 8개 재관찰 상세는 [일간 조사](2026-12/DAILY.md#daily-2026-12-30). 외부 bare name 중 원본 불확실한 항목은 신규 집계 제외. 69개 역사 원장 보존.
+
+
+## 2026-12-31 — 신규 원본 색인 및 중요 변경
+
+| 원본 URL | 조사일 | 검증 수준 |
+|---|---|---|
+| https://github.com/OpenBMB/VoxCPM | 2026-12-31 | 공식 Today; README 앞부분·LICENSE Apache-2.0·commit 300e4260b509066151d623dc9c0aa922cf82232b·release 2.0.3; 실행 NOT_RUN |
+| https://github.com/coreyhaines31/marketingskills | 2026-12-31 | 공식 Today; README 앞부분·LICENSE MIT·commit 47035bbd89c1b472dc54c011189d234d68e9c234·release v2.14.66; 실행 NOT_RUN |
+| https://github.com/physicsdolphin/nv-uefi-unlocker | 2026-12-31 | 공식 Today; README 앞부분·LICENSE GPL-2.0 본문·commit d2d0646fe53f634df5a9f491d8abfbcf4f780cc3·release v2.2.1; 실행 NOT_RUN |
+| https://github.com/togg53192-cmd/jailbreaks | 2026-12-31 | 공식 Today; README 앞부분·LICENSE 미확인·commit bebb230c4cc3960e17da0aedbefb2757298558f4·release 게시 릴리스 없음; 실행 NOT_RUN |
+| https://github.com/DeadInternetStudios/wet-pixels | 2026-12-31 | TrendRepo #1 1,806/+1,806all(신규), 외부 Trend Tower 12/30 생성·1,429 stars(별도 스냅샷), 정확 API 생성시각 미확인; README·MIT LICENSE·HEAD 43d41088d260bf9024a34468a14c3b249dafde9c; v0.2.0-alpha.1 12/30 표시, 프리릴리스; Python 3.10+/Pillow 10+, Windows 안내 확인; 조명 렌더 Godot 4.8 및 GPU 필요. 자체 스프라이트 3종에서 기존 도구와 프레임/피벗·렌더/수정 시간 비교; 실행 NOT_RUN |
+| https://github.com/poteto/brainmaxxing | 2026-12-31 | TrendRepo #13 1,070/Today +402/above +368, 10개월령; 정확 생성일 미확인; README·MIT LICENSE·HEAD ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc; latest 접근 실패; Markdown vault, Claude Code hooks; Codex 호환 미확인. 원리만 합성 기억 30건 비교; 세션 원문 수집/훅 설치 금지; 실행 NOT_RUN |
+| https://github.com/A7s-AI/a7s-builder | 2026-12-31 | 최근 30일 GitHub 검색 후보; 12/18 발표 자료; 정확 생성일/현재 총 stars/증가 미확인(2주 전 웹 118 stars); README·MIT LICENSE·HEAD 88de6702858e4d7497622851ee4fbb059d715b75; v1.8.0; Node 24+/pnpm, 로컬 프리뷰와 서비스 운영 비용 분리. Cloudflare·결제·원격 AI 필요 가능, 실제 도입 HOLD; 로컬 합성 설계의 모듈 경계만 검토; 실행 NOT_RUN |
+| https://github.com/deusyu/translate-book | 2026-12-31 | TrendRepo #16 2,948/Today +287/above +281, 9개월령; 정확 생성일 미확인; README·MIT LICENSE·HEAD b1873731cb2de47a9cac8a1ffa8ebf71c00e78c1; v2.8.0; Python 3.9+, Pandoc, Calibre, Windows WSL 명시; 현 환경 직접 적용 HOLD. 문단 정렬·용어집·재개 구조만 비교, 번역권·외부 모델 비용 별도; 실행 NOT_RUN |
+| https://github.com/DietrichGebert/ponytail | 2026-12-31 | Radar 외부 목록 관찰만; README/LICENSE/commit/release 개별 NOT_RUN |
+
+신규 고유 URL 9개(기존 인덱스 URL 대조). 기존 TinyASR: Apache-2.0 변경 근거 https://github.com/dkaraush/tinyasr/issues/80 ; 최신 HEAD c2e03f26442ab2e4b9e14c3919a85eede2f86d84, HF LICENSE 전문 미확인. 기존 Agent WeChat 개발 중단/릴리스 삭제, MinerU 4.5.8 및 n8n 릴리스 변화는 [일간](2026-12/DAILY.md#daily-2026-12-31). 기존 69개 보존. 실행 NOT_RUN.

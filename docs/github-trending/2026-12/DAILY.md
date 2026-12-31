@@ -1474,3 +1474,109 @@ KIC·candle_scraper 이번 직접 신규 연계 NO_CHANGE. 이미 있는 Trend L
 | 기존 DEV-01 코드 보안 감사 보강 | https://github.com/zuhairhalawa/idorbite · 2026-12-30 | 자체 JS/TS API 운영팀 | 승인된 사본의 권한 일관성 검토표·근거·수정 권고 | 8만~25만원 / 2~4일 / 중상 | MIT 고지·종속물, 고객 코드 외부 전송/실서비스 호출 금지 | 정답 합성 권한 계약 20개 및 오탐 검수; 정적 후보와 확인된 결함 구분 |
 
 가격은 50% 정책 고려한 제안가 가설, 기간 추정. 제품 개발·고객 수요·권리/재배포 전문·실행 미검증, 사전 게이트 UNASSESSED/출시 HOLD. 새 SKU 0. 납품물은 기존 내부 repo 없이 별도 작성할 수 있는 보고서 가설이다. 오늘은 합성 시험 설계만, 코드/설치/실서비스/CI/배포/권한/유료 API 변경 없음. 사용자 개인정보·고객 코드 미기록.
+
+
+## DAILY-2026-12-31
+
+조사 시작 2026-12-31 10:00 KST 무렵; 개별 조회시각은 회차 내, 초 단위 미확인. PARTIAL: 공식 Today 16개, 17~20 미표시. 기준 daily HEAD 56ca6ef8815c8611b5559783c6b504077609059d. 중앙 HEAD c7157e09dc838a4552887b2bc07074aff9d65bbe AGENTS·정본 §0J/§0E·STATUS/HANDOFF 및 일간 정책/BRANCH_README·기존 30개 마스터·69개 원본 누적 원장 조회. 제품별 실제 최신 코드 비교는 NOT_RUN. 기존 이력 보존.
+
+### 사실 — 공식 Today (언어 전체)
+출처 https://github.com/trending 직접 페이지 표시 순서; 검색 색인 및 외부와 숫자 차이 때문에 혼합하지 않음. 표시 증가량 합계 +17516. README 앞부분 16/16 조회, LICENSE 원문 앞부분 14/16 식별(1,16 미확인), 최근 커밋 API 16/16(최근 조회 결과; 릴리스와 같은 SHA라고 가정하지 않음), latest 태그 13/16, 3개는 게시 릴리스 없음 표시. 각 원본 /README.md·/LICENSE(또는 LICENSE.md)·/commits·/releases/latest 참고. 실제 실행·종속 라이선스 감사 NOT_RUN.
+
+| 공식 순위 | 원본 | 총 stars | Today 증가 | 기능/사례 | LICENSE 일부 | 최근 commit | release |
+|---:|---|---:|---:|---|---|---|---|
+| 1 | https://github.com/cursor/plugins | 32610 | +2631 | 개발 도구 플러그인 규격·통합 | 미확인 | af458a9b16b38f5777f6961c27cd628910380dfa | 게시 릴리스 없음 |
+| 2 | https://github.com/0x0funky/agent-sprite-forge | 14735 | +2252 | 2D 캐릭터·맵·게임 그래픽 제작 | MIT | b04eff2879d7197150dc0cc62ced638d3f0ddeb8 | v1.2.1 |
+| 3 | https://github.com/mattpocock/skills | 362352 | +1703 | 개발 절차·요구 분석·테스트 스킬 | MIT | 558baad362af1352fb24c7998d758ba15ed8d581 | v1.3.2 |
+| 4 | https://github.com/OpenBMB/VoxCPM | 46671 | +487 | 다국어 음성 합성·동의 기반 음성 디자인 | Apache-2.0 | 300e4260b509066151d623dc9c0aa922cf82232b | 2.0.3 |
+| 5 | https://github.com/pbakaus/impeccable | 133977 | +1077 | UI 비평·디자인 품질 점검 | Apache-2.0 | 98b3a9d307d5e2477bac5fba66b557c8728bf3ad | engine-v0.1.58 |
+| 6 | https://github.com/BitterSecurity/Decepticon | 32052 | +2028 | 보안 평가 연구; 승인된 방어 범위만 | Apache-2.0 | 39dea04949ec9016cb6cc844dfae36e1689861f2 | v2.2.2 |
+| 7 | https://github.com/infiniflow/ragflow | 97195 | +626 | 문서 검색·근거 연결 인프라 | Apache-2.0 | 74473e9631c37846ea3b9236a988f1abd47eb3e6 | v1.1.0 |
+| 8 | https://github.com/thisnick/agent-wechat | 5774 | +978 | 메신저 연동; 현재 개발 중단·릴리스 제거 | MIT | a85312d07758d66836d1b88b3ca93579ea4bde2a | 게시 릴리스 없음 |
+| 9 | https://github.com/coreyhaines31/marketingskills | 69905 | +409 | 카피·SEO·전환 분석 절차 | MIT | 47035bbd89c1b472dc54c011189d234d68e9c234 | v2.14.66 |
+| 10 | https://github.com/opendatalab/MinerU | 89686 | +487 | 문서 표·OCR·구조 추출 | Apache-2.0+추가 조건 | 60228aa09f6cddd46949b95759aeeb2cb1ea2473 | 4.5.8 |
+| 11 | https://github.com/firecrawl/firecrawl | 226364 | +504 | 허가된 웹 자료 구조화 | AGPL-3.0 | fb17b5f2203761c76769d57e5216b890d60b775a | v2.11.0 |
+| 12 | https://github.com/obra/superpowers | 346103 | +580 | 재사용 가능한 개발 방법론 | MIT | 522986dabe61efd8bee711a6ffe30df679cf6195 | v7.1.0 |
+| 13 | https://github.com/physicsdolphin/nv-uefi-unlocker | 5818 | +1217 | GPU 펌웨어 변경 연구; 위험으로 제외 | GPL-2.0 본문 | d2d0646fe53f634df5a9f491d8abfbcf4f780cc3 | v2.2.1 |
+| 14 | https://github.com/yushui2022/Moltskin-Browser | 2797 | +600 | 브라우저 프로필 격리; 우회 기능 제외 | MIT | 39d00ea93ec7dd7d64aa4e3f9a9dff0da6dd0e68 | v1.0.21 |
+| 15 | https://github.com/NousResearch/hermes-agent | 278198 | +779 | 개인 에이전트·기억 관리 | MIT | 932ca7f918800d141232facbfdbbed7cbafcdc64 | v1.1.2 |
+| 16 | https://github.com/togg53192-cmd/jailbreaks | 32913 | +1158 | 안전 정책 우회 자료; 연구/상품 제외 | 미확인 | bebb230c4cc3960e17da0aedbefb2757298558f4 | 게시 릴리스 없음 |
+|17~20|미표시|미확인|미확인|—|NOT_RUN|NOT_RUN|NOT_RUN|
+
+### 외부 별도 관측
+A https://trending.ddewhurst.com/ 12/31 00:00 UTC=09:00 KST, 16개, 표시 합계 +17,262. 사이트는 GitHub Trending과 API 원자료 이용, 독립 인기 증거 아님. 일간 stars today 정렬.
+| 외부 순위 | repo | 총 스타 | 표시 증가 |
+|---:|---|---:|---:|
+| 1 | https://github.com/cursor/plugins | 32614 | +2574 |
+| 2 | https://github.com/0x0funky/agent-sprite-forge | 14738 | +2326 |
+| 3 | https://github.com/BitterSecurity/Decepticon | 32057 | +2052 |
+| 4 | https://github.com/mattpocock/skills | 362353 | +1689 |
+| 5 | https://github.com/physicsdolphin/nv-uefi-unlocker | 5822 | +1170 |
+| 6 | https://github.com/togg53192-cmd/jailbreaks | 32916 | +1164 |
+| 7 | https://github.com/pbakaus/impeccable | 133977 | +1065 |
+| 8 | https://github.com/thisnick/agent-wechat | 5774 | +1024 |
+| 9 | https://github.com/NousResearch/hermes-agent | 278200 | +776 |
+| 10 | https://github.com/infiniflow/ragflow | 97196 | +635 |
+| 11 | https://github.com/obra/superpowers | 346104 | +541 |
+| 12 | https://github.com/yushui2022/Moltskin-Browser | 2798 | +520 |
+| 13 | https://github.com/firecrawl/firecrawl | 226364 | +515 |
+| 14 | https://github.com/OpenBMB/VoxCPM | 46672 | +495 |
+| 15 | https://github.com/opendatalab/MinerU | 89687 | +403 |
+| 16 | https://github.com/coreyhaines31/marketingskills | 69905 | +313 |
+
+B https://trendrepo.dev/ 12/31 00:20 UTC=09:20 KST, US Pacific 12/30 00:00부터 일부 일간 창; Above pace 정렬. 선별 표시 #1 wet-pixels 1806/+1806all/above +1806, #6 blood 28777/+3825/above +1027, #9 tinyasr 11799/+3547/above +587, #13 brainmaxxing 1070/+402/above +368, #16 translate-book 2948/+287/above +281. 의심스러운 배포·게임 우회 관련 항목 제외. 원본 미식별 후보는 확정하지 않음. https://trendrepo.dev/about 방법론과 표 지표 분리; all은 전체 스타.
+
+C https://zhuikan.com/b/daily 12/31 보드, UTC 02/14 스냅샷 차분(정확 표본 시각 미확인; 10시 KST 이후 시각으로 가정하지 않음). 별도 독립 수집 설명 확인, warming up 안내 병기. 표시 상위 10개만 발췌.
+| 외부 순위 | repo | 총 스타 | 표시 증가 |
+|---:|---|---:|---:|
+| 1 | https://github.com/stablyai/orca | 225691 | +2903 |
+| 2 | https://github.com/anomalyco/blood | 28110 | +2848 |
+| 3 | https://github.com/dkaraush/tinyasr | 11329 | +2646 |
+| 4 | https://github.com/cursor/plugins | 32448 | +2267 |
+| 5 | https://github.com/morluto/rea | 517030 | +1541 |
+| 6 | https://github.com/togg53192-cmd/jailbreaks | 32810 | +1315 |
+| 7 | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | 176546 | +840 |
+| 8 | https://github.com/BitterSecurity/Decepticon | 31874 | +811 |
+| 9 | https://github.com/DietrichGebert/ponytail | 222591 | +787 |
+| 10 | https://github.com/Ray-lea/Argus | 45229 | +775 |
+
+B와 C는 별도 집계 방식의 교차 관측; TinyASR·blood 상승이 공통이며 수치를 합산하지 않음.
+
+### 추가 독립 발굴·분석
+GitHub 공개 검색 created:>=2026-12-01 stars:>=50 is:public 조건으로 8개 주제(AI 개발 자동화, 코딩 agent MCP, 역공학 codegraph, n8n workflow, UI visual regression, security testing, local LLM inference, data automation) 각 최대 4개 조회. 역공학·UI 0건; 나머지 결과는 이름만 반환되어 생성일·총수 독립 확인 미완. 웹 8개 주제 키워드 검색과 정확한 후보명 재검색 수행. 최신 날짜 포함 다중 검색은 n8n 쪽에 편중됐으며 후보별 전수 발견·정확 생성일은 PARTIAL. 최근 생성일 API 직접 접근 오류; 외부 날짜는 별도 표기. 확인 회차 10:00 KST 무렵. 아래 6개는 공식 TOP16과 별개이며 이전 소개 중 유의미한 변화만 재기록.
+
+| 원본 | 관측 근거 | 확인한 원본/버전 | 환경·비용·검증 |
+|---|---|---|---|
+| https://github.com/dkaraush/tinyasr | 기존 재평가; TrendRepo #9 11,799 / Today +3,547 / 7d +11,267 / above +587; Radar #3 별도 11,329/+2,646; 51일령, 정확 생성일 미확인 | README·Apache-2.0 LICENSE 앞부분·HEAD c2e03f26442ab2e4b9e14c3919a85eede2f86d84; 릴리스 없음. 12/30 제작자 변경 확인; HF 카드 Apache-2.0, HF LICENSE 접근 실패 | Rust x86 CPU/WASM; 파일 30~38MiB, 최신 README RAM 약 120MiB(저자 주장). 종속물·훈련데이터 권리/고정 SHA 확인 후 Whisper 비교 |
+| https://github.com/DeadInternetStudios/wet-pixels | TrendRepo #1 1,806/+1,806all(신규), 외부 Trend Tower 12/30 생성·1,429 stars(별도 스냅샷), 정확 API 생성시각 미확인 | README·MIT LICENSE·HEAD 43d41088d260bf9024a34468a14c3b249dafde9c; v0.2.0-alpha.1 12/30 표시, 프리릴리스 | Python 3.10+/Pillow 10+, Windows 안내 확인; 조명 렌더 Godot 4.8 및 GPU 필요. 자체 스프라이트 3종에서 기존 도구와 프레임/피벗·렌더/수정 시간 비교 |
+| https://github.com/poteto/brainmaxxing | TrendRepo #13 1,070/Today +402/above +368, 10개월령; 정확 생성일 미확인 | README·MIT LICENSE·HEAD ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc; latest 접근 실패 | Markdown vault, Claude Code hooks; Codex 호환 미확인. 원리만 합성 기억 30건 비교; 세션 원문 수집/훅 설치 금지 |
+| https://github.com/A7s-AI/a7s-builder | 최근 30일 GitHub 검색 후보; 12/18 발표 자료; 정확 생성일/현재 총 stars/증가 미확인(2주 전 웹 118 stars) | README·MIT LICENSE·HEAD 88de6702858e4d7497622851ee4fbb059d715b75; v1.8.0 | Node 24+/pnpm, 로컬 프리뷰와 서비스 운영 비용 분리. Cloudflare·결제·원격 AI 필요 가능, 실제 도입 HOLD; 로컬 합성 설계의 모듈 경계만 검토 |
+| https://github.com/deusyu/translate-book | TrendRepo #16 2,948/Today +287/above +281, 9개월령; 정확 생성일 미확인 | README·MIT LICENSE·HEAD b1873731cb2de47a9cac8a1ffa8ebf71c00e78c1; v2.8.0 | Python 3.9+, Pandoc, Calibre, Windows WSL 명시; 현 환경 직접 적용 HOLD. 문단 정렬·용어집·재개 구조만 비교, 번역권·외부 모델 비용 별도 |
+| https://github.com/n8n-io/n8n | 기존 중요 릴리스; 생성일/총 stars/기간 증가 미확인 | 12/30 v2.50.22, stable 3.7.8, beta 3.8.4 공개 릴리스 확인; 이번 README/LICENSE/HEAD NOT_RUN | IME 표현식 유지·워크플로 목록 성능·테스트 실행 경계 개선; 기존 fair-code 상용 호스팅 제한·실환경 확인 전 도입 HOLD |
+
+핵심 TOP3: 1) TinyASR 재평가 — https://github.com/dkaraush/tinyasr/activity 및 https://github.com/dkaraush/tinyasr/issues/80 (12/30 제작자 Apache-2.0 변경 설명), https://huggingface.co/TelegramMessenger/TinyASR 카드 확인. 기존 12/29 GPL 기록 보존, 신규 버전 권리 재검토. 모델 원문 LICENSE 접근 실패·종속 데이터 권리 미완료. T05 합성/권리 확보 음성 30건 Whisper 대비 CER/RTF/RSS·타이밍; 2) Wet Pixels — https://github.com/DeadInternetStudios/wet-pixels/releases/tag/v0.2.0-alpha.1 및 https://github.com/DeadInternetStudios/wet-pixels/blob/main/docs/install.md, MIT 변경 프리릴리스(렌더러 변경 없음). 자체 장면 3개 비교. 3) Brainmaxxing — 기억 30개에 수정·철회·출처 충돌 삽입, 기존 기억 방식 대비 최신 사실 회수·폐기정보 오사용·토큰/시간 비교. 자동 훅/실제 채팅/권한 변경 금지. 모두 시험 권고 또는 HOLD이지 실행 결과 아님.
+
+중요 변화: Agent WeChat README 개발 중단/다운로드 제거, https://github.com/thisnick/agent-wechat/releases 릴리스 없음. 높은 인기에도 신규 채택 HOLD. MinerU https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8-released 12/30 혼합 방향 스캔·누락 표·중복 문자 개선. n8n https://github.com/n8n-io/n8n/releases 12/30 업데이트. GTX1050Ti 4GB에 UEFI 변경 도구는 적합 근거 없음, 시스템 변경 금지. 브라우저 우회 및 안전 우회 자료 도입 제외. VoxCPM 모델 사양·가중치 권리 미검토로 신규 도입 보류. 기타 동일 기능/릴리스 반복 추천하지 않음. 절감 효과 UNMEASURED.
+
+### 기존 프로젝트 연계 (제안)
+| 적용 프로젝트 | 기술 원본 URL | 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| IL LABS MOTION·AXI | https://github.com/dkaraush/tinyasr | Apache-2.0 변경된 코드와 가중치 기준 한국어 전사·타임스탬프 | T05 기존 비교시험의 권리 재검토 우선; 실측 전 도입 금지 | README·LICENSE 일부·commit·HF 카드 확인; 제품/Windows/권리 전문 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/DeadInternetStudios/wet-pixels | 동일 스프라이트에 조명·날씨·피벗 데이터 적용 | 기존 Sprite Forge/렌더러 대조; 알파·GPU 검증 | README·MIT 일부·commit·pre-release·설치문서 확인; 제품/Windows/실행 NOT_RUN |
+| 해총·HAE·AXI·MLA·EAI | https://github.com/poteto/brainmaxxing | 기억 정리·철회·출처·원칙 변경 감사 | 기존 기억 비교시험 보강, 훅 설치/실채팅 반출 금지 | README·MIT 일부·commit 확인; release 미확인; 제품/Windows NOT_RUN |
+| HAE·IAE_dev·PayPal | https://github.com/A7s-AI/a7s-builder | 승인된 합성 앱 설계의 모듈·결제 상태·로컬 프리뷰 분리 | 문서 비교; 외부 계정·배포·실결제 HOLD | README·MIT 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| DBVORA·MLA·EAI | https://github.com/deusyu/translate-book | 문단 정렬·용어집·중단 후 재개 | 자체 문서 합성 비교 설계; WSL·모델 비용 HOLD | README·MIT 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| DBVORA·SOVIA·RuleLens | https://github.com/opendatalab/MinerU | 4.5.8 회전 페이지·분할 표·중복 텍스트 수정 회귀 | 합성 문서 비교; 추가 상업 조건 HOLD | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.22 IME/목록 필터·3.7.8 테스트 경계 회귀 | 문서 비교; 제품 버전 변경/실결제 금지 | 릴리스 확인; README/LICENSE/HEAD·제품/Windows NOT_RUN |
+| HAE·LA | https://github.com/thisnick/agent-wechat | 외부 메신저 종속 도구의 유지보수 중단 대응 | 신규 채택 HOLD; 대체 검토, 기존 연동 임의 변경 없음 | README·MIT 일부·commit·릴리스 제거 확인; 제품/Windows NOT_RUN |
+
+KIC·candle_scraper 신규 연계 NO_CHANGE. 나머지 반복 기술은 변경 근거 없는 재추천 생략. [전체 연계 원장](../TECH_PROJECT_LINKAGE.md). 제품 실제 구현/도입·독립 검증 아님.
+
+### 독립 납품 TOP3 (기존 후보 보강)
+| 기존 후보 | 원본·조사일 | 고객 | 납품물 | 가격·기간·난이도 추정 | 권리/위험 | 차별화·검증 |
+|---|---|---|---|---|---|---|
+| 기존 로컬 음성 녹취·자막 보강 | https://github.com/dkaraush/tinyasr · 2026-12-31 | 영상 제작자·강의자 | 권리 보유 오디오 SRT·텍스트·타이밍 오류표 | 5~15만원 / 1~3일 / 중 | 최신 Apache-2.0 확인; 구 GPL판과 구분, HF LICENSE 전문·훈련자료·종속권리 검토 | Whisper 대비 합성/권리 보유 한국어 30건 CER·RTF·RSS·타이밍 |
+| 기존 MEDIA-03/게임 자산 연구 보강 | https://github.com/DeadInternetStudios/wet-pixels · 2026-12-31 | 자체 IP 보유 인디 게임팀 | 자체 캐릭터 3종 스프라이트·프레임 메타데이터·조명 비교본 | 6~20만원 / 2~4일 / 중상 | MIT 고지; 샘플·에셋 별도 권리·알파 버전 | 기존 제작 방식과 동일 자산 프레임/피벗·수정 시간·Godot 4.8 검증 |
+| 기존 AI-02/문서 구조화 보강 | https://github.com/opendatalab/MinerU · 2026-12-31 | 소형 문서관리팀 | 고객 권리 보유 표/문서의 Markdown·JSON 및 원문 대조표 | 5~15만원 / 1~3일 / 중상 | Apache-2.0 추가 조항, 상용 및 모델 권리 확인 전 판매 HOLD | 회전·분할 표 20개, 누락·중복·페이지 정합성·RAM |
+
+가격은 제안가 추정(기존 정책의 50% 고려), 시장 수요·기간·성능 실측 없음, 신규 SKU 0, 출시 HOLD. 제품 코드·CI·배포·권한·고객 원본·유료 호출·설치 변경 없음. 타 브랜치 쓰기 없음.

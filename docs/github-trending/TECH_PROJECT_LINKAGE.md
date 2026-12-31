@@ -399,3 +399,19 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·UGREEN·DBVORA·PayPal | https://github.com/n8n-io/n8n | v2.50.21 MCP 저장 버전 정리·보존/복구 검증 | 합성 비교; 실DB·실결제 금지 | README·LICENSE 일부·HEAD 확인 범위(모바일 LICENSE 미확인); 제품 코드/Windows/실행/비용 NOT_RUN |
 
 15행 제안, KIC·candle_scraper NO_CHANGE. 제품 실제 코드·설치·실환경·비용 검증 NOT_RUN/UNMEASURED. 기존 원장과 다른 브랜치 보존.
+
+
+## 2026-12-31
+
+| 적용 프로젝트 | 기술 원본 URL | 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| IL LABS MOTION·AXI | https://github.com/dkaraush/tinyasr | Apache-2.0 변경된 코드와 가중치 기준 한국어 전사·타임스탬프 | T05 기존 비교시험의 권리 재검토 우선; 실측 전 도입 금지 | README·LICENSE 일부·commit·HF 카드 확인; 제품/Windows/권리 전문 NOT_RUN |
+| REA_WEB·FFAX | https://github.com/DeadInternetStudios/wet-pixels | 동일 스프라이트에 조명·날씨·피벗 데이터 적용 | 기존 Sprite Forge/렌더러 대조; 알파·GPU 검증 | README·MIT 일부·commit·pre-release·설치문서 확인; 제품/Windows/실행 NOT_RUN |
+| 해총·HAE·AXI·MLA·EAI | https://github.com/poteto/brainmaxxing | 기억 정리·철회·출처·원칙 변경 감사 | 기존 기억 비교시험 보강, 훅 설치/실채팅 반출 금지 | README·MIT 일부·commit 확인; release 미확인; 제품/Windows NOT_RUN |
+| HAE·IAE_dev·PayPal | https://github.com/A7s-AI/a7s-builder | 승인된 합성 앱 설계의 모듈·결제 상태·로컬 프리뷰 분리 | 문서 비교; 외부 계정·배포·실결제 HOLD | README·MIT 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| DBVORA·MLA·EAI | https://github.com/deusyu/translate-book | 문단 정렬·용어집·중단 후 재개 | 자체 문서 합성 비교 설계; WSL·모델 비용 HOLD | README·MIT 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| DBVORA·SOVIA·RuleLens | https://github.com/opendatalab/MinerU | 4.5.8 회전 페이지·분할 표·중복 텍스트 수정 회귀 | 합성 문서 비교; 추가 상업 조건 HOLD | README·LICENSE 일부·commit·release 확인; 제품/Windows NOT_RUN |
+| HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.22 IME/목록 필터·3.7.8 테스트 경계 회귀 | 문서 비교; 제품 버전 변경/실결제 금지 | 릴리스 확인; README/LICENSE/HEAD·제품/Windows NOT_RUN |
+| HAE·LA | https://github.com/thisnick/agent-wechat | 외부 메신저 종속 도구의 유지보수 중단 대응 | 신규 채택 HOLD; 대체 검토, 기존 연동 임의 변경 없음 | README·MIT 일부·commit·릴리스 제거 확인; 제품/Windows NOT_RUN |
+
+8행 연구 제안; KIC·candle_scraper NO_CHANGE. 실제 도입/제품 코드·Windows 실측 NOT_RUN/UNMEASURED.
