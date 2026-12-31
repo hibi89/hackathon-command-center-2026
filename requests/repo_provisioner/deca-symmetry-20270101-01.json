@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "deca-symmetry-20270101-01",
+  "owner": "hibi89",
+  "names": [
+    "deca-symmetry"
+  ],
+  "project": "DecaSymmetry",
+  "approval": "owner-requested-create-and-bootstrap-only",
+  "visibility": "public"
+}
