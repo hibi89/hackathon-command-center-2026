@@ -415,3 +415,21 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·LA | https://github.com/thisnick/agent-wechat | 외부 메신저 종속 도구의 유지보수 중단 대응 | 신규 채택 HOLD; 대체 검토, 기존 연동 임의 변경 없음 | README·MIT 일부·commit·릴리스 제거 확인; 제품/Windows NOT_RUN |
 
 8행 연구 제안; KIC·candle_scraper NO_CHANGE. 실제 도입/제품 코드·Windows 실측 NOT_RUN/UNMEASURED.
+
+
+## 2027-01-01
+
+| 적용 프로젝트 | 정확 기술 URL | 구체적 활용 | 판단 | 검증 상태 |
+|---|---|---|---|---|
+| REA_WEB·FFAX·MOTION·SOVIA/QE | https://github.com/sunmodza/picgrep | 합성 화면·상품 이미지 OCR/배치 검색/중복 및 위치 검수 | 우선 비교; 모델팩 상업권/자동 설치 검토 | README 웹·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| AXI·MLA·EAI | https://github.com/MakazhanAlpamys/Soup | 층 스트리밍으로 저 VRAM 학습·어댑터 검증 | Pascal/CUDA/Windows 확인 전 HOLD, 소형 모델 연구 | README·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX·IAE_dev | https://github.com/anomalyco/bleed | 편집 가능한 화면 명세·HTML→레이어·출력 비교 | 브라우저/로컬 문서 우선, 미서명/원격 MCP HOLD | README·LICENSE 일부·HEAD·alpha 확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/yasirnoori/unslop-dashboard | 기존 대시보드 수치/동작 보존 UI 개선 | 기존 UI 검사 기준에 비교; 자동 스킬 설치 금지 | README·LICENSE 일부·HEAD 확인; release 404; 제품/Windows NOT_RUN |
+| AXI·MLA·EAI | https://github.com/Zefan-Cai/LastKV | KV 공유·긴 컨텍스트 메모리 연구 | 가중치·모델 호환 확인 전 HOLD | README·LICENSE 일부·HEAD 확인; release 404; 제품/Windows NOT_RUN |
+| HAE·LA·IAE_dev·UGREEN | https://github.com/hatchet-dev/hatchet | 지속 작업 큐·멱등 재시도·상태 이벤트 | 기존 실행부 대체 아님; 합성 큐 20건 비교, 서버 설치/권한 금지 | README·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| HAE·LA·IAE_dev·MLA·EAI | https://github.com/bytedance/deer-flow | 작업 위임·근거 검색·재개 구조 | 문서 비교; 외부 모델/컨테이너 금지 | README·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| FFAX·MOTION·REA_WEB | https://github.com/shinyobjectz/raea | v0.3.1 렌더·텍스트 검수 및 저용량 음성인식 | FSL 경쟁 사용 제한 및 RTX 벤치 일반화 금지; GPU/권리 HOLD | README·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| REA_WEB·FFAX | https://github.com/0x0funky/agent-sprite-forge | v1.2.2 Codex 플러그인·레이어/루프 회귀 | 자체 스프라이트 비교; 설치·유료 생성 금지 | README·LICENSE 일부·HEAD·release 확인; 제품/Windows NOT_RUN |
+| HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.23/3.7.9 누락 실행 데이터 및 큐 오류 크기 처리 | 합성 재개/상태 검증; 실결제/DB/배포 변경 금지 | release 및 README 웹 확인; LICENSE/HEAD·제품/Windows NOT_RUN |
+
+10행 제안. KIC·candle_scraper NO_CHANGE. 모든 실행·설치·실기기·고객 자료·유료 호출·상업권 종속물 전수 검토 NOT_RUN. 시간·품질·비용 절감 UNMEASURED. 연구 표본/우선순위·가격은 제안/추정, 출시 HOLD. 기존 기록 보존, 다른 브랜치 및 제품/CI/배포/권한 수정 없음.

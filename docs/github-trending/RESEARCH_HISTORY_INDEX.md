@@ -565,3 +565,21 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/DietrichGebert/ponytail | 2026-12-31 | Radar 외부 목록 관찰만; README/LICENSE/commit/release 개별 NOT_RUN |
 
 신규 고유 URL 9개(기존 인덱스 URL 대조). 기존 TinyASR: Apache-2.0 변경 근거 https://github.com/dkaraush/tinyasr/issues/80 ; 최신 HEAD c2e03f26442ab2e4b9e14c3919a85eede2f86d84, HF LICENSE 전문 미확인. 기존 Agent WeChat 개발 중단/릴리스 삭제, MinerU 4.5.8 및 n8n 릴리스 변화는 [일간](2026-12/DAILY.md#daily-2026-12-31). 기존 69개 보존. 실행 NOT_RUN.
+
+
+## 2027-01-01 — 신규 원본 조사 이력
+
+|원본|조사일|검증 수준|
+|---|---|---|
+| https://github.com/KeygraphHQ/shannon | 2027-01-01 | 공식 Today; README 앞부분·LICENSE AGPL-3.0 일부·HEAD 79b79a9a003682293ec589b60adcb48bcec283e4·release v3.7.1 확인; 실행 NOT_RUN |
+| https://github.com/soxoj/maigret | 2027-01-01 | 공식 Today; README 앞부분·LICENSE MIT 일부·HEAD ea04ca2f7a8681cd07c20c1a676d82de29138dbd·release v0.6.8 확인; 실행 NOT_RUN |
+| https://github.com/hatchet-dev/hatchet | 2027-01-01 | 공식 Today; README 앞부분·LICENSE MIT 일부·HEAD 9cd8eebfae55a60f83ee1bb47457e34c1e54ec63·release v0.123.4 (engine latest API); Ruby SDK 0.16.0 12/31 확인; 실행 NOT_RUN |
+| https://github.com/bytedance/deer-flow | 2027-01-01 | 공식 Today; README 앞부분·LICENSE MIT 일부·HEAD ef5af203ad024435dc9c93f85f310abac423a777·release v2.2.0 확인; 실행 NOT_RUN |
+| https://github.com/OpenBMB/MiniCPM-o | 2027-01-01 | 공식 Today; README 앞부분·LICENSE Apache-2.0 코드 일부·HEAD 7b03afe0852a3507a8177b5c75f831679dcb195b·release 20250527 확인; 실행 NOT_RUN |
+| https://github.com/sunmodza/picgrep | 2027-01-01 | 생성 2026-12-30 03:36 KST; API 총 314; TrendRepo #17 total 304 / Today +303 / above +302 (09:20 KST); 공개 README 확인·LICENSE MIT 일부·HEAD 38396ae40cd739bf7c1fe0b4b8c0b8aeb86bc5be·release v0.3.4 (12/31 14:56 KST); 실행 NOT_RUN |
+| https://github.com/MakazhanAlpamys/Soup | 2027-01-01 | 생성 2026-02-20 20:05 KST; API 총 11501; Rank Radar #3 total 11494 / daily +1411, 보드 1/1; 정확 스냅샷 시간 미확인; 공개 README 확인·LICENSE Apache-2.0 일부·HEAD 6f3a9ead18ecfea58e8436acfefe0df604c6c415·release v0.78.1 (11/25 19:04 KST); 실행 NOT_RUN |
+| https://github.com/anomalyco/bleed | 2027-01-01 | 생성 2026-12-29 23:47 KST; API 총 1027; TrendRepo #14 total 981 / Today +511 / above +392; 공개 README 확인·LICENSE MIT 일부·HEAD 9d86f3ce30396ef3f8e486a838af587ad820d770·release latest API 404; 12/30 alpha.9 공개, 다른 alpha 태그도 존재; 실행 NOT_RUN |
+| https://github.com/yasirnoori/unslop-dashboard | 2027-01-01 | 생성 2026-12-31 16:01 KST; API 총 322; TrendRepo #16 total 312 / Today +310 / above +309; 공개 README 확인·LICENSE MIT 일부·HEAD dfdefd48ee9116746b7d3be188c71133bb2d510d·release latest API 404; 실행 NOT_RUN |
+| https://github.com/Zefan-Cai/LastKV | 2027-01-01 | 생성 2026-12-30 13:50 KST; API 총 742; TrendRepo #27 total 732 / Today +416 / above +207; 공개 README 확인·LICENSE MIT 일부·HEAD 16481546c8b85acbe2e6f663ad0b69990330e0e4·release latest API 404; 실행 NOT_RUN |
+
+신규 고유 URL 10개. 기존 69개 및 누적 기록 보존. 기존 raea/agent-sprite-forge/n8n 업데이트는 [일간](2027-01/DAILY.md#daily-2027-01-01). 전수 권리·실행 NOT_RUN.
