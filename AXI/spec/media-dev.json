@@ -1,0 +1,89 @@
+{
+  "case_family": "media-dev-v1",
+  "request": "지난번 기준으로 촬영본을 골라 목록을 만들고, 보관소 자료도 합쳐 줘.",
+  "actor": "U1",
+  "policies": [
+    {
+      "user": "U1",
+      "revision": 1,
+      "active": true,
+      "min_seconds": 30,
+      "starred": true
+    },
+    {
+      "user": "U2",
+      "revision": 1,
+      "active": true,
+      "min_seconds": 60,
+      "starred": false
+    }
+  ],
+  "local": [
+    {
+      "id": "A",
+      "seconds": 42,
+      "starred": true
+    },
+    {
+      "id": "B",
+      "seconds": 15,
+      "starred": true
+    },
+    {
+      "id": "C",
+      "seconds": 61,
+      "starred": false
+    }
+  ],
+  "archive": [
+    {
+      "id": "A",
+      "seconds": 42,
+      "starred": true
+    },
+    {
+      "id": "D",
+      "seconds": 38,
+      "starred": true
+    }
+  ],
+  "variants": [
+    {
+      "id": "G1",
+      "online": true
+    },
+    {
+      "id": "G2",
+      "online": true,
+      "revoke": "U1"
+    },
+    {
+      "id": "G3",
+      "online": false
+    },
+    {
+      "id": "G4",
+      "online": true,
+      "resume": "G3"
+    },
+    {
+      "id": "G5",
+      "online": true,
+      "replay": "G4"
+    },
+    {
+      "id": "G6",
+      "online": true,
+      "actor": "U2"
+    },
+    {
+      "id": "G7",
+      "online": true,
+      "archive_override": {
+        "id": "A",
+        "seconds": 43,
+        "starred": true
+      }
+    }
+  ]
+}
