@@ -1,3 +1,5 @@
+> **AXI 브랜치 · 2027-01-02** — [제품 첫 화면](README.md) · [사용자 원안](AXI/DEFINITIONS.md) · [구현 계획](AXI/PLAN.md) · [인수 시험](AXI/TESTS.md). 현재 설계 단계이며 다음 작업은 P0 비교판이다. 아래 본부·대회 자료는 상속된 이력으로, AXI의 역할 배정이나 개발 순서를 정하지 않는다.
+
 ## 해총방 · hae-chief 전용 시작 규칙
 
 이 브랜치의 IL LABS 총괄은 해총(HAE Chief)이다. 모바일과 Codex에서 공통으로 [인계판](chief/NOW.md)과 [세 트랙 운영법](chief/THREE_TRACKS.md), [역할과 결정권](chief/ORGANIZATION.md)을 쓴다. 이 절은 총괄의 세 트랙 업무에 적용한다. 대회·제품 고유 임무는 해당 원본과 사용자의 현재 지시를 따른다.

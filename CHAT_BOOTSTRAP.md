@@ -1,3 +1,5 @@
+> **AXI 브랜치 · 2027-01-02** — [제품 첫 화면](README.md) · [사용자 원안](AXI/DEFINITIONS.md) · [구현 계획](AXI/PLAN.md) · [인수 시험](AXI/TESTS.md). 현재 설계 단계이며 다음 작업은 P0 비교판이다. 아래 본부·대회 자료는 상속된 이력으로, AXI의 역할 배정이나 개발 순서를 정하지 않는다.
+
 > **2026-10-31 새 채팅 최우선 추가 지침:** [BACKEND-FIRST 48H 실행 정본](docs/strategy/20261031_OWNER_BACKEND_FIRST_48H_EXECUTION_PROTOCOL.md). 제품·기술스택·기존 프로그램/레포 의존성·API 계약을 먼저 고정하고 **각 대회 메인 레포 백엔드부터 구현**한다. CI는 비차단 추적/독립 작업 병행하되 릴리스 전 필수 검증은 통과시킨다. 이 중앙 공시가 개별 리드 코드/CI 작업을 자동 수행한 것은 아니다.
 
 > **2026-10-29 사용자 추가 결정 — 개인 소버린 AI / FrontierOR 2027 실전 검증:** [공개 해총 도전 계획](docs/research/20261029_FRONTIEROR_2027_CHALLENGE_TARGET.md) → [PRIVATE HAE 상세](https://github.com/hibi89/HAE/blob/main/docs/research/20261029_SOVEREIGN_AI_FRONTIEROR_2027_PLAN.md). **별도 로컬 소버린 AI(이름 미정)는 기존 AI 역공학 기술 REA_AI와 다른 프로젝트다.** LA 검증 후 12월 공식 연습 6종·2 vCPU/4GB 오프라인 시험, 2027-01-04 FrontierOR 60문제 예선 도전 목표. 60문제 완주 ≠ 결선 자동 진출; 진출 팀 수 미발표. **기록만 완료**: 개발·대회 등록·신규 레포·출품·수상 증거 없음. 현재 3해커톤의 우선순위 변경 금지.

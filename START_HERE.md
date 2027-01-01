@@ -1,3 +1,5 @@
+> **AXI 브랜치 · 2027-01-02** — [제품 첫 화면](README.md) · [사용자 원안](AXI/DEFINITIONS.md) · [구현 계획](AXI/PLAN.md) · [인수 시험](AXI/TESTS.md). 현재 설계 단계이며 다음 작업은 P0 비교판이다. 아래 본부·대회 자료는 상속된 이력으로, AXI의 역할 배정이나 개발 순서를 정하지 않는다.
+
 # IL LABS 총괄 · 해총
 
 **2026-12-29 · [통합 최종설계 2.0](chief/blueprint/README.md) · [한 건의 지시 초안](chief/blueprint/direct.md) · [오프라인 작업대 2.0](chief/blueprint/offline-2.0.html)**
