@@ -133,3 +133,15 @@ Run: `ARXIV-2026-12-25-1130-KST`; 8 new IDs, prior 5 recovery IDs retained (2612
 | [2612.39776](https://arxiv.org/abs/2612.39776) | 2026-12-29 | explainable data cleaning | Official listing 2026-12-25; v1 2026-06-08; abstract/selected HTML checked; rights per research; local reproduction pending |
 
 Run: `ARXIV-2026-12-29-1130-KST`; seven new IDs; original 76 retained; old 5 recovery IDs retained; 2612.04234 and 2612.03740 direct primary recheck pending.
+
+
+Recovery recheck ARXIV-2027-01-01-1130-KST: 2612.04234 and 2612.03740 primary PDF p.2 / HTML v1 evidence now checked; all five historical IDs retained; see 2027-01/RESEARCH.md. No duplicate rows.
+
+| [2612.47240](https://arxiv.org/abs/2612.47240) | 2027-01-01 | looped 4B model / adaptive compute | Official listing 2026-12-31; v1 2026-12-29; abstract/selected HTML checked; rights per research; reproduction pending |
+| [2612.47799](https://arxiv.org/abs/2612.47799) | 2027-01-01 | certified partial-execution recovery | Official listing 2026-12-31; v1 2026-12-30; abstract/selected HTML checked; rights per research; reproduction pending |
+| [2612.48057](https://arxiv.org/abs/2612.48057) | 2027-01-01 | shared decision ontology | Official listing 2026-12-31; v1 2026-12-30; abstract/selected HTML checked; rights per research; reproduction pending |
+| [2612.47484](https://arxiv.org/abs/2612.47484) | 2027-01-01 | coding-agent variance and retry policy | Official listing 2026-12-31; v1 2026-12-27; abstract/selected HTML checked; rights per research; reproduction pending |
+| [2612.47497](https://arxiv.org/abs/2612.47497) | 2027-01-01 | programmed agent flows | Official listing 2026-12-31; v1 2026-12-22; abstract/selected HTML checked; rights per research; reproduction pending |
+| [2612.47646](https://arxiv.org/abs/2612.47646) | 2027-01-01 | independent evidence in SQL migration | Official listing 2026-12-31; v1 2026-12-30; abstract checked; rights per research; reproduction pending |
+
+Run: `ARXIV-2027-01-01-1130-KST`; six new IDs; original 83 retained; 89 expected unique IDs; recovery 5/5 retained, previous two primary rechecks resolved.
