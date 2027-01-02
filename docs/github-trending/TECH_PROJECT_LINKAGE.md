@@ -433,3 +433,25 @@ HAE CLI-Anything; SOVIA Claude-BugHunter; DBVORA CLI-Anything; REA_WEB diagram-d
 | HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.23/3.7.9 누락 실행 데이터 및 큐 오류 크기 처리 | 합성 재개/상태 검증; 실결제/DB/배포 변경 금지 | release 및 README 웹 확인; LICENSE/HEAD·제품/Windows NOT_RUN |
 
 10행 제안. KIC·candle_scraper NO_CHANGE. 모든 실행·설치·실기기·고객 자료·유료 호출·상업권 종속물 전수 검토 NOT_RUN. 시간·품질·비용 절감 UNMEASURED. 연구 표본/우선순위·가격은 제안/추정, 출시 HOLD. 기존 기록 보존, 다른 브랜치 및 제품/CI/배포/권한 수정 없음.
+
+
+## 2027-01-02
+
+|적용 프로젝트|기술 원본 URL|활용 기능|판단|검증 상태|
+|---|---|---|---|---|
+| AXI·MLA·EAI·SMAX | https://github.com/AlexsJones/llmfit | 하드웨어/양자화 적합성 사전판정; 기존 T11 장비별 모델 선정 보강 | 우선 비교; 다운로드·공유 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| SOVIA·해총·HAE·DBVORA·PayPal·UGREEN·candle_scraper | https://github.com/google/osv-scanner | 고정 공개 취약점 DB로 의존성·버전 근거 감사, 실제 DB/결제/수집 변경 없음 | 우선 비교; 로컬 lockfile만, 고객 자료 외부전송 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| 해총·HAE·IAE_dev·SOVIA | https://github.com/NVIDIA/SkillEvaluator | v1.5.0 스킬·플러그인 호환성/정적 검사, 기존 평가 기준 보강 | Tier1 비교; Python 3.12+ 별도 검토, CI/유료 호출 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| REA_WEB·FFAX·SOVIA/QE·PayPal | https://github.com/antithesishq/bombadil | 상태전이 불변조건·UI 오류 재현; 합성 승인/중복 경로 | Windows 미확인, 원리 비교/HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·DBVORA·FFAX | https://github.com/Jamailar/Weave-Office | 문서·표·슬라이드 CLI 편집, 원본 무손실 계약 비교 | 복잡 문서/수식/Windows 미검증 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MLA·EAI·해총 | https://github.com/hindsightai/hindsight | 시간·개체·의미 기억 및 철회/정정 비교; 기존 T12 보강 | Docker/DB/LLM 조건 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·AXI·IAE_dev | https://github.com/Accio-org/SkyCUA | 빠른 판단과 느린 계획 분리, GUI 승인·중단 안전성 | 고사양/Linux HOLD; 원리 비교 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·UGREEN·IAE_dev | https://github.com/iagoesteevezz/toysRust | Windows 유틸리티의 단일 프로세스 자원 절약 구조 | 구조 연구; 전역 설정/실행 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MOTION·MLA·EAI | https://github.com/huggingface/speech-to-speech | VAD→ASR→LLM→TTS 단계 교체 및 지연 측정, 기존 T05/T08 보강 | 기본 NVIDIA 24GB 안내; CPU/소형 모델 별도 검토 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·MLA·EAI | https://github.com/odysseus-dev/odysseus | 로컬 파일·채팅 UX, 모델 선택 경계 비교 | Docker·AGPL HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/DavidHDev/react-bits | 자체 완성 UI 내 모션 구성과 접근성 검수 | Commons Clause: 컴포넌트/템플릿/도구 재판매 금지, 통합 제품만 조건부 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·UGREEN | https://github.com/t8y2/motty | 승인된 운영 연결 상태 UI·권한 최소화 설계 참고 | 원격 접속·자격증명·설치 금지, 문서 연구 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MLA·EAI | https://github.com/unslothai/unsloth | 양자화/로컬 학습 호환성 연구 | GTX1050Ti 지원 미확인, beta·가중치 권리 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.24 유지보수판과 3.8.6 프리릴리스 보고 누락 수정의 버전별 회귀 | n8n 기존 실행 엔진 대체 금지; 실제 실행/DB/결제 금지 | 릴리스 페이지 확인; README/LICENSE/HEAD 이번 NOT_RUN; 제품/Windows NOT_RUN |
+
+14행 연구 제안. KIC NO_CHANGE. 실제 제품 코드·Windows 실행 NOT_RUN, 개선 UNMEASURED. [일간](2027-01/DAILY.md#daily-2027-01-02).

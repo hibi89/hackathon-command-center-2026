@@ -583,3 +583,24 @@ AI agent orchestration, MCP, developer workflow, reverse engineering, security s
 | https://github.com/Zefan-Cai/LastKV | 2027-01-01 | 생성 2026-12-30 13:50 KST; API 총 742; TrendRepo #27 total 732 / Today +416 / above +207; 공개 README 확인·LICENSE MIT 일부·HEAD 16481546c8b85acbe2e6f663ad0b69990330e0e4·release latest API 404; 실행 NOT_RUN |
 
 신규 고유 URL 10개. 기존 69개 및 누적 기록 보존. 기존 raea/agent-sprite-forge/n8n 업데이트는 [일간](2027-01/DAILY.md#daily-2027-01-01). 전수 권리·실행 NOT_RUN.
+
+
+## 2027-01-02 — 신규 원본 조사 이력
+
+|원본 URL|조사일|검증 수준|
+|---|---|---|
+| https://github.com/t8y2/motty | 2027-01-02 | 공식 Today +160 / 총 6861; README·LICENSE 일부 Apache-2.0·HEAD 1644b5f93654cce3b242f66bb5debbe8ef9181a6·release v0.5.24; 실행 NOT_RUN |
+| https://github.com/AlexsJones/llmfit | 2027-01-02 | 공식 Today +37 / 총 42436; README·LICENSE 일부 MIT·HEAD 5dbaede97bb8f4ac5991fd0047c5608f16c58edb·release v1.1.28; 실행 NOT_RUN |
+| https://github.com/google/osv-scanner | 2027-01-02 | 공식 Today +160 / 총 12584; README·LICENSE 일부 Apache-2.0·HEAD b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6·release v2.8.1; 실행 NOT_RUN |
+| https://github.com/LadybirdBrowser/ladybird | 2027-01-02 | 공식 Today +168 / 총 73577; README·LICENSE 일부 BSD-2-Clause·HEAD c7831c7866f4b79f00de1a4f820e51cdaf4e3c4f·release 2026.53.2; 실행 NOT_RUN |
+| https://github.com/unslothai/unsloth | 2027-01-02 | 공식 Today +244 / 총 86555; README·LICENSE 일부 Apache-2.0 코드·HEAD b415070cec16c93cf491a82f4fbe72d81aeced9d·release v0.1.945-beta; 실행 NOT_RUN |
+| https://github.com/huggingface/speech-to-speech | 2027-01-02 | 공식 Today +225 / 총 14700; README·LICENSE 일부 Apache-2.0 코드·HEAD b36689b4ca0001ddd77228e2247d77a47800eed3·release v1.1.0; 실행 NOT_RUN |
+| https://github.com/DavidHDev/react-bits | 2027-01-02 | 공식 Today +374 / 총 56601; README·LICENSE 일부 MIT+Commons Clause (LICENSE.md)·HEAD 4c1952cc331503abf366deb89df63eaca81f74d3·release latest 미확인; 실행 NOT_RUN |
+| https://github.com/antithesishq/bombadil | 2027-01-02 | 별도 발굴; 생성 2025-12-17 23:47 KST; API 총 4955; TrendRepo #26 총4945 / +336 / above +292; README·LICENSE 일부 MIT (LICENCE)·HEAD 7e3056c32f31b85a186230ad52d779778df79b29·v0.9.0 (2026-12-18 KST); 실행 NOT_RUN |
+| https://github.com/Jamailar/Weave-Office | 2027-01-02 | 별도 발굴; 생성 2026-11-01 09:25 KST; API 총 577; TrendRepo #25 총568 / +310 / above +306; README·LICENSE 일부 MIT·HEAD f6fc3fbf090c726e6f255c654db6725d16f689d4·v0.1.3 (2026-12-30 KST); 실행 NOT_RUN |
+| https://github.com/hindsightai/hindsight | 2027-01-02 | 별도 발굴; 생성 2025-10-30 20:49 KST; API 총 79026; Rank Radar #3 총79009 / +1598; #4 vectorize-io 동일 수치, 중복 가능성으로 합산 제외(동일 ID 재조회 실패); README·LICENSE 일부 MIT·HEAD 14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac·v1.4.1 (2026-12-22 KST); 실행 NOT_RUN |
+| https://github.com/Accio-org/SkyCUA | 2027-01-02 | 별도 발굴; 생성 2026-12-31 00:14 KST; API 총 1059; TrendRepo #13 총1017 / +667 / above +442; README·LICENSE 일부 Apache-2.0 코드·HEAD 41490cd327296e3fdfae4b166487cea679f2cfa6·latest 미확인; 12/31 모델/코드 공개 README; 실행 NOT_RUN |
+| https://github.com/iagoesteevezz/toysRust | 2027-01-02 | 별도 발굴; 생성 2026-12-27 22:01 KST; API 총 1052; TrendRepo #7 총1025 / +770 / above +607; README·LICENSE 일부 MIT·HEAD 43165b2724c7b78c062f93229618772e5c957dab·v0.8.1 (2027-01-02 04:16 KST); 실행 NOT_RUN |
+| https://github.com/odysseus-dev/odysseus | 2027-01-02 | 별도 발굴; 생성 2026-05-31 23:05 KST; API 총 98683; TrendRepo #2 총98639 / +1372 / above +1050; Rank Radar #2 총98409 / +1605; README·LICENSE 일부 AGPL-3.0·HEAD a3b3e3dea461134b3be9350862916d4217c3330b·v1.0.9 (2027-01-02 09:36 KST); 실행 NOT_RUN |
+
+신규 고유 URL 13개; 기존 69개 및 누적 이력 보존. Hindsight 별칭은 ID 재확인 실패로 별도 신규 등록하지 않음.

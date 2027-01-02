@@ -70,3 +70,79 @@ KIC·candle_scraper 신규 직접 연계 NO_CHANGE. 개인정보 수집 도구/�
 | 기존 DEV-04 자동화 보강 | https://github.com/hatchet-dev/hatchet · 2027-01-01 | 소형 업무 자동화팀 | 재시도·실패·중복 방지 설계 및 합성 시험 보고서(엔진 설치/판매 아님) | 8~25만원 / 2~4일 / 중상 | MIT 고지·종속성·호스팅 비용 별도; DB/실서비스 변경 금지 | 중복·재개·취소 포함 20개 시나리오; Windows/권한 검증 |
 
 모든 실행·설치·실기기·고객 자료·유료 호출·상업권 종속물 전수 검토 NOT_RUN. 시간·품질·비용 절감 UNMEASURED. 연구 표본/우선순위·가격은 제안/추정, 출시 HOLD. 기존 기록 보존, 다른 브랜치 및 제품/CI/배포/권한 수정 없음.
+
+
+## DAILY-2027-01-02
+
+조사 시작 2027-01-02 09:56 KST, 원본 확인은 회차 내(개별 초 단위 미기록). 공식 Today 15/20; 16~20 미표시, PARTIAL. 기본 URL 직접 열람 스냅샷을 채택, 검색 색인/외부 총 스타와 혼합 금지. 기준 일간 HEAD c6278bdca584e6721c76f02db58440b59235e397; 중앙 읽기전용 HEAD bffeacf720870ae57de681e67176f99313b5d73d, AGENTS/정본 §0J·§0E/STATUS/HANDOFF 및 기존 30개 master·69개 초기 원장·이후 기록 확인. HAE·DBVORA·REA_WEB·candle_scraper 기본 README 조회, SOVIA/KIC/PayPal/UGREEN/AXI 개별 조회 미확인; 실제 제품 작업 브랜치 코드 비교 NOT_RUN. HAE 필수 통합 구조 보존.
+
+### 사실 — 공식 Today
+출처 https://github.com/trending. 실제 표시 순서; 합계 +6864(표시값, 독립 24시간 차분 아님). README 앞부분 15/15, LICENSE 원문 일부 15/15(react-bits LICENSE.md, GPL 본문만 확인된 항목 포함), 최근 커밋 API 15/15, latest release 태그 14/15; react-bits 미확인. 종속권리/실행 NOT_RUN.
+
+|순위|원본|총 스타|Today 표시|기능/사례|README|LICENSE|최근 commit|latest release|
+|---:|---|---:|---:|---|---|---|---|---|
+| 1 | https://github.com/physicsdolphin/nv-uefi-unlocker | 9372 | +1568 | GPU 펌웨어 변경 연구; 도입 제외 | 앞부분 확인 | GPL-2.0 본문 | ab026a5e2e06f22f589b29679d7cb2837c2c118e | v2.2.1 |
+| 2 | https://github.com/mattpocock/skills | 364683 | +1052 | 개발 절차/명세·검수 | 앞부분 확인 | MIT | 558baad362af1352fb24c7998d758ba15ed8d581 | v1.3.2 |
+| 3 | https://github.com/firecrawl/firecrawl | 228246 | +912 | 웹 자료 구조화; 허가된 문서 수집 | 앞부분 확인 | AGPL-3.0 | 0597caabf5f14b254dbda78fa0e089fc93a4ff12 | v2.11.0 |
+| 4 | https://github.com/t8y2/motty | 6861 | +160 | 원격 관리 UI; 승인된 운영 상태 비교 | 앞부분 확인 | Apache-2.0 | 1644b5f93654cce3b242f66bb5debbe8ef9181a6 | v0.5.24 |
+| 5 | https://github.com/AlexsJones/llmfit | 42436 | +37 | 하드웨어 기반 로컬 LLM 적합성 추정 | 앞부분 확인 | MIT | 5dbaede97bb8f4ac5991fd0047c5608f16c58edb | v1.1.28 |
+| 6 | https://github.com/OpenBMB/MiniCPM-o | 28341 | +365 | 음성·시각 멀티모달; 로컬 보조 연구 | 앞부분 확인 | Apache-2.0 코드 | 7b03afe0852a3507a8177b5c75f831679dcb195b | 20250527 |
+| 7 | https://github.com/KeygraphHQ/shannon | 56410 | +450 | 허가된 보안 평가 연구; 실제 공격 제외 | 앞부분 확인 | AGPL-3.0 | 79b79a9a003682293ec589b60adcb48bcec283e4 | v3.7.1 |
+| 8 | https://github.com/soxoj/maigret | 43669 | +683 | 공개 사용자명 검색; 개인정보 위험으로 도입 제외 | 앞부분 확인 | MIT | ad94c1497f71512aab4bc9d7f8845a38a4a5eff1 | v0.6.8 |
+| 9 | https://github.com/google/osv-scanner | 12584 | +160 | 의존성 취약점 조회; 납품 전 읽기전용 감사 | 앞부분 확인 | Apache-2.0 | b480ca7ea5bb4f5fcc155cdb7195fce44191ddb6 | v2.8.1 |
+| 10 | https://github.com/LadybirdBrowser/ladybird | 73577 | +168 | 독립 브라우저 엔진; 호환성 연구 | 앞부분 확인 | BSD-2-Clause | c7831c7866f4b79f00de1a4f820e51cdaf4e3c4f | 2026.53.2 |
+| 11 | https://github.com/unslothai/unsloth | 86555 | +244 | 로컬 추론·학습; 양자화 모델 비교 | 앞부분 확인 | Apache-2.0 코드 | b415070cec16c93cf491a82f4fbe72d81aeced9d | v0.1.945-beta |
+| 12 | https://github.com/huggingface/speech-to-speech | 14700 | +225 | 로컬 음성 에이전트; 모듈 교체형 파이프라인 | 앞부분 확인 | Apache-2.0 코드 | b36689b4ca0001ddd77228e2247d77a47800eed3 | v1.1.0 |
+| 13 | https://github.com/hatchet-dev/hatchet | 9103 | +313 | 작업 큐·복구; 기존 1/1 후보 | 앞부분 확인 | MIT | 68e5b9e4d087c11985bddfa13291988cc96a3962 | v0.123.4 |
+| 14 | https://github.com/NVIDIA/SkillEvaluator | 5791 | +153 | 스킬 정적·호환성·실행 평가 | 앞부분 확인 | Apache-2.0 | 77cade3eddc9850db4a7e93a3e58265c10153c95 | v1.5.0 |
+| 15 | https://github.com/DavidHDev/react-bits | 56601 | +374 | React 애니메이션·UI 구성 | 앞부분 확인 | MIT+Commons Clause (LICENSE.md) | 4c1952cc331503abf366deb89df63eaca81f74d3 | latest 미확인 |
+
+### 외부 집계 — 공식과 분리
+A https://trending.ddewhurst.com/ 1/2 00:00 UTC=09:00 KST, Today 증가 정렬 15개 +6864; 순서 nv-uefi-unlocker/skills/firecrawl/maigret/shannon/react-bits/MiniCPM-o/hatchet/unsloth/speech-to-speech/ladybird/motty/osv-scanner/SkillEvaluator/llmfit. 공식 원자료 사용으로 독립 출처 제외.
+B https://trendrepo.dev/ 1/2 00:20 UTC=09:20 KST, 미국 태평양 자정 이후 부분일 Today, Above pace 정렬. #1 verge +1716/1749; #2 odysseus +1372/98639; #3 computer +797/10977; #6 brainmaxxing +1348/3769; #7 toysRust +770/1025; #9 unslop-dashboard +733/1107; #11 craft-anything +622/58536; #13 SkyCUA +667/1017; #25 Weave-Office +310/568; #26 bombadil +336/4945; #27 motty +360/6896. 외부 이름만 나온 verge/computer 원본 미확인, 추천 제외.
+C https://zhuikan.com/b/daily 1/2 표시, UTC 02/14 스냅샷 차분(정확 사용 표본시각 미확인; 조회보다 늦은 시각 가정 금지). #1 blood +1836/35262; #2 odysseus +1605/98409; #3 hindsightai/hindsight 및 #4 vectorize-io/hindsight 각 +1598/79009(동일 수치, 중복 가능성, 합산 금지); #5 orca +1577/229737; #6 moss +1508/7889; #7 reverse-api-engineer +1086/18227. B/C 독립 수집 방식 표시 확인; 원천 수치 서로 합산 금지. B와 C의 odysseus 상승 방향 공통.
+
+### 추가 발굴 — 8개 분야 및 원본 확인
+GitHub 공개 검색 created:>=2026-12-03 stars:>=50, 각 최대 3개: AI developer automation 1, coding agent MCP 3, reverse engineering codegraph 0, n8n workflow 1, UI visual regression 0, security testing 3, local LLM 3, data automation 3. 검색 반환에 정확 생성일/스타수 누락; 검색 결과만으로 급성장 확정하지 않음. 웹 8개 키워드 별도 질의(개발 자동화, 코딩/MCP, 재구현/코드그래프, n8n, UI, 테스트/보안, 로컬 LLM, 데이터 자동화), 일부 분야 검색 응답 유효 후보 미확보; 외부 보드 및 직접 원본 검색 보완. 제한 키워드/표본/색인 지연으로 전수 아님. 기존 Craft Anything/brainmaxxing/unslop-dashboard는 새 릴리스 근거 미확보, 반복 신규 등록 안 함.
+
+|원본|생성 KST|API 총 스타|외부 관측(위 출처)|LICENSE 일부|HEAD|latest|분석·조건·최소 시험|
+|---|---|---:|---|---|---|---|---|
+| https://github.com/antithesishq/bombadil | 2025-12-17 23:47 | 4955 | TrendRepo #26 총4945 / +336 / above +292 | MIT (LICENCE) | 7e3056c32f31b85a186230ad52d779778df79b29 | v0.9.0 (2026-12-18 KST) | 웹·터미널 UI 속성기반 시험; npm/Chrome, Linux/macOS 바이너리만 확인, Windows 미확인. 동일 20개 합성 상태 시나리오에서 오류 검출·재현 및 소요시간 비교. Windows 경로 확보 전 원리 비교/HOLD. https://antithesishq.github.io/bombadil/browser/2.1-installation.html |
+| https://github.com/Jamailar/Weave-Office | 2026-11-01 09:25 | 577 | TrendRepo #25 총568 / +310 / above +306 | MIT | f6fc3fbf090c726e6f255c654db6725d16f689d4 | v0.1.3 (2026-12-30 KST) | DOCX/XLSX/PPTX/PDF 및 CLI 편집; Rust 1.95·Python, 복잡 문서/IME 미성숙 명시. 문서 12개 왕복 저장 시 값·수식·레이아웃 비교. Windows 경로/폰트/원본 보존 확인 전 HOLD. |
+| https://github.com/hindsightai/hindsight | 2025-10-30 20:49 | 79026 | Rank Radar #3 총79009 / +1598; #4 vectorize-io 동일 수치, 중복 가능성으로 합산 제외(동일 ID 재조회 실패) | MIT | 14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac | v1.4.1 (2026-12-22 KST) | 시간·개체·의미 기억, PostgreSQL/pgvector, Docker 권장 및 pip API/로컬 모델 경로. 수정·철회·충돌 포함 합성 30개 기억의 최신 사실·삭제 반영·토큰 비교. 현 PC 네이티브 실행·구조화 출력 미검증, HOLD. https://github.com/hindsightai/hindsight/blob/main/hindsight-api/README.md |
+| https://github.com/Accio-org/SkyCUA | 2026-12-31 00:14 | 1059 | TrendRepo #13 총1017 / +667 / above +442 | Apache-2.0 코드 | 41490cd327296e3fdfae4b166487cea679f2cfa6 | latest 미확인; 12/31 모델/코드 공개 README | 빠른 행동·느린 계획 경로 분리 및 시각 특징 재사용. Linux CUDA/vLLM, Python 3.12; 27B/9B, 4GB GPU 직접 부적합(추정). 저자 27B OSWorld 57.62→65.62%, 307.1→75.9초; WebGames 정확도 63.64→54.55%. 독립 실측 아님. 모의 화면 20개에서 승인 누락·정답·지연 비교, 원리 연구만. |
+| https://github.com/iagoesteevezz/toysRust | 2026-12-27 22:01 | 1052 | TrendRepo #7 총1025 / +770 / above +607 | MIT | 43165b2724c7b78c062f93229618772e5c957dab | v0.8.1 (2027-01-02 04:16 KST) | Rust Windows 유틸리티 통합; 저자 RAM 3.6MB vs 255MB (15개 활성), 독립 미검증. 자체 합성 설정·읽기전용 자원 측정, 전역 키/권한 변경·미검증 실행물 설치 금지. |
+| https://github.com/odysseus-dev/odysseus | 2026-05-31 23:05 | 98683 | TrendRepo #2 총98639 / +1372 / above +1050; Rank Radar #2 총98409 / +1605 | AGPL-3.0 | a3b3e3dea461134b3be9350862916d4217c3330b | v1.0.9 (2027-01-02 09:36 KST) | 자가호스팅 AI 작업공간; Docker 필요, 현재 환경 직접 도입 HOLD. 채팅·파일 로컬 보존 UX 문서 비교만. AGPL 네트워크 제공 의무 검토. |
+
+위 6개 README·LICENSE 일부·HEAD 확인, latest 5/6 태그 확인. 전체 요구사항/모델권리/실행 미검증. SkyCUA·toysRust 30일 이내 생성 API 확인. 순위 밖 우선순위 Bombadil → Weave Office → Hindsight(모두 직접 실행 조건부), 실제 도입/절감 UNMEASURED. 전체 우선순위 llmfit → OSV-Scanner → Bombadil. llmfit Windows x64 및 v1.1.28 CUDA 호환 하한 수정 문서(https://github.com/AlexsJones/llmfit/releases), 10개 모델 적합 예측 vs 승인된 기존 로컬 실측; 자동 업로드 금지. OSV Windows 및 로컬 DB 오프라인(https://google.github.io/osv-scanner/usage/offline-mode/), 20개 합성 lockfile 정답·오탐·DB 시각·무전송; offline 모드는 call analysis 비활성. SkillEvaluator 1.5.0 Python>=3.12, Tier1 정적·HarnessCheck, 기존 정책/독립감사 대체 금지. Speech-to-speech 기본 NVIDIA 24GB 안내, CPU 느린 응답(https://github.com/huggingface/speech-to-speech); 소형 모델 조합 별도 검증 전 도입 보류. React Bits LICENSE.md 원문: 앱/웹/제품 내 상용 사용 허용 조건, 구성요소 자체/포트/번들 판매 금지, 도구·소리·독립 export 상품 및 유사 hosted 도구 제한. n8n 2.50.24 1/1 유지보수, 3.8.6 1/1 pre-release 브라우저 보고서 길이 관련 누락 개선; stable 3.7.9 (https://github.com/n8n-io/n8n/releases); 해당 기능 본체 재검증 NOT_RUN. 기존 1/1 Hatchet/12/31 TinyASR 변화는 반복 신규 추천 제외.
+
+### 분석 — 기존 제품 연계
+|적용 프로젝트|기술 원본 URL|활용 기능|판단|검증 상태|
+|---|---|---|---|---|
+| AXI·MLA·EAI·SMAX | https://github.com/AlexsJones/llmfit | 하드웨어/양자화 적합성 사전판정; 기존 T11 장비별 모델 선정 보강 | 우선 비교; 다운로드·공유 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| SOVIA·해총·HAE·DBVORA·PayPal·UGREEN·candle_scraper | https://github.com/google/osv-scanner | 고정 공개 취약점 DB로 의존성·버전 근거 감사, 실제 DB/결제/수집 변경 없음 | 우선 비교; 로컬 lockfile만, 고객 자료 외부전송 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| 해총·HAE·IAE_dev·SOVIA | https://github.com/NVIDIA/SkillEvaluator | v1.5.0 스킬·플러그인 호환성/정적 검사, 기존 평가 기준 보강 | Tier1 비교; Python 3.12+ 별도 검토, CI/유료 호출 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| REA_WEB·FFAX·SOVIA/QE·PayPal | https://github.com/antithesishq/bombadil | 상태전이 불변조건·UI 오류 재현; 합성 승인/중복 경로 | Windows 미확인, 원리 비교/HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·DBVORA·FFAX | https://github.com/Jamailar/Weave-Office | 문서·표·슬라이드 CLI 편집, 원본 무손실 계약 비교 | 복잡 문서/수식/Windows 미검증 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MLA·EAI·해총 | https://github.com/hindsightai/hindsight | 시간·개체·의미 기억 및 철회/정정 비교; 기존 T12 보강 | Docker/DB/LLM 조건 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·AXI·IAE_dev | https://github.com/Accio-org/SkyCUA | 빠른 판단과 느린 계획 분리, GUI 승인·중단 안전성 | 고사양/Linux HOLD; 원리 비교 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·UGREEN·IAE_dev | https://github.com/iagoesteevezz/toysRust | Windows 유틸리티의 단일 프로세스 자원 절약 구조 | 구조 연구; 전역 설정/실행 금지 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MOTION·MLA·EAI | https://github.com/huggingface/speech-to-speech | VAD→ASR→LLM→TTS 단계 교체 및 지연 측정, 기존 T05/T08 보강 | 기본 NVIDIA 24GB 안내; CPU/소형 모델 별도 검토 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·MLA·EAI | https://github.com/odysseus-dev/odysseus | 로컬 파일·채팅 UX, 모델 선택 경계 비교 | Docker·AGPL HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| REA_WEB·FFAX·ORBIT | https://github.com/DavidHDev/react-bits | 자체 완성 UI 내 모션 구성과 접근성 검수 | Commons Clause: 컴포넌트/템플릿/도구 재판매 금지, 통합 제품만 조건부 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·LA·UGREEN | https://github.com/t8y2/motty | 승인된 운영 연결 상태 UI·권한 최소화 설계 참고 | 원격 접속·자격증명·설치 금지, 문서 연구 | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| AXI·MLA·EAI | https://github.com/unslothai/unsloth | 양자화/로컬 학습 호환성 연구 | GTX1050Ti 지원 미확인, beta·가중치 권리 HOLD | README·LICENSE 일부·HEAD 확인; 제품 원본/Windows NOT_RUN |
+| HAE·UGREEN·PayPal·DBVORA | https://github.com/n8n-io/n8n | 2.50.24 유지보수판과 3.8.6 프리릴리스 보고 누락 수정의 버전별 회귀 | n8n 기존 실행 엔진 대체 금지; 실제 실행/DB/결제 금지 | 릴리스 페이지 확인; README/LICENSE/HEAD 이번 NOT_RUN; 제품/Windows NOT_RUN |
+
+KIC 신규 직접 연계 NO_CHANGE. [전체 연계 원장](../TECH_PROJECT_LINKAGE.md). 펌웨어 변경/개인정보 검색 기술 도입 제외. 제품 대체/승인 아님.
+
+### 제안 — 독립 외주 TOP3
+|기존 후보|원본·조사일|고객|납품물|가격·기간·난이도 추정|권리/위험|차별화·필수 검증|
+|---|---|---|---|---|---|---|
+| DEV-01 기존 코드·보안 감사 보강 | https://github.com/google/osv-scanner · 2027-01-02 | 소형 개발팀·SaaS | 오프라인 의존성 목록·취약 버전 근거·우선순위 보고서 | 5~15만원 / 1~2일 / 중 | Apache-2.0 고지/NOTICE·OSV 데이터 권리 및 최신성; 고객 소스 미전송 | 합성 npm/pip lockfile 20개, 정답·미탐·오탐·DB 일자·네트워크 무전송 검증; 실제 악용 가능성 단정 금지 |
+| 기존 로컬 모델 적합성/AI 환경 진단 보강 | https://github.com/AlexsJones/llmfit · 2027-01-02 | 개인 개발자·소형 AX팀 | 장비 사양별 모델·양자화 추천표와 RAM/VRAM·호환성 위험 보고 | 5~15만원 / 1~2일 / 중 | MIT 고지·개별 모델 라이선스/런타임 별도; 자동 다운로드·벤치 공유 금지 | 동일 사양 10개 후보 예측 vs 기존 승인된 로컬 실측; 잘못된 적합 판정 및 실패 원인 표시 |
+| WEB-01/DEV-06 기존 UI 회귀검수 보강 | https://github.com/antithesishq/bombadil · 2027-01-02 | 웹 제작사·SaaS | 자체/허가된 화면 상태전이 20개 검수 명세·재현 근거 보고서 | 6~18만원 / 2~3일 / 중상 | MIT 고지·브라우저/종속물 권리; Windows 지원 미확인; 판매 HOLD | 기존 고정 스크립트 vs 속성기반, 오류 검출·최소 재현·오탐·소요시간 비교; 원본 수정 없음 |
+
+세 후보 기존 구매목적 보강; 신규 SKU 0, 가격/표본/우선순위는 제안. 실제 설치·실기기·고객 자료·유료 API·상업권 종속물 전수 검토 NOT_RUN. 속도·품질·비용 UNMEASURED. 기존 기록 보존, 코드/배포/권한/CI 변경 없음.
+
+신규 고유 URL 13개(기존 URL 대소문자 무시 중복 제거), [조사 색인](../RESEARCH_HISTORY_INDEX.md).
